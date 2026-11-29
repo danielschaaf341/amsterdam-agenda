@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-29T21:46:30+01:00",
+ "generated": "2026-11-29T21:57:21+01:00",
  "window_days": 42,
- "count": 1105,
+ "count": 1117,
  "events": [
   {
    "id": "eye-1633828",
@@ -192,18 +192,6 @@
    "source": "melkweg"
   },
   {
-   "id": "mezrab-5131",
-   "title": "Vintage Voudou dance night ★ Planet Ilunga Congo special + Listening in the dark session ♫",
-   "venue": "Mezrab",
-   "start": "2026-11-28T20:30:00+01:00",
-   "url": "https://mezrab.nl/events/vintage-voudou-november/",
-   "category": "music",
-   "end": "2026-11-29T01:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "mezrab"
-  },
-  {
    "id": "melkweg-28675",
    "title": "Encore",
    "venue": "Melkweg",
@@ -227,19 +215,6 @@
    "kind": "event",
    "all_day": true,
    "source": "lofi"
-  },
-  {
-   "id": "richel-15584",
-   "title": "Buffet Eten Café Chantant",
-   "venue": "Theater De Richel",
-   "start": "2026-11-29T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/buffet-eten-cafe-chantant/",
-   "category": "other",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Diner",
-   "source": "richel"
   },
   {
    "id": "pllek-4c1c878287de",
@@ -571,19 +546,6 @@
    "source": "amsterdamalternative"
   },
   {
-   "id": "plantagedok-12469-1795973400-1795989600",
-   "title": "Documentary film fundraiser and dinner by RAFI X Sarjon Azouz",
-   "venue": "Plantage Dok",
-   "start": "2026-11-29T17:30:00+01:00",
-   "url": "https://plantagedok.nl/event/documentary-film-fundraiser-and-dinner-by-rafi-x-sarjon-azouz/",
-   "category": "food",
-   "end": "2026-11-29T22:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Dokzaal",
-   "source": "plantagedok"
-  },
-  {
    "id": "recurring-1a6939c3bcf3",
    "title": "Tarot Sundays",
    "venue": "Café 40",
@@ -620,17 +582,6 @@
    "image": "https://assets.melkweg.nl/eventpages/9bbd8aeb-7f26-4cd8-bec1-a501852a13fe/Copy-of-R0019196.jpg",
    "kind": "event",
    "source": "melkweg"
-  },
-  {
-   "id": "mezrab-5042",
-   "title": "Tell, then show! – our storytelling jam",
-   "venue": "Mezrab",
-   "start": "2026-11-29T19:00:00+01:00",
-   "url": "https://mezrab.nl/events/tell-then-show-our-storytelling-jam-6/",
-   "category": "talk",
-   "status": "normal",
-   "kind": "event",
-   "source": "mezrab"
   },
   {
    "id": "amsterdamalternative-23338",
@@ -2416,6 +2367,17 @@
    "source": "ketelhuis"
   },
   {
+   "id": "joesgarage-fc98fb8cf98f",
+   "title": "Voku for financial support for those arrested in Athens at Tempi demonstration",
+   "venue": "Joe's Garage",
+   "start": "2026-12-03T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-03/voku-financial-support-those-arrested-athens-tempi",
+   "category": "food",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "mkz-21ba7c2bde45",
    "title": "MKZ Eetcafé",
    "venue": "MKZ",
@@ -3639,6 +3601,18 @@
    "source": "jazzin"
   },
   {
+   "id": "joesgarage-c1533631e6be",
+   "title": "Aman molli: Practice of east Mediterranean Music",
+   "venue": "Joe's Garage",
+   "start": "2026-12-04T21:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/aman-molli/2026-12-04/aman-molli-practice-east-mediterranean-music",
+   "category": "other",
+   "end": "2026-12-04T23:55:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "jazzin-2317736",
    "title": "Sinterklaas Special",
    "venue": "Kompaszaal",
@@ -3844,6 +3818,18 @@
    "kind": "event",
    "subtitle": "Techno",
    "source": "thuishaven"
+  },
+  {
+   "id": "joesgarage-eee66c717979",
+   "title": "Give away shop",
+   "venue": "Joe's Garage",
+   "start": "2026-12-05T14:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-05/give-away-shop",
+   "category": "other",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke za 14:00",
+   "source": "joesgarage"
   },
   {
    "id": "rialto-7d8fdeb920fc",
@@ -4831,7 +4817,7 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/faust-1926-rbpc",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 39,00",
+   "price": "€ 31,00–€ 39,00",
    "image": "https://img.muziekgebouw.nl/NU0YzIN8jHp5PjmjQqVEGYdT1RmgypWuncYCOCMT7Hs/c:8000:4521:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzUyNV9vcmlnLkpQRw",
    "kind": "event",
    "subtitle": "Olga Pashchenko + Jed Wentz",
@@ -5512,6 +5498,18 @@
    "source": "rialto"
   },
   {
+   "id": "joesgarage-10394852c60d",
+   "title": "Dutch Language Exchange Class",
+   "venue": "Joe's Garage",
+   "start": "2026-12-09T16:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-09/dutch-language-exchange-class",
+   "category": "other",
+   "end": "2026-12-09T18:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "joesgarage-5e84ec490fcb",
    "title": "Tech Workers Coalition Public Gathering",
    "venue": "Joe's Garage",
@@ -6012,6 +6010,17 @@
    "kind": "event",
    "free": true,
    "source": "amsterdamalternative"
+  },
+  {
+   "id": "joesgarage-d1e087a71959",
+   "title": "Voku against Fortress Europe",
+   "venue": "Joe's Garage",
+   "start": "2026-12-10T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-10/voku-against-fortress-europe",
+   "category": "food",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
   },
   {
    "id": "melkweg-27791",
@@ -6960,6 +6969,18 @@
    "kind": "event",
    "free": true,
    "source": "jazzin"
+  },
+  {
+   "id": "joesgarage-dc1c18829ce5",
+   "title": "Aman molli: Practice of east Mediterranean Music",
+   "venue": "Joe's Garage",
+   "start": "2026-12-11T21:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/aman-molli/2026-12-11/aman-molli-practice-east-mediterranean-music",
+   "category": "other",
+   "end": "2026-12-11T23:55:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
   },
   {
    "id": "jazzin-2317738",
@@ -8546,6 +8567,17 @@
    "price": "€15",
    "kind": "event",
    "source": "jazzin"
+  },
+  {
+   "id": "joesgarage-c55b8beb70a4",
+   "title": "Voku for Vrankrijk's roof renovation",
+   "venue": "Joe's Garage",
+   "start": "2026-12-14T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-14/voku-vrankrijks-roof-renovation",
+   "category": "food",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
   },
   {
    "id": "melkweg-27761",
@@ -10254,6 +10286,18 @@
    "source": "jazzin"
   },
   {
+   "id": "joesgarage-0e16104a0b45",
+   "title": "Aman molli: Practice of east Mediterranean Music",
+   "venue": "Joe's Garage",
+   "start": "2026-12-18T21:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/aman-molli/2026-12-18/aman-molli-practice-east-mediterranean-music",
+   "category": "other",
+   "end": "2026-12-18T23:55:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "melkweg-28713",
    "title": "Funkshun Nightmarket",
    "venue": "Melkweg",
@@ -11473,6 +11517,17 @@
    "source": "frascati"
   },
   {
+   "id": "joesgarage-1d269051a6f6",
+   "title": "Movie night: The Thing (John Carpenter, 1982)",
+   "venue": "Joe's Garage",
+   "start": "2026-12-20T20:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-20/movie-night-thing-john-carpenter-1982",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "jazzin-2321817",
    "title": "The Joe Cuba Legacy Septet • Salsa Night",
    "venue": "ZOJazz Stage",
@@ -12079,6 +12134,18 @@
    "source": "amsterdamalternative"
   },
   {
+   "id": "joesgarage-a2779b4f8c40",
+   "title": "Dutch Language Exchange Class",
+   "venue": "Joe's Garage",
+   "start": "2026-12-23T16:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-23/dutch-language-exchange-class",
+   "category": "other",
+   "end": "2026-12-23T18:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "cavia-711346528217",
    "title": "Dag van de Korte Film: Nederlands Kinderprogramma (7+)",
    "venue": "Filmhuis Cavia",
@@ -12498,6 +12565,18 @@
    "source": "pllek"
   },
   {
+   "id": "joesgarage-767a05565c45",
+   "title": "Cleaning day",
+   "venue": "Joe's Garage",
+   "start": "2026-12-27T12:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-27/cleaning-day",
+   "category": "film",
+   "end": "2026-12-27T18:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "pllek-aa9737197647",
    "title": "Ruige Rakkers Pllek | Technika10",
    "venue": "Pllek",
@@ -12601,6 +12680,17 @@
    "source": "paradiso"
   },
   {
+   "id": "joesgarage-e81c86ae9268",
+   "title": "Movie night: I Hired a Contract Killer (Aki Kaurismäki, 1990)",
+   "venue": "Joe's Garage",
+   "start": "2026-12-27T20:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-27/movie-night-i-hired-contract-killer-aki-kaurismaki-1990",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
+  },
+  {
    "id": "ketelhuis-9f4b97c4c1b0",
    "title": "You Can See Everything",
    "venue": "Het Ketelhuis",
@@ -12691,6 +12781,17 @@
    "kind": "event",
    "subtitle": "Dolfijn met benen",
    "source": "amsterdamalternative"
+  },
+  {
+   "id": "joesgarage-9a3771f31a07",
+   "title": "Benefit voku for squatters legal costs",
+   "venue": "Joe's Garage",
+   "start": "2026-12-28T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-28/benefit-voku-squatters-legal-costs",
+   "category": "food",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage"
   },
   {
    "id": "mezrab-5074",
@@ -13910,6 +14011,18 @@
    "source": "ita"
   },
   {
+   "id": "westergas-8760abc913f8",
+   "title": "Open Podium",
+   "venue": "Westergas",
+   "start": "2027-01-07T20:00:00+01:00",
+   "url": "https://www.comedytrain.nl/",
+   "category": "other",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Comedytrain - Westergas",
+   "source": "westergas"
+  },
+  {
    "id": "kleinekomedie-3452-202701072015",
    "title": "Jawad Es Soufi",
    "venue": "De Kleine Komedie",
@@ -13963,6 +14076,18 @@
    "free": true,
    "subtitle": "Stichting Studio Bruijs/Annelinde Bruijs/Maartje Wortel/Suze Milius · pay what you can",
    "source": "bellevue"
+  },
+  {
+   "id": "mezrab-4886",
+   "title": "Mezrab Friday Night Storytelling",
+   "venue": "Mezrab",
+   "start": "2027-01-08T19:00:00+01:00",
+   "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-01-08/",
+   "category": "talk",
+   "end": "2027-01-08T22:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "mezrab"
   },
   {
    "id": "tolhuistuin-2a6f30175351",
@@ -14154,6 +14279,18 @@
    "kind": "event",
    "subtitle": "Queer pop party",
    "source": "paradiso"
+  },
+  {
+   "id": "mezrab-5099",
+   "title": "The Original Mezrab Comedy Night",
+   "venue": "Mezrab",
+   "start": "2027-01-09T19:00:00+01:00",
+   "url": "https://mezrab.nl/events/the-original-mezrab-comedy-night-32/",
+   "category": "theatre",
+   "end": "2027-01-09T21:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "mezrab"
   },
   {
    "id": "frascati-3301-202701091930",
