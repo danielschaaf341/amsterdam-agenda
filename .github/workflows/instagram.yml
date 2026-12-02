@@ -5,7 +5,7 @@ name: Instagram inbox
 # (instagram/PROCESS.md) and writes events into instagram/events.json on main.
 on:
   schedule:
-    - cron: "17 18 * * 0"   # Sunday evening (UTC)
+    - cron: "17 3 * * *"    # daily, ~04:17 Amsterdam (before the 06:00 agenda update)
   workflow_dispatch: {}
 
 permissions:
