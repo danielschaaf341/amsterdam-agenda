@@ -29,7 +29,7 @@ const state = {
   search: "",
   clubMode: store.get("clubMode", "on"),          // on | only | off
   freeOnly: store.get("freeOnly", false),
-  design: "standaard",
+  design: "beeld",
   weekOffset: 0,
   mapDay: /^\d{4}-\d{2}-\d{2}$/.test(urlParams.get("dag") || "") ? urlParams.get("dag") : null,  // null = today
   mapRange: "day",                                  // day | weekend | week
@@ -317,8 +317,8 @@ function renderDayStrip(keys) {
 }
 
 function setDesign(name) {
-  const ok = ["standaard", "poster", "compact", "beeld"];
-  state.design = ok.includes(name) ? name : "standaard";
+  const ok = ["beeld", "compact"];             // user choice Dec 2026: beeld default, compact as option
+  state.design = ok.includes(name) ? name : "beeld";
   document.documentElement.dataset.design = state.design;
   document.querySelectorAll(".design-pick button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.design === state.design)));
   store.set("design", state.design);
@@ -537,7 +537,7 @@ function bind() {
     if (!d) return;
     setDesign(d); render();
   });
-  setDesign(new URLSearchParams(location.search).get("design") || store.get("design", "standaard"));
+  setDesign(new URLSearchParams(location.search).get("design") || store.get("design", "beeld"));
   $("#free-btn").addEventListener("click", () => {
     state.freeOnly = !state.freeOnly; store.set("freeOnly", state.freeOnly); render();
   });
