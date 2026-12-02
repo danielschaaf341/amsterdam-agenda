@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T20:14:37+01:00",
+ "generated": "2026-12-02T22:19:33+01:00",
  "window_days": 42,
- "count": 1326,
+ "count": 1319,
  "events": [
   {
    "id": "eye-1633828",
@@ -232,21 +232,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "joesgarage-f897b2bf5ef8",
-   "title": "Joe's Salon",
-   "venue": "Joe's Garage",
-   "start": "2026-12-02T15:00:00+01:00",
-   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-02/joes-salon",
-   "category": "food",
-   "status": "normal",
-   "price": "op donatie",
-   "kind": "weekly",
-   "free": true,
-   "subtitle": "Elke wo 15:00",
-   "source": "joesgarage",
-   "added": "2026-12-02"
-  },
-  {
    "id": "recurring-5881cc1ac209",
    "title": "Community Kitchen: vegan diner (op donatie)",
    "venue": "De Sering",
@@ -344,19 +329,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "mezrab-4828",
-   "title": "Open Stage Storytelling Night",
-   "venue": "Mezrab",
-   "start": "2026-12-02T19:00:00+01:00",
-   "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-02/",
-   "category": "talk",
-   "end": "2026-12-02T21:30:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "mezrab",
-   "added": "2026-12-02"
-  },
-  {
    "id": "amsterdamalternative-23368",
    "title": "Zine Nite Amsterdam",
    "venue": "Nieuwland",
@@ -395,7 +367,7 @@
    "category": "music",
    "end": "2026-12-02T23:30:00+01:00",
    "status": "normal",
-   "price": "€ 18,00",
+   "price": "€ 18",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1391359/Abel-Ghekiere-IG-d53d.png",
    "kind": "event",
    "subtitle": "Abel Ghekiere",
@@ -430,34 +402,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "zwijger-leven-met-straffeloosheid",
-   "title": "Special: Leven met straffeloosheid",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-02T19:30:00+01:00",
-   "url": "https://dezwijger.nl/programma/leven-met-straffeloosheid",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/10/Mosab-Shawer-Activestills-scaled.jpg",
-   "kind": "event",
-   "subtitle": "Een avond over leven onder bezetting, groeiend geweld en de gevolgen van straffeloosheid in Palestina. · IJzaal PDZ",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "zwijger-trendrede-2027",
-   "title": "Special: Trendrede 2027",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-02T19:30:00+01:00",
-   "url": "https://dezwijger.nl/programma/trendrede-2027",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/Untitled.001-e1794836369301.png",
-   "kind": "event",
-   "subtitle": "Wat zegt de onderstroom van vandaag over het Nederland van morgen? · Grote Zaal PDZ",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
    "id": "paradiso-2886729",
    "title": "Joshua Burnside",
    "venue": "Paradiso",
@@ -469,21 +413,6 @@
    "kind": "event",
    "subtitle": "Ierse folk van gerenommeerd songwriter",
    "source": "paradiso",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "ita-864",
-   "title": "Een groter verhaal",
-   "venue": "Stadsschouwburg (ITA)",
-   "start": "2026-12-02T19:30:00+01:00",
-   "url": "https://ita.nl/nl/voorstellingen/een-groter-verhaal",
-   "category": "theatre",
-   "end": "2026-12-02T21:10:00+01:00",
-   "status": "sold_out",
-   "image": "https://media.ita.nl/media/bureauvergezicht_een-groter-verhaal-c-brian-elstak_liggend.jpg?guid=85829012-0010-4778-8538-1c7fcb684c67",
-   "kind": "event",
-   "subtitle": "Bureau Vergezicht / Theater Rotterdam · Theater",
-   "source": "ita",
    "added": "2026-12-02"
   },
   {
@@ -584,35 +513,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "zwijger-whitewash-city-tirana-albania",
-   "title": "Albania & The Flamingo Revolution 2: Whitewash City – Tirana (Albania)",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-02T20:00:00+01:00",
-   "url": "https://dezwijger.nl/programma/whitewash-city-tirana-albania",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/08/IMG_1621-scaled.jpg",
-   "kind": "event",
-   "subtitle": "An evening on the complicity of architects and bankers from the Netherlands in the corruption that caused The Flamingo Revolution. · Independent School for the City, Rotterdam",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "splendor-111711782",
-   "title": "Händel's Divine Recycling",
-   "venue": "Splendor",
-   "start": "2026-12-02T20:00:00+01:00",
-   "url": "https://splendor.stager.co/shop/default/events/111711782",
-   "category": "music",
-   "end": "2026-12-02T21:10:00+01:00",
-   "status": "normal",
-   "price": "€ 12,00–€ 20,00",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1455353/261202-duet-SA-LR-fc5f.jpg",
-   "kind": "event",
-   "source": "splendor",
-   "added": "2026-12-02"
-  },
-  {
    "id": "westergas-65a9c1bc7a71",
    "title": "Nia Archives",
    "venue": "Westergas",
@@ -662,19 +562,6 @@
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "bimhuis-5af3a7db8ed1",
-   "title": "Martyn3024",
-   "venue": "Bimhuis",
-   "start": "2026-12-02T20:30:00+01:00",
-   "url": "https://www.bimhuis.nl/agenda/martyn3024/",
-   "category": "jazz",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Bijzondere set van invloedrijke elektronische pionier met live-instrumenten.",
-   "source": "bimhuis",
    "added": "2026-12-02"
   },
   {
@@ -758,21 +645,6 @@
    "kind": "event",
    "subtitle": "GroundBreakers · Theaterzaal",
    "source": "mozaiek",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "ita-1192",
-   "title": "Het incident",
-   "venue": "Stadsschouwburg (ITA)",
-   "start": "2026-12-02T20:30:00+01:00",
-   "url": "https://ita.nl/nl/voorstellingen/het-incident",
-   "category": "theatre",
-   "end": "2026-12-02T21:45:00+01:00",
-   "status": "sold_out",
-   "image": "https://media.ita.nl/media/het-incident_pers_fee-golin-.jpg?guid=4ba916f4-9989-4882-bfbe-147e02bc3acf",
-   "kind": "event",
-   "subtitle": "ITA / June Yanez / Leila Sahir / Zephyr Brüggen · Theater",
-   "source": "ita",
    "added": "2026-12-02"
   },
   {
@@ -3291,8 +3163,8 @@
    "start": "2026-12-05T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/de-theatertroep-1jsk",
    "category": "theatre",
-   "status": "normal",
-   "price": "€ 14,00–€ 28,00",
+   "status": "sold_out",
+   "price": "€ 14,00–€ 26,00",
    "image": "https://img.dekleinekomedie.nl/DcIi3c32lVXe4qrlWazC6-H5edL0NKcRuQr4avQSEs4/c:4000:2257:nowe:0:199/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzMl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Fuck pakjesavond",
@@ -5215,6 +5087,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "joesgarage-f897b2bf5ef8",
+   "title": "Joe's Salon",
+   "venue": "Joe's Garage",
+   "start": "2026-12-09T15:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-09/joes-salon",
+   "category": "food",
+   "status": "normal",
+   "price": "op donatie",
+   "kind": "weekly",
+   "free": true,
+   "subtitle": "Elke wo 15:00",
+   "source": "joesgarage",
+   "added": "2026-12-02"
+  },
+  {
    "id": "rialto-2223",
    "title": "You Can See Everything (Voorpremière)",
    "venue": "Rialto De Pijp",
@@ -6065,7 +5952,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-10T23:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -6081,7 +5968,7 @@
    "category": "theatre",
    "status": "sold_out",
    "price": "€ 21,00–€ 23,50",
-   "image": "https://img.bijlmerparktheater.nl/Q1CPY7YdnfGqoyiH5tgrLUSPdps3xbVRAcb_SRnZU2I/c:2401:1357:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMDI3M19vcmlnLmpwZw",
+   "image": "https://img.bijlmerparktheater.nl/6gy-2jK2_yxx9UXbXHdBo05e4r8HaG94xjA1Ec5FGWU/c:5000:2826:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTgyM19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Orkater & Bijlmer Parktheater · De Suriname-trilogie",
    "source": "bijlmerparktheater",
@@ -6729,7 +6616,7 @@
    "category": "theatre",
    "status": "normal",
    "price": "€ 21,00–€ 23,50",
-   "image": "https://img.bijlmerparktheater.nl/Q1CPY7YdnfGqoyiH5tgrLUSPdps3xbVRAcb_SRnZU2I/c:2401:1357:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMDI3M19vcmlnLmpwZw",
+   "image": "https://img.bijlmerparktheater.nl/6gy-2jK2_yxx9UXbXHdBo05e4r8HaG94xjA1Ec5FGWU/c:5000:2826:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTgyM19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Orkater & Bijlmer Parktheater · De Suriname-trilogie",
    "source": "bijlmerparktheater",
@@ -7550,7 +7437,7 @@
    "category": "theatre",
    "status": "sold_out",
    "price": "€ 21,00–€ 23,50",
-   "image": "https://img.bijlmerparktheater.nl/Q1CPY7YdnfGqoyiH5tgrLUSPdps3xbVRAcb_SRnZU2I/c:2401:1357:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMDI3M19vcmlnLmpwZw",
+   "image": "https://img.bijlmerparktheater.nl/6gy-2jK2_yxx9UXbXHdBo05e4r8HaG94xjA1Ec5FGWU/c:5000:2826:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTgyM19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Orkater & Bijlmer Parktheater · De Suriname-trilogie",
    "source": "bijlmerparktheater",
@@ -9938,6 +9825,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-2342716",
+   "title": "Tuesday jazz with Corinna Kramer (vocals) en Michael Anderson (sax)",
+   "venue": "Elsa's Café",
+   "start": "2026-12-15T21:30:00+01:00",
+   "url": "https://www.elsascafe.nl/",
+   "category": "jazz",
+   "end": "2026-12-15T23:59:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "jazzin",
+   "added": "2026-12-02"
+  },
+  {
    "id": "bimhuis-57a0583a0535",
    "title": "Tuesday Jam",
    "venue": "Bimhuis",
@@ -10971,7 +10873,7 @@
    "url": "https://depijp.rialtofilm.nl/nl/films/you-can-see-everything",
    "category": "film",
    "end": "2026-12-17T23:35:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://depijp.rialtofilm.nl/prod/media/you-can-see-everything-poster.jpg?guid=f55e2962-831e-4074-b1d6-aa730bed53b5",
    "kind": "event",
    "source": "rialto",
@@ -11990,7 +11892,7 @@
    "start": "2026-12-19T14:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43931230-kerstmatinee-sing-along-met-loes-luca",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -17263,7 +17165,7 @@
    "category": "music",
    "status": "normal",
    "price": "€ 16,50–€ 19,00",
-   "image": "https://img.bijlmerparktheater.nl/PRmj1fwD0_ddyjzDYQw6YzDvYBFjsDS1doB4U2XSE5k/c:1592:899/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTYzMF9vcmlnLmpwZw",
+   "image": "https://img.bijlmerparktheater.nl/QRKLM_YBBOYpNneEd8D6XhtWxRCHdwt0upFa-aA6nEk/c:5799:3277:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTgyMl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Musical Heritage International",
    "source": "bijlmerparktheater",
