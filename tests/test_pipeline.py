@@ -98,3 +98,42 @@ def test_is_free():
     assert is_free(mk(subtitle="Elke ma 18:00 · vegan diner op donatie"))
     assert is_free(mk(title="Concert – vrije toegang"))
     assert not is_free(mk(title="Free Your Mind (techno)"))
+
+
+def test_cross_source_duplicates_are_merged():
+    from datetime import datetime
+    from run import dedupe, similar_titles
+    from scrapers.base import TZ, Event
+
+    def ev(i, src, title, venue, h, m=0, **kw):
+        e = Event(id=f"{src}-{i}", title=title, venue=venue, start=datetime(2026, 12, 3, h, m, tzinfo=TZ),
+                  url="https://x", category="other", **kw)
+        e.source = src
+        return e
+    evs = [
+        ev(1, "amsterdamalternative", "Cunt & Kunst", "Plantage Dok", 15, price="gratis"),
+        ev(2, "plantagedok", "Dok Night - feministisch kunstfestival Cunt & Kunst", "Plantage Dok", 15),
+        ev(3, "jazzin", "Jazz Thursdays w/ Amsterdam Jazz Trio", "Volkshotel", 20),
+        ev(4, "jazzin", "Jazz Thursdays w/ Jula Kalshoven", "Volkshotel", 20),   # same source → both stay
+        ev(5, "framerframed", "Lancering: Girl Reader", "Framer Framed", 19),
+        ev(6, "amsterdamalternative", "Launch: Girl Reader", "Framer Framed", 19),
+        ev(7, "paradiso", "Jam", "Paradiso", 20),
+        ev(8, "jazzin", "Jam Session Night", "Paradiso", 23),                 # 3 h apart → stays
+    ]
+    out = {e.id for e in dedupe(evs)}
+    assert "plantagedok-2" in out and "amsterdamalternative-1" not in out
+    kept = next(e for e in dedupe(evs) if e.id == "plantagedok-2")
+    assert kept.price == "gratis"                                          # filled in from the duplicate
+    assert {"jazzin-3", "jazzin-4", "paradiso-7", "jazzin-8"} <= out
+    assert "framerframed-5" in out and "amsterdamalternative-6" not in out
+    assert not similar_titles("Seda Yüz Stand Up", "Comedy Night in English")
+
+
+def test_notify_lists_sources_failing_twice():
+    import notify
+    st = {"generated": "2026-12-07T06:05:00+01:00", "venues": {
+        "melkweg": {"name": "Melkweg", "error": "ValueError: x", "fail_streak": 2},
+        "pllek": {"name": "Pllek", "error": "ConnectionError", "fail_streak": 1},       # once: not yet
+        "lab111": {"name": "LAB111", "disabled": True, "error": "x", "fail_streak": 9},  # disabled: ignore
+        "bimhuis": {"name": "Bimhuis", "error": None, "fail_streak": 0}}}
+    assert [k for k, _ in notify.broken(st)] == ["melkweg"]

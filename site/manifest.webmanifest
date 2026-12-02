@@ -1,0 +1,20 @@
+{
+  "name": "Amsterdam Agenda",
+  "short_name": "Agenda",
+  "description": "Alle events van favoriete Amsterdamse plekken in één agenda.",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#d6402b",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Week", "url": "./?view=week", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Kaart", "url": "./?view=kaart", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

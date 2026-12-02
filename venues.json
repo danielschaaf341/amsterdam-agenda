@@ -164,6 +164,12 @@
    "address": "Oosterdokskade 151, 1011 DL, Amsterdam",
    "source": "eigen site"
   },
+  "Dam": {
+   "lat": 52.373116,
+   "lng": 4.892351,
+   "address": "Dam, Amsterdam",
+   "source": "osm"
+  },
   "De Appel": {
    "lat": 52.352628,
    "lng": 4.906321,
@@ -376,6 +382,12 @@
    "lng": 4.824222,
    "address": "Basisweg 63, 1043 AN, Amsterdam",
    "source": "osm:adres"
+  },
+  "Lotti's Amsterdam": {
+   "lat": 52.37181,
+   "lng": 4.88739,
+   "address": "Herengracht 255, Amsterdam",
+   "source": "osm"
   },
   "Maloe Melo": {
    "lat": 52.370056,
@@ -764,7 +776,8 @@
   "Cafe Parisius": "Café Parisius",
   "Elsa's Cafe": "Elsa's Café",
   "Het Badhuistheater": "Mike's Badhuistheater",
-  "De Boule de Boule": "De Boule De Boule"
+  "De Boule de Boule": "De Boule De Boule",
+  "Tolhuis": "Tolhuistuin"
  },
  "not_on_map": {
   "ADM Noord – 't Groene Veld": "adres onbekend",
@@ -780,6 +793,7 @@
   "WG-terrein": "adres onbekend",
   "Woonruimte Coöperatief": "adres onbekend",
   "Contra Amsterdam": "adres onbekend (zelfde als Contra)",
-  "SpareKey": "adres onbekend"
+  "SpareKey": "adres onbekend",
+  "t.o. pont van Amsterdam Noord": "vage plek ('tegenover de pont'); geen adres"
  }
 }

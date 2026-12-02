@@ -17,6 +17,7 @@ import sys
 import time
 import traceback
 import unicodedata
+from difflib import SequenceMatcher
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -48,7 +49,55 @@ def _event_from_dict(d: dict) -> Event:
                     "end": datetime.fromisoformat(d["end"]) if d.get("end") else None})
 
 
+AGGREGATORS = {"jazzin", "amsterdamalternative", "instagram"}   # lose against a venue's own scraper
+
+
+def _ascii(text: str) -> str:
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+
+
+def _venue_aliases() -> dict[str, str]:
+    path = ROOT / "venues.json"
+    if not path.exists():
+        return {}
+    return {k.casefold(): v for k, v in json.loads(path.read_text(encoding="utf-8")).get("aliases", {}).items()}
+
+
+def norm_venue(venue: str, aliases: dict[str, str]) -> str:
+    v = _ascii(aliases.get(venue.casefold(), venue))
+    v = re.sub(r"[^a-z0-9 ]", "", v)
+    return re.sub(r"^(het|de|the|cafe|theater)\s+", "", v).strip()
+
+
+def _words(title: str) -> list[str]:
+    return [w for w in re.sub(r"[^a-z0-9 ]", " ", _ascii(title)).split() if w]
+
+
+def similar_titles(a: str, b: str) -> bool:
+    """'Cunt & Kunst' ~ 'Dok Night - feministisch kunstfestival Cunt & Kunst'; 'Lancering: Girl Reader' ~
+    'Launch: Girl Reader'. Not: 'Jazz Thursdays w/ A' vs 'Jazz Thursdays w/ B' (those stay apart because
+    they come from the same source; across sources the overlap must cover the shorter title)."""
+    wa, wb = _words(a), _words(b)
+    ja, jb = " ".join(wa), " ".join(wb)
+    if not ja or not jb:
+        return False
+    if ja == jb or (min(len(ja), len(jb)) >= 6 and (ja in jb or jb in ja)):
+        return True
+    sa, sb = set(wa), set(wb)
+    small = min(len(sa), len(sb))
+    if small >= 2 and len(sa & sb) / small >= 0.75:
+        return True
+    return SequenceMatcher(None, ja, jb).ratio() >= 0.8
+
+
+def _richness(ev: Event) -> tuple:
+    return (ev.source not in AGGREGATORS, not ev.all_day, bool(ev.price), bool(ev.image), bool(ev.subtitle))
+
+
 def dedupe(events: list[Event]) -> list[Event]:
+    """Drop exact duplicates, then merge the same event coming from two different sources
+    (same venue incl. aliases, same day, ≤ 90 min apart or one without time, similar title).
+    The venue's own scraper wins over aggregators; missing price/image/subtitle are filled in."""
     by_id: dict[str, Event] = {}
     by_key: dict[tuple, Event] = {}
     for ev in events:
@@ -59,7 +108,33 @@ def dedupe(events: list[Event]) -> list[Event]:
             continue
         by_id[ev.id] = ev
         by_key[key] = ev
-    return list(by_id.values())
+    aliases = _venue_aliases()
+    groups: dict[tuple, list[Event]] = {}
+    for ev in by_id.values():
+        if ev.kind != "event":
+            continue
+        groups.setdefault((norm_venue(ev.venue, aliases), ev.start.astimezone(TZ).date()), []).append(ev)
+    drop: set[str] = set()
+    for evs in groups.values():
+        if len(evs) < 2 or len({e.source for e in evs}) < 2:
+            continue
+        evs.sort(key=_richness, reverse=True)
+        for i, keep in enumerate(evs):
+            if keep.id in drop:
+                continue
+            for other in evs[i + 1:]:
+                if other.id in drop or other.source == keep.source:
+                    continue
+                close = keep.all_day or other.all_day or abs((keep.start - other.start).total_seconds()) <= 90 * 60
+                if close and similar_titles(keep.title, other.title):
+                    drop.add(other.id)
+                    keep.price = keep.price or other.price
+                    keep.image = keep.image or other.image
+                    keep.subtitle = keep.subtitle or other.subtitle
+                    log.debug("duplicate: %s (%s) = %s (%s)", other.title, other.source, keep.title, keep.source)
+    if drop:
+        log.info("merged %d cross-source duplicates", len(drop))
+    return [ev for ev in by_id.values() if ev.id not in drop]
 
 
 def save_fixture(name: str, raw) -> None:
@@ -167,6 +242,8 @@ def main(argv=None) -> int:
                 entry["stale"] = bool(kept)
                 if kept:
                     log.info("[%s] kept %d events from the previous run", mod.NAME, len(kept))
+            # consecutive failed runs (for the "bron kapot" GitHub issue, see notify.py)
+            entry["fail_streak"] = ((old_status.get(mod.NAME) or {}).get("fail_streak", 0) + 1) if entry["error"] else 0
             status[mod.NAME] = entry
     finally:
         client.close()

@@ -10,10 +10,11 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["site/**", "scrapers/**", "run.py", "ics.py", "build.py", "recurring.json", "venues.json", "instagram/events.json", ".github/workflows/update.yml"]
+    paths: ["site/**", "scrapers/**", "run.py", "ics.py", "build.py", "recurring.json", "venues.json", "notify.py", "instagram/events.json", ".github/workflows/update.yml"]
 
 permissions:
   contents: write   # commit refreshed data/ back to the repo
+  issues: write     # notify.py: one issue when a source keeps failing
   pages: write
   id-token: write
 
@@ -33,7 +34,7 @@ jobs:
       # instead of "only at 06:00" the guard asks: has the data already been refreshed today (Amsterdam)?
       - uses: actions/checkout@v4
 
-      - name: Guard (scheduled runs: once per Monday)
+      - name: "Guard (scheduled runs: once per Monday)"
         id: guard
         run: |
           today=$(TZ=Europe/Amsterdam date +%Y-%m-%d)
@@ -78,6 +79,13 @@ jobs:
             git pull --rebase -X theirs origin main && git push && break
             echo "push attempt $i failed, retrying"; sleep $((i * 10))
           done
+
+      - name: Report broken sources (GitHub issue)
+        if: steps.guard.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python notify.py
 
       - name: Build site
         if: steps.guard.outputs.run == 'true'

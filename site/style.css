@@ -123,6 +123,12 @@ main { padding: 0 16px 24px; max-width: 900px; margin: 0 auto; }
 .ev-status.cancelled { background: #b3261e; color: #fff; }
 .ev-sub { font-size: .85rem; color: var(--muted); margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .ev-sub:empty { display: none; }
+.ev-links { display: flex; gap: 10px; margin-top: 3px; font-size: .78rem; }
+.ev-links[hidden] { display: none; }
+.ev-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.ev-links a:hover { color: var(--text); text-decoration: underline; }
+.ev-links a.spotify:hover { color: #1db954; }
+html[data-design="compact"] .ev-links { display: none; }
 .star {
   border: 0; background: none; font-size: 1.35rem; line-height: 1; width: 36px; height: 36px;
   color: var(--muted); border-radius: 50%;
@@ -182,6 +188,11 @@ main { padding: 0 16px 24px; max-width: 900px; margin: 0 auto; }
 .foot { border-top: 1px solid var(--line); padding: 16px; font-size: .85rem; color: var(--muted); max-width: 900px; margin: 0 auto; }
 .foot a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .foot summary { cursor: pointer; }
+.install-tip { line-height: 1.5; }
+.install-tip[hidden] { display: none; }
+.install-tip button { margin-left: 8px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-text);
+  border-radius: 999px; padding: 3px 12px; font-size: .82rem; font-weight: 600; }
+.install-tip button[hidden] { display: none; }
 .foot table { width: 100%; border-collapse: collapse; margin-top: 8px; }
 .foot td, .foot th { text-align: left; padding: 4px 4px; border-bottom: 1px solid var(--line); }
 .foot th { font-weight: 600; }

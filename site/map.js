@@ -235,7 +235,9 @@
     const extra = [ev.kind === "series" && ev._endDay ? "t/m " + fmtShort.format(keyToDate(ev._endDay)) : "",
       ev.kind === "weekly" ? "vaste prik" : "", price].filter(Boolean).join(" · ");
     if (extra) meta.append(" · " + extra);
-    body.append(title, meta);
+    const links = document.createElement("div"); links.className = "ev-links";
+    addListenLinks(links, ev);
+    body.append(title, meta, links);
     const star = document.createElement("button"); star.className = "star"; starButton(star, ev);
     a.append(time, body, star);
     return a;

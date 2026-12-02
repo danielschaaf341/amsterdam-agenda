@@ -153,6 +153,24 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
   `status.json → unmapped_venues`; the site shows "Niet op de kaart: …"): look up the address, add it
   under `venues` (or `not_on_map`). `tests/test_venues_map.py` checks fixture venues + the Amsterdam bbox.
 
+## App, listen links, dedupe, notifications
+
+- **Installable app (PWA)**: `site/manifest.webmanifest`, `site/icons/`, `site/sw.js` (network-first for
+  same-origin files, cached copy offline; map tiles/fonts are not cached by us). Footer shows install tips
+  (+ an install button where the browser fires `beforeinstallprompt`). Bump `CACHE` in sw.js only when the
+  cache layout changes – content updates arrive anyway (network-first).
+- **Listen links**: music/club/jazz events get "♪ Spotify · ▶ YouTube" search links; `artistQuery()` in
+  app.js takes the act from the title (after `w/`, `presents`, a series name before `:`; before `+`, `–`,
+  `leidt/speelt`, …). Generic titles (jam, open mic) get none.
+- **Dedupe** (`run.py: dedupe`): exact duplicates, then cross-source merges: same venue (incl. venues.json
+  aliases), same day, ≤ 90 min apart, `similar_titles()`. The venue's own scraper beats `AGGREGATORS`
+  (jazzin, amsterdamalternative, instagram); price/image/subtitle are filled in from the dropped copy.
+  Two items from the **same** source are never merged (matinee + evening shows).
+- **Broken-source notification**: status.json keeps `fail_streak` per source; `notify.py` (workflow step,
+  `GH_TOKEN`) opens one issue labelled `bron-kapot` when a source failed ≥ 2 runs in a row, comments when
+  a new one breaks, closes it when all work again. `python notify.py --dry-run` prints the text.
+- `MAY_BE_EMPTY = True` on a module: 0 events is not an error (small venues with empty agendas).
+
 ## Quirks worth remembering
 
 - De Balie `vo.date_time_raw` says `+00:00` but is local time → `parse_iso(…, assume_local=True)`.
@@ -164,5 +182,8 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
 - Rialto 'verwacht' programs are placeholders (00:00, location "Onbekend.") → not events.
 - jazzin's De Richel data was wrong (invented café nights, duplicate titles) → `richel.py` (WP REST
   `evenementen` + detail pages for time/price); De Richel is in `jazzin.OWN_SCRAPER_VENUES`.
+- Melkweg serves GitHub Actions an empty 200 page now and then → `melkweg.URLS` tries /en/ and no-www too.
+- Workflow guard: GitHub starts Monday's cron hours late; scheduled runs proceed unless data/events.json was
+  already generated today (Amsterdam). Quote step names that contain a colon (YAML!).
 - Radar descriptions: only clear phrases count as free ("donation", "free entry"); "collecting
   DONATIONS for …" (plural, a donation drive) does not.
