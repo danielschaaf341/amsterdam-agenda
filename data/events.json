@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:19:33+01:00",
+ "generated": "2026-12-02T22:34:23+01:00",
  "window_days": 42,
  "count": 1319,
  "events": [
@@ -562,19 +562,6 @@
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "comedycafe-10003590-1796243400-1796250600",
-   "title": "Seda Yüz Stand Up",
-   "venue": "Comedy Café",
-   "start": "2026-12-02T20:30:00+01:00",
-   "url": "https://www.comedycafe.nl/agenda/seda-yuz-stand-up/",
-   "category": "theatre",
-   "end": "2026-12-02T22:30:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "comedycafe",
    "added": "2026-12-02"
   },
   {
@@ -6326,6 +6313,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "richel-13007",
+   "title": "De Interventie",
+   "venue": "Theater De Richel",
+   "start": "2026-12-11T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/de-interventie-3/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Comedy, Theater",
+   "source": "richel",
+   "added": "2026-12-02"
+  },
+  {
    "id": "westergas-httpswwwzanzaranl20261211",
    "title": "Theatercircus Zanzara brengt de magie van de speelgoedfabriek naar Amsterdam",
    "venue": "Westergas",
@@ -6746,19 +6747,6 @@
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "richel-13007",
-   "title": "De Interventie",
-   "venue": "Theater De Richel",
-   "start": "2026-12-11T20:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/de-interventie-3/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Comedy, Theater",
-   "source": "richel",
    "added": "2026-12-02"
   },
   {
@@ -15613,6 +15601,19 @@
    "free": true,
    "subtitle": "Boys Won't Be Boys · pay what you can",
    "source": "bellevue",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "comedycafe-10003616-1798491600-1798498800",
+   "title": "BETWIXMAS COMEDY WEEK: Masters of Comedy",
+   "venue": "Comedy Café",
+   "start": "2026-12-28T21:00:00+01:00",
+   "url": "https://www.comedycafe.nl/agenda/masters-of-comedy-17/",
+   "category": "theatre",
+   "end": "2026-12-28T23:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "comedycafe",
    "added": "2026-12-02"
   },
   {
