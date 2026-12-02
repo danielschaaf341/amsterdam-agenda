@@ -2,10 +2,11 @@ name: Update agenda
 
 on:
   schedule:
-    # Monday 06:00 Europe/Amsterdam. Cron is UTC, so run at both 04:00 (summer, CEST)
-    # and 05:00 (winter, CET); the "time guard" step lets only the right one through.
+    # Monday ~06:00 Europe/Amsterdam (04:00 UTC in summer, 05:00 in winter); the guard step makes sure
+    # only the first run that actually starts on a Monday refreshes the data. 07:00 UTC is a fallback.
     - cron: "0 4 * * 1"
     - cron: "0 5 * * 1"
+    - cron: "0 7 * * 1"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -28,19 +29,21 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
-      - name: Time guard (only 06:00 Amsterdam for scheduled runs)
+      # Scheduled runs: GitHub often starts cron jobs hours late (Nov 30: 00:11, 14:55, 16:23 UTC), so
+      # instead of "only at 06:00" the guard asks: has the data already been refreshed today (Amsterdam)?
+      - uses: actions/checkout@v4
+
+      - name: Guard (scheduled runs: once per Monday)
         id: guard
         run: |
-          hour=$(TZ=Europe/Amsterdam date +%H)
-          echo "Amsterdam hour: $hour"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" != "06" ]; then
+          today=$(TZ=Europe/Amsterdam date +%Y-%m-%d)
+          generated=$(python3 -c "import json;print(json.load(open('data/events.json'))['generated'][:10])" 2>/dev/null || echo none)
+          echo "today=$today data generated=$generated event=${{ github.event_name }}"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$generated" = "$today" ]; then
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
-
-      - uses: actions/checkout@v4
-        if: steps.guard.outputs.run == 'true'
 
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.run == 'true'

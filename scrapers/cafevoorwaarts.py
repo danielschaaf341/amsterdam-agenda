@@ -9,6 +9,7 @@ NAME = "cafevoorwaarts"
 VENUE = "Café Voorwaarts"
 HOMEPAGE = "https://cafevoorwaarts.nl/index.php/agenda/"
 FEED = "https://cafevoorwaarts.nl/?post_type=tribe_events&ical=1&eventDisplay=list"
+MAY_BE_EMPTY = True  # small café: weeks without upcoming events are normal (checked via their REST API, Dec 2026)
 CATEGORY_MAP = {"expositie": "other", "muziek": "music", "live muziek": "music", "dj": "club", "film": "film",
                 "lezing": "talk", "quiz": "other", "theater": "theatre", "jazz": "jazz"}
 

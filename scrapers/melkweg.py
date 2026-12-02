@@ -17,8 +17,19 @@ PROFILE_CATEGORY = {
 }
 
 
+# From GitHub Actions the agenda page often comes back as an empty 200 (CloudFront); try the same
+# agenda under its other addresses before giving up (run.py then keeps last week's Melkweg events).
+URLS = (HOMEPAGE, "https://www.melkweg.nl/en/agenda/", "https://melkweg.nl/nl/agenda/")
+
+
 def fetch(client, today: date) -> str:
-    return client.get_text(HOMEPAGE)
+    sizes = []
+    for url in URLS:
+        html = client.get_text(url)
+        if "__NEXT_DATA__" in html:
+            return html
+        sizes.append(f"{url} → {len(html)} bytes")
+    raise ValueError("no __NEXT_DATA__ on any Melkweg agenda URL: " + "; ".join(sizes))
 
 
 def _initial_events(html: str) -> list[dict]:

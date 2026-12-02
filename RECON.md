@@ -75,6 +75,17 @@ Recon date: 2026-11-23. Build status updated after phase 2–4 (see "Status" col
 | De Peper | – | closed since 1 July 2023 | ✗ |
 | Sugar Factory | – | sugarfactory.nl is a Zaanstreek events venue, not the club | ✗ |
 | Cinecenter | – | no specials page (only 'Film van de week', newsletter) | ⛔ |
+| Comedy Café | `comedycafe` | Events Calendar iCal (`_tribe.py`) | ✅ |
+| Maloe Melo | `maloemelo` | Events Calendar iCal (`_tribe.py`); skipped in jazzin | ✅ |
+| Bourbon Street | `bourbonstreet` | HTML `div.agenda-item` on /shows/ (`_cards`); only the current week is published | ✅ |
+| Het Concertgebouw | `concertgebouw` | HTML cards `/concerten-en-tickets?page=N` (15 per page, `<time datetime>` UTC) | ✅ |
+| Q-Factory | `qfactory` | Next.js RSC payload (Storyblok stories, component=event, startTime) on q-factory.com/nl | ✅ |
+| De Appel | `deappel` | HTML `div.teaser-event` (`_cards`, numeric dates '04.12.2026'); online items skipped | ✅ |
+| Café Voorwaarts | `cafevoorwaarts` | iCal; agenda often empty → `MAY_BE_EMPTY` | ✅ |
+| Waterhole | – | gigs page renders empty (also in a browser); WP REST has no gigs | ⛔ (Dec 2026) |
+| Marktkantine | – | domain now a casino spam site → venue gone | ✗ |
+| Café Alto, Toomler | – | sites don't respond from here | ⛔ |
+| Eye single specials | – | not in the server-rendered page, no public API found; only programme series | ⚠ |
 | Instagram accounts (`instagram/accounts.json`) | `instagram` | official Graph API Business Discovery (user's token, GitHub secrets IG_TOKEN/IG_USER_ID) → inbox branch → weekly Claude task reads posters → `instagram/events.json` | ⏳ waiting for token |
 
 ---

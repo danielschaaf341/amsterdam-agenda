@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Maloe Melo - ECPv6.18.5//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maloe Melo
+X-ORIGINAL-URL:https://www.maloemelo.com
+X-WR-CALDESC:Events for Maloe Melo
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-Robots-Tag:noindex
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20250330T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20251026T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20260329T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20261025T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20270328T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20271031T010000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261202T203000
+DTEND;TZID=Europe/Amsterdam:20261203T020000
+DTSTAMP:20261127T161640Z
+CREATED:20261127T161522Z
+LAST-MODIFIED:20261127T161640Z
+UID:3899-1796243400-1796263200@www.maloemelo.com
+SUMMARY:Herres op woensdag
+DESCRIPTION:Ola Rud and her Cosmic 5\nOla Rud and her Cosmic 5 are an international and intergalactic funk band based in Amsterdam\, founded by Ukrainian soul and jazz vocalist Ola Rud.\nWith all members coming from a jazz background\, each brings their own musical influences\, ranging from techno to neo-soul\, from free jazz to funk\, creating a fresh take\non raw\, old-school 70s grooves.\nCelebrating the soul power of funk&#39;s legacy and the rebellious spirit of rock &#39;n&#39; roll\, they bring electrifying energy to the stage.\nLine-up:\nOla Rud – vocals\nAgus Fulka – guitar\nEvan van der Feen – keys\nAviv Noam – alto saxophone\nAniol Torrents – bass guitar\nFrits Steeghs – drums \nGuy Salamon\nAmsterdam based drummer and band leader Guy Salamon is known for his ‘never too cool for any school’ idiosyncratic view on music. With his neo-traditional energetic\nmedieval-disco-jazz quintet\, he creates a musical adventure on stage that can only be described in many different ways.\n&quot;Caleidoscopische\, geniale gekte van de jazzdrummer en componist Guy Salamon. Zijn composities van swing\, punk naar polka zwieren rond in een zweefmolen vol\nmuzikale vrolijkheid.” – NRC\nLine Up:\nChaerin Im – keyboards\nAlistair Payne – trumpet\nSam Newbould – alto saxophone\nTon Felices – electric bass\nGuy Salamon – drums \nDJ Sigidur \nPoster door @bootlegsjaakTickets 10euro / 5euro voor de kleine beurs
+URL:https://www.maloemelo.com/event/herres-op-woensdag-13/
+LOCATION:Noordholland
+CATEGORIES:DJ,Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2026/11/2-dec.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261203T220000
+DTEND;TZID=Europe/Amsterdam:20261204T023000
+DTSTAMP:20261122T215324Z
+CREATED:20261122T215324Z
+LAST-MODIFIED:20261122T215324Z
+UID:3890-1796335200-1796351400@www.maloemelo.com
+SUMMARY:Jamsession
+DESCRIPTION:Jammen met de Huisband
+URL:https://www.maloemelo.com/event/jamsession-113/
+LOCATION:Maloe Melo\, Lijnbaansgracht 163\, Amsterdam\, Noordholland\, 1016VX\, Nederland
+CATEGORIES:Jam Session
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2023/03/280323904_5015467818575642_2785817907836873699_n.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261204T220000
+DTEND;TZID=Europe/Amsterdam:20261205T033000
+DTSTAMP:20261122T213435Z
+CREATED:20261122T213435Z
+LAST-MODIFIED:20261122T213435Z
+UID:3884-1796421600-1796441400@www.maloemelo.com
+SUMMARY:La Banda Fantastica
+DESCRIPTION:Great Latin+Cumbia Band
+URL:https://www.maloemelo.com/event/la-banda-fantastica-15/
+LOCATION:Maloe Melo\, Lijnbaansgracht 163\, Amsterdam\, Noordholland\, 1016VX\, Nederland
+CATEGORIES:Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2021/10/La-Banda-fantastica.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261205T220000
+DTEND;TZID=Europe/Amsterdam:20261206T030000
+DTSTAMP:20261201T174011Z
+CREATED:20261201T174011Z
+LAST-MODIFIED:20261201T174011Z
+UID:3911-1796508000-1796526000@www.maloemelo.com
+SUMMARY:The Unexpected
+DESCRIPTION:Amsterdamse Rock \n+Speciale Gasten
+URL:https://www.maloemelo.com/event/the-unexpected-7/
+LOCATION:Maloe Melo\, Lijnbaansgracht 163\, Amsterdam\, Noordholland\, 1016VX\, Nederland
+CATEGORIES:DJ,Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2022/06/61185643_2514468395238576_1491764372375076864_n.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261209T203000
+DTEND;TZID=Europe/Amsterdam:20261210T020000
+DTSTAMP:20261127T225912Z
+CREATED:20261127T161930Z
+LAST-MODIFIED:20261127T225912Z
+UID:3904-1796848200-1796868000@www.maloemelo.com
+SUMMARY:Herres op woensdag
+DESCRIPTION:Octopus\nOctopus makes art-rock\, experiences with noise and blows you away. Known for shapeshifting between genres\, keeping their sets interesting and causing\nmusical mayhem. Their music is characterised by intricate\, often frantic guitar work and soft fragile vocals backed up by a tight and dynamic rhythm section. Using\ninfluences of post-punk\, noise rock and jazz. Octopus tries to trouble the comfortable and comfort the troubled.\n\neds_referring_origin=https%3A%2F%2Fdenieuweanita.nl \nThe Unexpected\nThe Unexpected: Amsterdam beste underground Rockband is in town\,old skool Rockers\nRock \, punk\, new wave dj. altijd mega tunes altijd plezier. Kom dansen en springen en huilen en drinken! \nDJ GRACHT
+URL:https://www.maloemelo.com/event/herres-op-woensdag-14/
+LOCATION:Noordholland
+CATEGORIES:DJ,Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2026/11/herres-9-dec.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261210T220000
+DTEND;TZID=Europe/Amsterdam:20261211T023000
+DTSTAMP:20261122T215528Z
+CREATED:20261122T215528Z
+LAST-MODIFIED:20261122T215528Z
+UID:3892-1796940000-1796956200@www.maloemelo.com
+SUMMARY:Jamsession
+DESCRIPTION:Jammen \,met de huisband
+URL:https://www.maloemelo.com/event/jamsession-114/
+LOCATION:Maloe Melo\, Lijnbaansgracht 163\, Amsterdam\, Noordholland\, 1016VX\, Nederland
+CATEGORIES:Jam Session
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2023/03/280323904_5015467818575642_2785817907836873699_n.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261211T203000
+DTEND;TZID=Europe/Amsterdam:20261212T030000
+DTSTAMP:20261006T102706Z
+CREATED:20261006T102148Z
+LAST-MODIFIED:20261006T102706Z
+UID:3789-1797021000-1797044400@www.maloemelo.com
+SUMMARY:Amsterdam Alto Night
+DESCRIPTION:Allus\nALLUS. Rauwe\, gevoelige Nederfunkpunkpoprock. Het liefdeskindje van Doe Maar\, Goldband en De Dijk speelt met je verwachtingen\, vouwt ze op en smijt ze uit het raam. Een explosie van energie volgt. Met een flinke bak charisma en onmiskenbare oprechtheid paraderen de 5 heren over het podium. Zelfexpressie\, acceptatie en uniekheid staan centraal. ALLUS creëert een ultiem inclusieve sfeer waar iedereen zichzelf moet kunnen uiten. \nBB and the Binkie Boys\nMusic that makes your worn-off Allstars dance by themselves\, in the mosh pit they feel at their best and so do you. A magical mixture between garage punk and stoner rock with a feel for rhythm. \nBatwolf\nNieuwe band van ex-Rudolfs gitarist Frank. \nWe are BATWÖLF! \nWe play punkrock ’n roll\, for some silly dancing with your peers! \nLive fast\, die old! \n  \nDJ Jahroen Lightning\nEntree 10 euro Cash only
+URL:https://www.maloemelo.com/event/amsterdam-alto-night-7/
+LOCATION:Noordholland
+CATEGORIES:DJ,Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2026/10/2026-12-11-Allus.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261212T203000
+DTEND;TZID=Europe/Amsterdam:20261213T040000
+DTSTAMP:20261106T112640Z
+CREATED:20261106T112544Z
+LAST-MODIFIED:20261106T112640Z
+UID:3872-1797107400-1797134400@www.maloemelo.com
+SUMMARY:Amsterdam Alto Night
+DESCRIPTION:WILL and the people(solo)\nWith special quest: Lotte Walda \nDamage 15\,- cash only
+URL:https://www.maloemelo.com/event/amsterdam-alto-night-8/
+LOCATION:Noordholland
+CATEGORIES:Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2026/11/90b3f641-d3a7-41df-945f-acc16ff90c7f.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261218T210000
+DTEND;TZID=Europe/Amsterdam:20261219T040000
+DTSTAMP:20261106T112825Z
+CREATED:20261106T112825Z
+LAST-MODIFIED:20261106T112825Z
+UID:3875-1797627600-1797652800@www.maloemelo.com
+SUMMARY:Brentsleng
+DESCRIPTION:Brentsleng\nBrentsleng maakt eigen geschreven muziek in de genres variërend van Ska / Rock / Reggae / Blues \nEen muzikaal verhaal dat rockt\, schudt en swingt…Als een malle. Elke show is onvoorspelbaar en vol met humor. \nBrutaal\, krankzinnig en energiek. \nWelkom in de wondere wereld die wij Brentsleng noemen
+URL:https://www.maloemelo.com/event/brentsleng-13/
+LOCATION:Noordholland
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2022/10/Brentsleng-Promo.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261219T220000
+DTEND;TZID=Europe/Amsterdam:20261220T030000
+DTSTAMP:20261122T215041Z
+CREATED:20261122T215041Z
+LAST-MODIFIED:20261122T215041Z
+UID:3888-1797717600-1797735600@www.maloemelo.com
+SUMMARY:Def Ras
+DESCRIPTION:Live Reggae Band +DJ
+URL:https://www.maloemelo.com/event/def-ras/
+LOCATION:Maloe Melo\, Lijnbaansgracht 163\, Amsterdam\, Noordholland\, 1016VX\, Nederland
+CATEGORIES:DJ,Live Concert
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2022/10/c3e6abb1fe2a9d3eb7928cef820deaad.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261224T220000
+DTEND;TZID=Europe/Amsterdam:20261225T023000
+DTSTAMP:20261122T215756Z
+CREATED:20261122T215756Z
+LAST-MODIFIED:20261122T215756Z
+UID:3894-1798149600-1798165800@www.maloemelo.com
+SUMMARY:Jamsession
+DESCRIPTION:Laatse Jam van het Jaar
+URL:https://www.maloemelo.com/event/jamsession-115/
+LOCATION:Maloe Melo\, Lijnbaansgracht 163\, Amsterdam\, Noordholland\, 1016VX\, Nederland
+CATEGORIES:Jam Session
+ATTACH;FMTTYPE=image/jpeg:https://www.maloemelo.com/wp-content/uploads/2023/03/280323904_5015467818575642_2785817907836873699_n.jpg
+END:VEVENT
+END:VCALENDAR

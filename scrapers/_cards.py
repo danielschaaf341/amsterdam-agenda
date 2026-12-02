@@ -102,6 +102,9 @@ def find_range(text: str, today: date, bare_gap: bool = False) -> tuple[date | N
 
 def find_time(text: str) -> time | None:
     for m in TIME.finditer(text):
+        before, after = text[max(0, m.start() - 1):m.start()], text[m.end():m.end() + 2]
+        if re.match(r"[./-]\d", after) or re.match(r"[./-]", before):
+            continue  # '10.12.2026' is a date, not 10:12
         h, mi, suffix = int(m.group(1)), int(m.group(2)), (m.group(3) or "").lower()
         if suffix == "pm" and h < 12:
             h += 12

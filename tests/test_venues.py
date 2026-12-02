@@ -442,3 +442,25 @@ def test_jazzin_title_from_link_when_missing():
     raw = load_fixture("jazzin")
     evs = jazzin.parse(raw, date(2026, 11, 23))
     assert not [e for e in evs if len(e.title.strip("?!. ")) < 2]
+
+
+def test_more_venues_batch4():
+    from scrapers import bourbonstreet, comedycafe, concertgebouw, deappel, maloemelo, qfactory
+    today = date(2026, 12, 2)
+    cc = comedycafe.parse(load_fixture("comedycafe"), today)
+    assert all(e.category == "theatre" for e in cc) and len(cc) > 10
+    assert not any("highlight" in (e.subtitle or "").lower() for e in cc)
+    mm = maloemelo.parse(load_fixture("maloemelo"), today)
+    jam = by_title(mm, "Jamsession")
+    assert jam.start == datetime(2026, 12, 3, 22, 0, tzinfo=TZ)
+    bs = bourbonstreet.parse(load_fixture("bourbonstreet"), today)
+    assert by_title(bs, "ANDREA DE LUCA").start == datetime(2026, 12, 3, 23, 0, tzinfo=TZ)
+    cg = concertgebouw.parse(load_fixture("concertgebouw"), today)
+    lunch = by_title(cg, "Gratis Lunchconcert")
+    assert lunch.start == datetime(2026, 12, 2, 12, 30, tzinfo=TZ) and lunch.price == "gratis"
+    qf = qfactory.parse(load_fixture("qfactory"), today)
+    blues = by_title(qf, "Blues In Oost")
+    assert blues.start == datetime(2026, 12, 12, 20, 30, tzinfo=TZ) and "Grote Zaal" in blues.subtitle
+    da = deappel.parse(load_fixture("deappel"), today)
+    perf = by_title(da, "Caregiving Rumbles")
+    assert perf.start == datetime(2026, 12, 15, 19, 0, tzinfo=TZ) and perf.category == "theatre"

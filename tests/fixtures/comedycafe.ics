@@ -1,0 +1,530 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comedy Café Amsterdam - ECPv6.18.5//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comedy Café Amsterdam
+X-ORIGINAL-URL:https://www.comedycafe.nl
+X-WR-CALDESC:Events for Comedy Café Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-Robots-Tag:noindex
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20250330T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20251026T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20260329T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20261025T010000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20270328T010000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20271031T010000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261202T203000
+DTEND;TZID=Europe/Amsterdam:20261202T223000
+DTSTAMP:20260924T110447Z
+CREATED:20260924T110447Z
+LAST-MODIFIED:20260924T110447Z
+UID:10003590-1796243400-1796250600@www.comedycafe.nl
+SUMMARY:Seda Yüz Stand Up
+DESCRIPTION:Seda Yüz Stand Up Amsterdam’da! \nTürkiye’nin sevilen komedyenlerinden Seda Yüz\, dertlere derman yaralara merhem olan tek kişilik stand-up gösterisiyle Amsterdam’da seyircisiyle buluşuyor. \n2 Aralık’ta Amsterdam The Comedy Cafe’de kahkaha dolu bir geceye hazır olun !
+URL:https://www.comedycafe.nl/agenda/seda-yuz-stand-up/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/09/Seda-Yuz.jpeg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261203T203000
+DTEND;TZID=Europe/Amsterdam:20261203T223000
+DTSTAMP:20261124T112112Z
+CREATED:20261124T112058Z
+LAST-MODIFIED:20261124T112112Z
+UID:10003722-1796329800-1796337000@www.comedycafe.nl
+SUMMARY:Comedy Night in English
+DESCRIPTION:Comedy Night in English at Comedy Café has got to be the best night out for English speakers and Dutchies that want their stand-up in English! The best Comedians from every corner of the globe come and set our stage alight. International comics\, local stars and break through talents all on stage for a fantastic night out. This show is seriously funny. You have been warned! Tickets are selling fast\, be on time !
+URL:https://www.comedycafe.nl/agenda/comedy-night-in-english-11/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Comedy-Night-3-scaled-e1780923171976.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261204T210000
+DTEND;TZID=Europe/Amsterdam:20261204T230000
+DTSTAMP:20260716T133038Z
+CREATED:20260716T133037Z
+LAST-MODIFIED:20260716T133038Z
+UID:10003356-1796418000-1796425200@www.comedycafe.nl
+SUMMARY:Cocktails & Comedy
+DESCRIPTION:Het is tijd voor cocktails!!! De beste Comedians komen naar het Comedy Cafe om jouw begin van het weekend onvergetelijk te maken met verse grappen en hilarische anecdotes. Cocktails & Comedy betekent hete stand-up\, koele drankjes en een geweldige sfeer terwijl te zon onder gaat op het IJ. Dit wil je niet missen. Onze verleidelijke cocktails zijn even legendarisch als onze comedians. De show is volledig Nederlandstalig en absoluut onweerstaanbaar\, je bent gewaarschuwd!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-5-14/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/05/Cocktails-and-comedy-horizontal-3-scaled-e1780500106894.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261205T180000
+DTEND;TZID=Europe/Amsterdam:20261205T200000
+DTSTAMP:20260806T092953Z
+CREATED:20260806T092953Z
+LAST-MODIFIED:20260806T092953Z
+UID:10003391-1796493600-1796500800@www.comedycafe.nl
+SUMMARY:Cocktails & Comedy
+DESCRIPTION:It’s time for cocktails!!! The best English-speaking comedians from all over the world come to the Comedy Cafe to make your weekend unforgettable with fresh jokes and hilarious anecdotes. Cocktails & Comedy means hot stand-up\, cool drinks and a great atmosphere while the sun sets on the IJ. You do not want to miss this. Our tempting cocktails are as legendary as our comedians. The shows are entirely in English and absolutely irresistible\, you have been warned!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-18/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Cocktails-and-comedy-horizontal-33-scaled-e1780501636616.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261205T210000
+DTEND;TZID=Europe/Amsterdam:20261205T230000
+DTSTAMP:20260806T101014Z
+CREATED:20260806T101014Z
+LAST-MODIFIED:20260806T101014Z
+UID:10003403-1796504400-1796511600@www.comedycafe.nl
+SUMMARY:Masters of Comedy
+DESCRIPTION:De Masters of Comedy zijn de grootste namen uit de Nederlandse comedyscene. Zij laten de zaal krom liggen van het lachen in de beste line-up comedyshow van Nederland. In een hoog tempo wisselen de grappen\, actualiteiten en hilarische verhalen elkaar af door de meesterlijke kunsten van de beste comedians. Grote namen komen voorbij\, maar ook de meest verrassende talenten krijgen de kans om op het podium te rocken. Nieuw en fris\, dat is ‘Masters of Comedy’! Verlaat de zaal met spierpijn van het lachen. \n 
+URL:https://www.comedycafe.nl/agenda/masters-of-comedy-12/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Masters-of-comedy-horizontal-2-1-scaled-e1780502112554.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261205T210000
+DTEND;TZID=Europe/Amsterdam:20261205T230000
+DTSTAMP:20261006T092414Z
+CREATED:20261006T092414Z
+LAST-MODIFIED:20261006T092414Z
+UID:10003597-1796504400-1796511600@www.comedycafe.nl
+SUMMARY:Nour Hajjar live in Amsterdam - DAWA AHMAR
+DESCRIPTION:Nour Hajjar is a Lebanese stand-up comedian and actor\, known for his two stand-up comedy specials “Meit Shabb” (2019) and “Selloum w Hayye” (2020). He has become one of the most prolific Lebanese comedians\, performing multiple shows around the world\, and headlining a show at the Dubai Comedy Festival. \nNour also took part in the Stand-Up Baladi web series\, the first series of its kind in Lebanon\, garnering close to a million views across platforms.Nour Hajjar gained recognition for his political satire and comedy content on social media. He has taken his specials “Meit Shabb” and “Godzilla” on very successful tours in Europe and the Middle East\, selling more than 5000 tickets. Nour is currently touring his special “Dawa Ahmar”. \nDoors open 8:00 PM \nShow starts 9:00 PM Sharp \nLanguage: Arabic \nAge is 18+ only \nDoor closes after the show starts. \nAll our shows are filmed \nAll tickets are non-refundable
+URL:https://www.comedycafe.nl/agenda/nour-hajjar-live-in-amsterdam-dawa-ahmar/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+CATEGORIES:Southend Comedy Club
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/10/Nour-Hajjar-16-9.jpeg
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261206T180000
+DTEND;TZID=Europe/Amsterdam:20261206T200000
+DTSTAMP:20261119T160750Z
+CREATED:20261109T140504Z
+LAST-MODIFIED:20261119T160750Z
+UID:10003704-1796580000-1796587200@www.comedycafe.nl
+SUMMARY:LA RISA: edición Navidad - Stand-up en Español en Ámsterdam
+DESCRIPTION:Show de stand-up comedy en español con lo más chistoso que ha salido de nuestras bocas este año… ¡o en la vida! \nVamos a despedir el año como Dios manda: ¡riéndonos! \nPara la ocasión\, reunimos a cuatro cómicos de la escena local con sus mejores monólogos: Violeta Gago (España) · Esteban Lando (México) · Lisa (Italia) · Irina Barsky (Colombia). \nY un invitado especial: Adrián Lima\, que llega desde Málaga (España) después de haber llevado su mágica comedia a más de 30 países. \n¡El espíritu navideño viene con micrófono! \nUna tarde de comedia en español para la comunidad hispanohablante de Ámsterdam\, con cómicos de España\, México\, Colombia e Italia.
+URL:https://www.comedycafe.nl/agenda/la-risa-edicion-navidad/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/11/6-dec-26-scaled-e1794233055730.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261207T200000
+DTEND;TZID=Europe/Amsterdam:20261207T220000
+DTSTAMP:20261029T134157Z
+CREATED:20261029T134157Z
+LAST-MODIFIED:20261029T134157Z
+UID:10003691-1796673600-1796680800@www.comedycafe.nl
+SUMMARY:Matt & Tamas - Laughs in motion
+DESCRIPTION:Get ready for a whirlwind of laughs\, cultural quirks\, and unpredictable hilarity as Matt and Tamas take The Netherlands by storm! \nMatt Castellvi\, a half-Cuban\, half-American whirlwind of improv genius\, \nfresh off the stages of the world-famous Boom Chicago in Amsterdam\, Teams up with Tamas Vamos\, \na Hungarian-South African master of crowdwork with razor-sharp wit and a talent for turning any audience into his playground \nto explore the wonders (and weirdness) of life. \nWhether they’re tackling strange traditions\, roasting schnitzels\, \nor accidentally starting a polka dance-off\, Matt and Tamas bring their unique \ncultural perspectives and comedic chemistry to every moment. \nThis show is in English
+URL:https://www.comedycafe.nl/agenda/matt-tamas-laughs-in-motion/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/10/Matt-Tamas-2.jpeg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261208T190000
+DTEND;TZID=Europe/Amsterdam:20261208T210000
+DTSTAMP:20261105T150517Z
+CREATED:20261105T150517Z
+LAST-MODIFIED:20261105T150517Z
+UID:10003699-1796756400-1796763600@www.comedycafe.nl
+SUMMARY:Felix Redka
+DESCRIPTION:ОДІССЕЯ ФЕЛІКСА РЕДЬКИ – стендап тур світом! Київ · Львів · Івано-Франківськ · Вінниця · Кропивницький – Нові дати концертів – незабаром! \nФелікс Редька відправляється в тур з новою програмою! Вас чекають найсвіжіші жарти про експедицію в Антарктиду\, виступ у жіночій колонії та інші яскраві пригоди артиста. \nТривалість — 80 хв. Обмежень за віком немає\, але інформуємо\, що на стендапі передбачена нецензурна лексика. \n*На кожному концерті обов’язково відбувається збір донатів на армію\, інтерактивний аукціон із продажем оригінальних лотів\, представлено благодійний мерч та ін.
+URL:https://www.comedycafe.nl/agenda/felix-redka/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/11/FELIX_RADHO.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261209T200000
+DTEND;TZID=Europe/Amsterdam:20261209T220000
+DTSTAMP:20261104T092339Z
+CREATED:20261104T092339Z
+LAST-MODIFIED:20261104T092339Z
+UID:10003695-1796846400-1796853600@www.comedycafe.nl
+SUMMARY:PowerPints
+DESCRIPTION:PowerPints is the original comedy show where presenters have five minutes each to deliver a PowerPoint on any subject they like. Past subjects have included a beginner’s guide to hypnotism\, the Boston Molasses Flood\, the 2002 Olympic ice-skating scandal\, and the dietary requirements of Sonic the Hedgehog. There’s an audience vote for the best presentation\, and pickle-shot punishments for going over your time. \n 
+URL:https://www.comedycafe.nl/agenda/powerpints-3/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-06-18-at-11.31.00.jpeg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261210T200000
+DTEND;TZID=Europe/Amsterdam:20261210T220000
+DTSTAMP:20261103T160815Z
+CREATED:20261103T160815Z
+LAST-MODIFIED:20261103T160815Z
+UID:10003693-1796932800-1796940000@www.comedycafe.nl
+SUMMARY:Serkan Altuniğne - Umurumda Değil
+DESCRIPTION:Serkan Altuniğne – Umurumda Değil \nSerkan Altuniğne yeni gösterisiyle sahnelere geri dönüyor! Yayınladığı ilk gösterisinden sonra tamamen yeni şakalardan oluşan ”Umurumda Değil” isimli gösterisiyle Serkan Altuniğne 10 Aralık Perşembe 20.00’de Comedy Cafe Amsterdam’da!
+URL:https://www.comedycafe.nl/agenda/serkan-altunigne-umurumda-degil/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/11/serkan_16x9.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261211T210000
+DTEND;TZID=Europe/Amsterdam:20261211T230000
+DTSTAMP:20260716T133331Z
+CREATED:20260716T133330Z
+LAST-MODIFIED:20260716T133331Z
+UID:10003357-1797022800-1797030000@www.comedycafe.nl
+SUMMARY:Cocktails & Comedy
+DESCRIPTION:Het is tijd voor cocktails!!! De beste Comedians komen naar het Comedy Cafe om jouw begin van het weekend onvergetelijk te maken met verse grappen en hilarische anecdotes. Cocktails & Comedy betekent hete stand-up\, koele drankjes en een geweldige sfeer terwijl te zon onder gaat op het IJ. Dit wil je niet missen. Onze verleidelijke cocktails zijn even legendarisch als onze comedians. De show is volledig Nederlandstalig en absoluut onweerstaanbaar\, je bent gewaarschuwd!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-5-15/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/05/Cocktails-and-comedy-horizontal-3-scaled-e1780500106894.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261212T170000
+DTEND;TZID=Europe/Amsterdam:20261212T190000
+DTSTAMP:20261104T090913Z
+CREATED:20261104T090913Z
+LAST-MODIFIED:20261104T090913Z
+UID:10003694-1797094800-1797102000@www.comedycafe.nl
+SUMMARY:PIERRE & APRIL MACIE
+DESCRIPTION:PIERRE & APRIL MACIE – LIVE IN THE NETHERLANDS! 🔥 \nGet ready for a night of raw\, unfiltered stand-up comedy! \nAmerican comedy heavyweights Pierre and April Macie are coming to Europe for a limited run of shows in the Netherlands and Germany! \nCatch them live in Amsterdam or Eindhoven for an unforgettable night of bold jokes\, outrageous stories and no-holds-barred comedy. Nothing is off limits! \nTwo incredible comedians. One unforgettable comedy experience. \n🎟️ Limited shows. Limited tickets. Don’t miss out! \n  \nAge 18+
+URL:https://www.comedycafe.nl/agenda/pierre-april-macie/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+CATEGORIES:Southend Comedy Club
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/11/12-dec-Southend.jpeg
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261212T180000
+DTEND;TZID=Europe/Amsterdam:20261212T200000
+DTSTAMP:20261001T121229Z
+CREATED:20260806T093525Z
+LAST-MODIFIED:20261001T121229Z
+UID:10003392-1797098400-1797105600@www.comedycafe.nl
+SUMMARY:Cocktails & Comedy
+DESCRIPTION:It’s time for cocktails!!! The best English-speaking comedians from all over the world come to the Comedy Cafe to make your weekend unforgettable with fresh jokes and hilarious anecdotes. Cocktails & Comedy means hot stand-up\, cool drinks and a great atmosphere while the sun sets on the IJ. You do not want to miss this. Our tempting cocktails are as legendary as our comedians. The shows are entirely in English and absolutely irresistible\, you have been warned!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-19/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Cocktails-and-comedy-horizontal-33-scaled-e1780501636616.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261212T210000
+DTEND;TZID=Europe/Amsterdam:20261212T230000
+DTSTAMP:20260806T101056Z
+CREATED:20260806T101056Z
+LAST-MODIFIED:20260806T101056Z
+UID:10003404-1797109200-1797116400@www.comedycafe.nl
+SUMMARY:Masters of Comedy
+DESCRIPTION:De Masters of Comedy zijn de grootste namen uit de Nederlandse comedyscene. Zij laten de zaal krom liggen van het lachen in de beste line-up comedyshow van Nederland. In een hoog tempo wisselen de grappen\, actualiteiten en hilarische verhalen elkaar af door de meesterlijke kunsten van de beste comedians. Grote namen komen voorbij\, maar ook de meest verrassende talenten krijgen de kans om op het podium te rocken. Nieuw en fris\, dat is ‘Masters of Comedy’! Verlaat de zaal met spierpijn van het lachen. \n 
+URL:https://www.comedycafe.nl/agenda/masters-of-comedy-13/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Masters-of-comedy-horizontal-2-1-scaled-e1780502112554.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261213T200000
+DTEND;TZID=Europe/Amsterdam:20261213T220000
+DTSTAMP:20260923T112500Z
+CREATED:20260824T132656Z
+LAST-MODIFIED:20260923T112500Z
+UID:10003557-1797192000-1797199200@www.comedycafe.nl
+SUMMARY:Roel C. Verburg
+DESCRIPTION:Roel C. Verburg is een stand-up liedjeszanger of een gitaar comedian; een muzikant in het lichaam van een komiek. Hij speelde op festivals als Paaspop\, Lowlands en  Zwarte Cross en is tevens één van de vaste bespelers van het Comedy Café. \nZijn liedjes gaan over van alles en nog wat (relatieproblemen\, tijdreizen en drankgebruik) maar de verbindende factor blijft toch altijd humor. En alhoewel hij zich in zijn liedjes vaak verplaatst in het roerige leven van iemand anders\, is hij tussen de liedjes door een vrolijke flierefluiter die het leven niet al te serieus neemt… \nIn deze show speelt Roel een mix van oude en nieuwe liedjes en verhalen\, onbekende pareltjes en grote hits en nieuwe uitprobeersels! \nOp TV was hij oa te zien in Kopspijkers\, Padoem Patsss en Lubach en op de radio deed hij wekelijks een liedje bij Jeroen Van Inkel op Radio Veronica. \n“Roel C. Verburg is een fenomeen op zich.” – Trouw \n“Hij grossiert in absurdistische liedjes vol taalacrobatiek.” – FD \n“Waarom kennen we niet allemaal Roel C. Verburg?” – Marcel van Roosmalen
+URL:https://www.comedycafe.nl/agenda/roel-c-verburg-3/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+CATEGORIES:Southend Comedy Club
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/07/Roel-Artist-in-R.jpeg
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261213T200000
+DTEND;TZID=Europe/Amsterdam:20261213T220000
+DTSTAMP:20261021T134708Z
+CREATED:20261021T131005Z
+LAST-MODIFIED:20261021T134708Z
+UID:10003681-1797192000-1797199200@www.comedycafe.nl
+SUMMARY:Aidan Jones
+DESCRIPTION:Aidan Jones grew up playing classical piano\, but failed his conservatory audition at 18. After some time focusing on MDMA\, he started stand-up comedy. During the pandemic he came back to the piano and now he’s combined them. It’s his favourite piece\, Chopin’s Nocturne in Eb Major\, presented with jokes by a bald\, Australian dickhead with a beard.\n\nWINNER Best Comedy\, Adelaide Fringe Weekly.\n‘Sidesplittingly funny’\, The Guardian (Listed as one of the Best Shows at the Melbourne International Comedy Festival\n‘Will leave you laughing for days on end’ 5 STARS (Advertiser\, Adelaide).\n‘This should not work\, but it does’ 5 STARS (The List).\n“The show is a delight.” 5 STARS (ThreeWeeks).\n“Deeply Moving” 4 STARS (The Scotsman).
+URL:https://www.comedycafe.nl/agenda/aidan-jones/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/10/1920x1080.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261216T200000
+DTEND;TZID=Europe/Amsterdam:20261216T220000
+DTSTAMP:20260819T115137Z
+CREATED:20260819T115137Z
+LAST-MODIFIED:20260819T115137Z
+UID:10003423-1797451200-1797458400@www.comedycafe.nl
+SUMMARY:Esther's Time of the Month - Live Comedy Podcast met gast
+DESCRIPTION:Esther’s Time of the Month – Live Podcast met een gast. \nDit is geen standaard comedyshow\, maar een avond vol humor\, lachen en gesprekken\, herkenning maar ook ongemak. Een live Podcast met publiek \nDe avond start met een hilarische comedy set van een comedian die ik\, Esther van der Voort\, heel leuk vind daarna ga ik in gesprek met gast. \nWant eens per maand slaat de paniek toe en heb ik het gevoel dat ik mijn leven totaal niet onder controle heb. En ik ben heel benieuwd hoe andere dat doen. \nEr is uiteraard ook volop interactie met het publiek. \nKom een avond lachen en genieten — en help me ondertussen een beetje mijn leven te fixen.
+URL:https://www.comedycafe.nl/agenda/esthers-time-of-the-month-live-comedy-podcast-met-gast-3/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+CATEGORIES:Southend Comedy Club
+ATTACH;FMTTYPE=image/png:https://www.comedycafe.nl/wp-content/uploads/2026/06/Scherm­afbeelding-2026-06-16-om-12.31.00-e1781605998765.png
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261216T200000
+DTEND;TZID=Europe/Amsterdam:20261216T220000
+DTSTAMP:20260908T162447Z
+CREATED:20260908T162447Z
+LAST-MODIFIED:20260908T162447Z
+UID:10003575-1797451200-1797458400@www.comedycafe.nl
+SUMMARY:Rogier Bak - Back To The Future
+DESCRIPTION:Rogier Bak is back –\nOn tour with a new show and questions that can’t wait. \nEvery day seems to bring us one step closer to the end of humanity. It’s easy to think our best days are behind us as we keep stumbling into the future\, permanently feeling stuck in the middle. It feels like we’re walking an endless tightrope with clogs on—what a time to be alive! \nAre you cool with billionaires taking your planet? Why is Alexa always listening—and is that even her real name? If you could go back and do it all again\, would you really change anything besides buying Bitcoin and starting a podcast before everyone else? \nWith his signature energetic delivery\, Rogier uses his sideways perspective to tackle big questions\, discuss personal issues\, and share thoughts that should probably stay in his own head. Because if everything’s getting weirder anyway\, now is as good a time as any to ask some gloriously inappropriate questions. \nA night of riotously fun and energetic stand-up comedy with one of the Europe’s rising comedians! \n\n🗣️ LANGUAGE\nThe show is 100% in English. \n\n🔞 AGE MINIMUM\nThis show is 18+ \n\n🎟️ TICKETS\nEarly Bird €20\,00\nRegular Ticket €22\,50\nPremium Ticket (Front Row) €30\,00\nGroup Ticket (min. 4 people) €18\,50 per person\nExclusive Ticket €15\,00 \n\nABOUT ROGIER 🇳🇱\nFollow @rogierbak / visit rogierbak.com \nRogier Bak is a comedian with a global voice\, turnsing cultural confusion into bold\, unpredictable comedy. \nWith over 235K followers across social media\, his daily videos on cultural contradictions and human behavior have accrued millions of views. Rogier has toured extensively across Europe\, the UK\, and Canada since 2024\, with many shows selling out and some definitely not! \nHe’s a regular at comedy clubs all over the Netherlands\, including the world famous Boom Chicago and Rotterdam-favorite Comedy Club Haug. He released his first one hour comedy special\, Made in USA\, in December of 2025 on YouTube. \n“Absolutely Brilliant!” (Russell Howard) \n\n🏠 ABOUT THE VENUE\nComedy Cafe\nIJdok 89\, Amsterdam \n\n⏮️ REFUND POLICY\nRefunds are allowed 7 calendar days before the show. After that\, no refunds will be issued. Please understand it takes significant upfront investment to make these shows happen\, so some financial security is required. \n\n📼 WATCH THIS!\nWant a preview of what the show *could* be like? Check out the videos below. \n\n\nFor more of the greatest comedy content known to man available to you completely ✨FREE✨\, head to my YouTube channel. \n\n👁️ SOCIAL MEDIA\nFollow Rogier on literally every social media platform that matters: \nInstagram\nTikTok\nYouTube\nFacebook
+URL:https://www.comedycafe.nl/agenda/rogier-bak-back-to-the-future-2/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/webp:https://www.comedycafe.nl/wp-content/uploads/2026/09/Rogier-Bak-Back-to-the-future.webp
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261217T200000
+DTEND;TZID=Europe/Amsterdam:20261217T220000
+DTSTAMP:20261130T152817Z
+CREATED:20261130T152809Z
+LAST-MODIFIED:20261130T152817Z
+UID:10003747-1797537600-1797544800@www.comedycafe.nl
+SUMMARY:Dam Qui Rit Comedy Club - French night
+DESCRIPTION:Le Dam Qui Rit – Comedy club\, le premier comedy club francophone d’Amsterdam\, vous invite à son réveillon le 17/12/2026 au Comedy Café \n\n\n\n\nOn allait pas quitter 2026 sans se dire aurevoir… \nUne dernière pour la route\, pour qu’on puisse tous ensemble dire Doui doui à 2026 mais aussi se préparer mentalement aux repas de famille à venir.\nPourquoi ne pas échanger des conseils et des astuces avec nos véritables experts en conflits familiaux ?\nBien évidemment cette soirée c’est aussi une excuse pour s’échapper de votre soirée d’entreprise\n“Desole mais vraiment je dois y aller y a Dam Qui Rit qui commence\, j’ai pris ma place depuis longtemps tu connais\, je peux pas louper ca….” \nAu programme de cette soirée de réveillon 1 h 30 de stand-up en français avec :\n– Les meilleurs humoristes du Nelux: Léo Petolat\, Chloé Genovesi et Guillaume Boissig\n– Nos humoristes invités\, de Nantes\, Lyon et Lille : Mechante Coline\, Thomas Caloone\, Rémy Sojah et Ruby Pinata \nInfos et Résas 🎟️\n20:00 au Comedy Café\nIJdok 89\, 1013 MM Amsterdam\n20€ tout pile \nPour nous suivre sur les réseaux:\n– Facebook: https://www.facebook.com/DamquiriComedyClub\n– Instagram: https://www.instagram.com/damquirit_comedyclub \n\n\n\n\n 
+URL:https://www.comedycafe.nl/agenda/dam-qui-rit-comedy-club-french-night-5/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/webp:https://www.comedycafe.nl/wp-content/uploads/2026/11/Dam-Qui-Rit-Christmas.webp
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261218T203000
+DTEND;TZID=Europe/Amsterdam:20261218T223000
+DTSTAMP:20261124T134701Z
+CREATED:20261118T094042Z
+LAST-MODIFIED:20261124T134701Z
+UID:10003716-1797625800-1797633000@www.comedycafe.nl
+SUMMARY:НОВОГОДНИЙ STAND-UP В АМСТЕРДАМЕ
+DESCRIPTION:Большой новогодний стендап концерт в Амстердаме \n\n\n\n\nПоследний Stand-Up 2026 года в Амстердаме – большой новогодний концерт! \n18 декабря в Амстердаме в Southend Comedy Club мы отметим скорое наступление Рождества и Нового года праздничным концертом стенд-ап! \nВ программе – лучшие комики клуба с новыми проверенными шутками. Вместе мы проведем отличный вечер отметим закрытие сезона! \nФорма одежды – любая\, но рождественская атрибутика приветствуется! \n✅Когда? 18 декабря в 20:00 \n✅Где? Southend Comedy Club\, IJsbaanpad 45\, 1076 CV Amsterdam \n✅Вход от 20 евро \nКоличество мест ограничено. Не пропустите!
+URL:https://www.comedycafe.nl/agenda/%d0%bd%d0%be%d0%b2%d0%be%d0%b3%d0%be%d0%b4%d0%bd%d0%b8%d0%b9-stand-up-%d0%b2-%d0%b0%d0%bc%d1%81%d1%82%d0%b5%d1%80%d0%b4%d0%b0%d0%bc%d0%b5/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+ATTACH;FMTTYPE=image/webp:https://www.comedycafe.nl/wp-content/uploads/2026/11/181226-e1794994534997.webp
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261218T210000
+DTEND;TZID=Europe/Amsterdam:20261218T230000
+DTSTAMP:20260716T133618Z
+CREATED:20260716T133617Z
+LAST-MODIFIED:20260716T133618Z
+UID:10003358-1797627600-1797634800@www.comedycafe.nl
+SUMMARY:Cocktails & Comedy
+DESCRIPTION:Het is tijd voor cocktails!!! De beste Comedians komen naar het Comedy Cafe om jouw begin van het weekend onvergetelijk te maken met verse grappen en hilarische anecdotes. Cocktails & Comedy betekent hete stand-up\, koele drankjes en een geweldige sfeer terwijl te zon onder gaat op het IJ. Dit wil je niet missen. Onze verleidelijke cocktails zijn even legendarisch als onze comedians. De show is volledig Nederlandstalig en absoluut onweerstaanbaar\, je bent gewaarschuwd!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-5-16/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/05/Cocktails-and-comedy-horizontal-3-scaled-e1780500106894.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261219T180000
+DTEND;TZID=Europe/Amsterdam:20261219T200000
+DTSTAMP:20260824T153538Z
+CREATED:20260806T093617Z
+LAST-MODIFIED:20260824T153538Z
+UID:10003393-1797703200-1797710400@www.comedycafe.nl
+SUMMARY:Cocktails & Comedy
+DESCRIPTION:It’s time for cocktails!!! The best English-speaking comedians from all over the world come to the Comedy Cafe to make your weekend unforgettable with fresh jokes and hilarious anecdotes. Cocktails & Comedy means hot stand-up\, cool drinks and a great atmosphere while the sun sets on the IJ. You do not want to miss this. Our tempting cocktails are as legendary as our comedians. The shows are entirely in English and absolutely irresistible\, you have been warned!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-20/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Cocktails-and-comedy-horizontal-33-scaled-e1780501636616.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261219T200000
+DTEND;TZID=Europe/Amsterdam:20261219T220000
+DTSTAMP:20261130T161810Z
+CREATED:20260824T152235Z
+LAST-MODIFIED:20261130T161810Z
+UID:10003563-1797710400-1797717600@www.comedycafe.nl
+SUMMARY:Masters of Comedy bij Southend Comedy Club Amsterdam
+DESCRIPTION:De Masters of Comedy zijn de grootste namen uit de Nederlandse comedy scene. Zij laten de zaal krom liggen van het lachen in de beste line-up comedyshow van Nederland. In een hoog tempo wisselen de grappen\, actualiteiten en hilarische verhalen elkaar af door de meesterlijke kunsten van de beste comedians. Grote namen komen voorbij\, maar ook de meest verrassende talenten krijgen de kans om op het podium te rocken. \nNieuw en fris\, dat is ‘Masters of Comedy’! \nVerlaat de zaal met spierpijn van het lachen. \n  \nTicket €23\,50 \nTwee tickets voor €40\,-
+URL:https://www.comedycafe.nl/agenda/masters-of-comedy-bij-southend-comedy-club-amsterdam-8/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+CATEGORIES:Highlights,Southend Comedy Club
+ATTACH;FMTTYPE=image/png:https://www.comedycafe.nl/wp-content/uploads/2026/08/21-11-Presentation-2.png
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261219T210000
+DTEND;TZID=Europe/Amsterdam:20261219T230000
+DTSTAMP:20260806T101131Z
+CREATED:20260806T101131Z
+LAST-MODIFIED:20260806T101131Z
+UID:10003405-1797714000-1797721200@www.comedycafe.nl
+SUMMARY:Masters of Comedy
+DESCRIPTION:De Masters of Comedy zijn de grootste namen uit de Nederlandse comedyscene. Zij laten de zaal krom liggen van het lachen in de beste line-up comedyshow van Nederland. In een hoog tempo wisselen de grappen\, actualiteiten en hilarische verhalen elkaar af door de meesterlijke kunsten van de beste comedians. Grote namen komen voorbij\, maar ook de meest verrassende talenten krijgen de kans om op het podium te rocken. Nieuw en fris\, dat is ‘Masters of Comedy’! Verlaat de zaal met spierpijn van het lachen. \n 
+URL:https://www.comedycafe.nl/agenda/masters-of-comedy-14/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Masters-of-comedy-horizontal-2-1-scaled-e1780502112554.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261220T193000
+DTEND;TZID=Europe/Amsterdam:20261220T213000
+DTSTAMP:20261124T103409Z
+CREATED:20261124T103409Z
+LAST-MODIFIED:20261124T103409Z
+UID:10003721-1797795000-1797802200@www.comedycafe.nl
+SUMMARY:ما حسينا فيها
+DESCRIPTION:يتعاون عمار دابا وريكاردو باسوس في موسم الأعياد هذا لتقديم عرض كوميدي مليئ بالمرح والضحك بمناسبة نهاية العام. \n  \nكان عام 2026 رحلة مثيرة للجميع. سيقدم كل من عمار وريكاردو وجهة نظره الفريدة حول التجارب التي مرّا بها هذا العام. \n  \nمن روح الدعابة الجامحة والصريحة التي يتميز بها عمار، إلى تعليقات ريكاردو الملاحظة الفريدة حول الحياة اليومية، لا تتوقعوا سوى عرض مليئ بالنكات المضحكة التي تسخر من سخافة الحياة في العصر الحديث. \n  \nAmmar Daba and Ricardo Bassous are coming together this holiday season to bring a night of fun and laughter for the end of the year. \n2026 has been a wild ride for everyone. Ammar and Ricardo will each bring their own unique perspective on what experiences they’ve had this year. \nFrom Ammar’s unhinged\, raw humour and Ricardo’s unique observational comments on day to day life expect nothing but a night of hilarious punches on the absurdity of life in the modern age. \n. \n. \nThis show is 18+ \nFilming is prohibited \nThis show will be recorded
+URL:https://www.comedycafe.nl/agenda/%d9%85%d8%a7-%d8%ad%d8%b3%d9%8a%d9%86%d8%a7-%d9%81%d9%8a%d9%87%d8%a7/
+LOCATION:Southend Comedy Club\, IJsbaanpad 45\,\, Amsterdam\, Noord-Holland\, 1076 CV\, Netherlands
+CATEGORIES:Southend Comedy Club
+ATTACH;FMTTYPE=image/png:https://www.comedycafe.nl/wp-content/uploads/2026/11/Ricardo-Ammar-16-9.png
+GEO:52.3404545;4.850772
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Southend Comedy Club IJsbaanpad 45 Amsterdam Noord-Holland 1076 CV Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJsbaanpad 45\,:geo:4.850772,52.3404545
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261224T203000
+DTEND;TZID=Europe/Amsterdam:20261224T223000
+DTSTAMP:20261118T132044Z
+CREATED:20261104T143614Z
+LAST-MODIFIED:20261118T132044Z
+UID:10003696-1798144200-1798151400@www.comedycafe.nl
+SUMMARY:Christmas Eve Comedy Night in English
+DESCRIPTION:Christmas Eve Comedy Night in English! \nChristmas Eve: awkward family dinners\, the same Christmas songs on repeat\, and pretending to laugh at your uncle’s jokes for the hundredth time. Sound familiar? \nWhether you’re looking to escape the Christmas madness or just want a proper laugh with family\, friends\, acquaintances\, or even strangers you’ve just met\, Comedy Café has got you covered! \nJoin us for a special Christmas Eve edition of Comedy Night in English\, featuring hilarious international comedians\, local favourites\, and rising talents from every corner of the globe. \nForget the forced Christmas cheer. We’ve got actual jokes! \nSo bring your family (the ones you like)\, your friends\, or just yourself\, and spend Christmas Eve laughing at something other than your relatives. \nGrab your tickets before they’re gone. Even Santa can’t get you in once we’re sold out! \n  \nRegular ticket: €18\,50 \nBring the Fam! Group of 4 tickets: €66\,- \nThe more the Merrier! Group of 6 tickets: €99\,-
+URL:https://www.comedycafe.nl/agenda/comedy-night-in-english-christmas-eve/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/png:https://www.comedycafe.nl/wp-content/uploads/2026/11/Masters-of-comedy-26.5-scaled-e1793802848825.png
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261226T180000
+DTEND;TZID=Europe/Amsterdam:20261226T200000
+DTSTAMP:20261119T153747Z
+CREATED:20260806T093748Z
+LAST-MODIFIED:20261119T153747Z
+UID:10003394-1798308000-1798315200@www.comedycafe.nl
+SUMMARY:BETWIXMAS COMEDY WEEK: Cocktails & Comedy
+DESCRIPTION:BETWIXMAS COMEDY WEEK. \nChristmas is over. New Year’s can wait. \nSo it’s time for cocktails!!! \nThe best English-speaking comedians from all over the world come to the Comedy Cafe to make your weekend unforgettable with fresh jokes and hilarious anecdotes. Cocktails & Comedy means hot stand-up\, cool drinks and a great atmosphere while the sun sets on the IJ. You do not want to miss this. Our tempting cocktails are as legendary as our comedians. The shows are entirely in English and absolutely irresistible\, you have been warned!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-21/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Cocktails-and-comedy-horizontal-33-scaled-e1780501636616.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261226T210000
+DTEND;TZID=Europe/Amsterdam:20261226T230000
+DTSTAMP:20261119T153812Z
+CREATED:20260806T101310Z
+LAST-MODIFIED:20261119T153812Z
+UID:10003406-1798318800-1798326000@www.comedycafe.nl
+SUMMARY:BETWIXMAS COMEDY WEEK: Masters of Comedy
+DESCRIPTION:BETWIXMAS COMEDY WEEK \nDe kerst is voorbij. Oud en Nieuw kan nog even wachten. \nTijd om het jaar af te sluiten met een flinke dosis comedy! \nDe Masters of Comedy zijn de grootste namen uit de Nederlandse comedyscene. Zij laten de zaal krom liggen van het lachen in de beste line-up comedyshow van Nederland. In een hoog tempo wisselen de grappen\, actualiteiten en hilarische verhalen elkaar af door de meesterlijke kunsten van de beste comedians. Grote namen komen voorbij\, maar ook de meest verrassende talenten krijgen de kans om op het podium te rocken. Nieuw en fris\, dat is ‘Masters of Comedy’! Verlaat de zaal met spierpijn van het lachen. \n 
+URL:https://www.comedycafe.nl/agenda/masters-of-comedy-15/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Masters-of-comedy-horizontal-2-1-scaled-e1780502112554.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Amsterdam:20261227T180000
+DTEND;TZID=Europe/Amsterdam:20261227T200000
+DTSTAMP:20261119T153830Z
+CREATED:20261007T104637Z
+LAST-MODIFIED:20261119T153830Z
+UID:10003611-1798394400-1798401600@www.comedycafe.nl
+SUMMARY:BETWIXMAS COMEDY WEEK: Cocktails & Comedy
+DESCRIPTION:BETWIXMAS COMEDY WEEK. \nChristmas is over. New Year’s can wait. \nSo it’s time for cocktails!!! \nThe best English-speaking comedians from all over the world come to the Comedy Cafe to make your weekend unforgettable with fresh jokes and hilarious anecdotes. Cocktails & Comedy means hot stand-up\, cool drinks and a great atmosphere while the sun sets on the IJ. You do not want to miss this. Our tempting cocktails are as legendary as our comedians. The shows are entirely in English and absolutely irresistible\, you have been warned!
+URL:https://www.comedycafe.nl/agenda/cocktails-comedy-24/
+LOCATION:Comedy Cafe Amsterdam\, IJdok 89\, Amsterdam\, Noord-Holland\, 1013 MM\, Netherlands
+CATEGORIES:Comedy Cafe Amsterdam,Highlights
+ATTACH;FMTTYPE=image/jpeg:https://www.comedycafe.nl/wp-content/uploads/2026/06/Cocktails-and-comedy-horizontal-33-scaled-e1780501636616.jpg
+GEO:52.3844506;4.8948565
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Comedy Cafe Amsterdam IJdok 89 Amsterdam Noord-Holland 1013 MM Netherlands;X-APPLE-RADIUS=500;X-TITLE=IJdok 89:geo:4.8948565,52.3844506
+END:VEVENT
+END:VCALENDAR
