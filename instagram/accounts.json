@@ -1,29 +1,279 @@
 {
-  "_help": "Instagram accounts the weekly browser task checks (instagram/BROWSER_TASK.md). username without @ (null = not found yet: the task searches the venue name once and the user confirms). why: what Instagram adds on top of the regular scrapers. Handles marked source=site come from the venue's own website.",
-  "accounts": [
-    {"venue": "De Sering", "username": null, "why": "site behind Cloudflare; only the community kitchen is in recurring.json"},
-    {"venue": "Café 40", "username": "cafe40.ams", "source": "user", "why": "no agenda online"},
-    {"venue": "Robin Food", "username": "robin_food_amsterdam", "source": "amsterdamalternative.nl", "why": "closing days, Guerrilla Kitchen nights"},
-    {"venue": "Shelter", "username": "shelteramsterdam", "source": "site", "why": "no public agenda"},
-    {"venue": "Kanarie Club", "username": "kanarieclub", "source": "site", "why": "no public agenda"},
-    {"venue": "Spui25", "username": null, "why": "site behind Cloudflare"},
-    {"venue": "LAB111", "username": "lab_111", "source": "site", "why": "site has a bot check; specials and late-night"},
-    {"venue": "Kriterion", "username": null, "why": "site behind Cloudflare; only Sneak Preview + late-night come in via Filmvandaag"},
-    {"venue": "Bitterzoet", "username": null, "why": "site refuses requests; club nights are missing"},
-    {"venue": "Cinecenter", "username": "cinecenter", "source": "site", "why": "no specials page"},
-    {"venue": "Q-Factory", "username": "qfactory_adam", "source": "site", "why": "no agenda scraper yet"},
-    {"venue": "De School", "username": "deschoolamsterdam", "source": "site", "why": "check whether still active"},
-    {"venue": "Radio Radio", "username": null, "why": "site not found"},
-    {"venue": "Murmur", "username": null, "why": "site not found"},
-    {"venue": "Nachbar", "username": "nachbar_169", "source": "user", "why": "only ticketed nights are in the Stager shop"},
-    {"venue": "Lofi", "username": "lofi.amsterdam", "source": "site", "why": "agenda has no times"},
-    {"venue": "Sexyland", "username": "sexyland_world", "source": "site", "why": "pop-ups while the venue is rebuilt"},
-    {"venue": "Thuishaven", "username": "thuishaven", "source": "site", "why": "extra/last-minute nights"},
-    {"venue": "Radion", "username": "radionamsterdam", "source": "site", "why": "free nights outside the ticket shop"},
-    {"venue": "Studio/K", "username": "studiokamsterdam", "source": "site", "why": "site sometimes serves a wait page"},
-    {"venue": "Filmhuis Cavia", "username": "filmhuiscavia", "source": "site", "why": "extra screenings"},
-    {"venue": "Plantage Dok", "username": "plantagedok", "source": "site", "why": "Dok Nights not always in the calendar"},
-    {"venue": "Café Gilde (OT301)", "username": "cafegilde.mokum", "source": "site", "why": "food nights"},
-    {"venue": "Mezrab", "username": "mezrab_", "source": "site", "why": "storytelling nights"}
-  ]
+ "_help": "Instagram accounts the weekly browser task checks (instagram/BROWSER_TASK.md). username without @ (null = not found yet: the task searches the venue name once and the user confirms). why: what Instagram adds on top of the regular scrapers. Handles marked source=site come from the venue's own website.",
+ "accounts": [
+  {
+   "venue": "De Sering",
+   "username": null,
+   "why": "site behind Cloudflare; only the community kitchen is in recurring.json"
+  },
+  {
+   "venue": "Café 40",
+   "username": "cafe40.ams",
+   "source": "user",
+   "why": "no agenda online"
+  },
+  {
+   "venue": "Robin Food",
+   "username": "robin_food_amsterdam",
+   "source": "amsterdamalternative.nl",
+   "why": "closing days, Guerrilla Kitchen nights"
+  },
+  {
+   "venue": "Shelter",
+   "username": "shelteramsterdam",
+   "source": "site",
+   "why": "no public agenda"
+  },
+  {
+   "venue": "Spui25",
+   "username": null,
+   "why": "site behind Cloudflare"
+  },
+  {
+   "venue": "LAB111",
+   "username": "lab_111",
+   "source": "site",
+   "why": "site has a bot check; specials and late-night"
+  },
+  {
+   "venue": "Kriterion",
+   "username": null,
+   "why": "site behind Cloudflare; only Sneak Preview + late-night come in via Filmvandaag"
+  },
+  {
+   "venue": "Bitterzoet",
+   "username": null,
+   "why": "site refuses requests; club nights are missing"
+  },
+  {
+   "venue": "Cinecenter",
+   "username": "cinecenter",
+   "source": "site",
+   "why": "no specials page"
+  },
+  {
+   "venue": "Q-Factory",
+   "username": "qfactory_adam",
+   "source": "site",
+   "why": "no agenda scraper yet"
+  },
+  {
+   "venue": "De School",
+   "username": "deschoolamsterdam",
+   "source": "site",
+   "why": "check whether still active"
+  },
+  {
+   "venue": "Radio Radio",
+   "username": null,
+   "why": "site not found"
+  },
+  {
+   "venue": "Murmur",
+   "username": null,
+   "why": "site not found"
+  },
+  {
+   "venue": "Nachbar",
+   "username": "nachbar_169",
+   "source": "user",
+   "why": "only ticketed nights are in the Stager shop"
+  },
+  {
+   "venue": "Lofi",
+   "username": "lofi.amsterdam",
+   "source": "site",
+   "why": "agenda has no times"
+  },
+  {
+   "venue": "Sexyland",
+   "username": "sexyland_world",
+   "source": "site",
+   "why": "pop-ups while the venue is rebuilt"
+  },
+  {
+   "venue": "Thuishaven",
+   "username": "thuishaven",
+   "source": "site",
+   "why": "extra/last-minute nights"
+  },
+  {
+   "venue": "Radion",
+   "username": "radionamsterdam",
+   "source": "site",
+   "why": "free nights outside the ticket shop"
+  },
+  {
+   "venue": "Studio/K",
+   "username": "studiokamsterdam",
+   "source": "site",
+   "why": "site sometimes serves a wait page"
+  },
+  {
+   "venue": "Filmhuis Cavia",
+   "username": "filmhuiscavia",
+   "source": "site",
+   "why": "extra screenings"
+  },
+  {
+   "venue": "Plantage Dok",
+   "username": "plantagedok",
+   "source": "site",
+   "why": "Dok Nights not always in the calendar"
+  },
+  {
+   "venue": "Café Gilde (OT301)",
+   "username": "cafegilde.mokum",
+   "source": "site",
+   "why": "food nights"
+  },
+  {
+   "venue": "Mezrab",
+   "username": "mezrab_",
+   "source": "site",
+   "why": "storytelling nights"
+  },
+  {
+   "venue": "Eye Filmmuseum",
+   "username": "eye_film",
+   "why": "specials (Q&A, previews, live soundtracks) are not on the site",
+   "source": "site"
+  },
+  {
+   "venue": "Het Ketelhuis",
+   "username": "hetketelhuis",
+   "why": "specials only recognised by title in the RSS feed",
+   "source": "site"
+  },
+  {
+   "venue": "Felix Meritis",
+   "username": "felixmeritisamsterdam",
+   "why": "own source yields very few events",
+   "source": "site"
+  },
+  {
+   "venue": "Akhnaton",
+   "username": "akhnaton.amsterdam",
+   "why": "own source yields very few events",
+   "source": "site"
+  },
+  {
+   "venue": "FC Hyena",
+   "username": "fchyena",
+   "why": "own source yields very few events",
+   "source": "site"
+  },
+  {
+   "venue": "De Balie",
+   "username": "debalie",
+   "why": "agenda items often without time"
+  },
+  {
+   "venue": "Westergas",
+   "username": "westergas",
+   "why": "agenda items often without time",
+   "source": "site"
+  },
+  {
+   "venue": "Mediamatic",
+   "username": "mediamatic",
+   "why": "agenda items often without time"
+  },
+  {
+   "venue": "Boom Chicago",
+   "username": "boomchicago",
+   "why": "only dated specials on the site",
+   "source": "site"
+  },
+  {
+   "venue": "OCCII",
+   "username": "occii_amsterdam",
+   "why": "squat venue; extra nights",
+   "source": "site"
+  },
+  {
+   "venue": "OT301",
+   "username": "ot301adam",
+   "why": "squat venue; extra nights",
+   "source": "site"
+  },
+  {
+   "venue": "De Nieuwe Anita",
+   "username": "de_nieuwe_anita",
+   "why": "homepage agenda unreliable",
+   "source": "site"
+  },
+  {
+   "venue": "Tolhuistuin",
+   "username": "tolhuistuin",
+   "why": "extra/last-minute nights",
+   "source": "site"
+  },
+  {
+   "venue": "Pllek",
+   "username": "pllek_amsterdam",
+   "why": "extra/last-minute nights",
+   "source": "site"
+  },
+  {
+   "venue": "W139",
+   "username": "w139amsterdam",
+   "why": "openings, performances",
+   "source": "site"
+  },
+  {
+   "venue": "Perdu",
+   "username": "stichtingperdu",
+   "why": "readings",
+   "source": "site"
+  },
+  {
+   "venue": "De Appel",
+   "username": "de_appel",
+   "why": "performances, screenings",
+   "source": "site"
+  },
+  {
+   "venue": "Taste Before You Waste",
+   "username": "tastebeforeyouwaste",
+   "why": "free dinners; no agenda on its site",
+   "source": "site"
+  },
+  {
+   "venue": "Bourbon Street",
+   "username": "bourbonstreet_amsterdam",
+   "why": "site only shows the current week",
+   "source": "site"
+  },
+  {
+   "venue": "Vrankrijk",
+   "username": null,
+   "why": "Radar feed often times out"
+  },
+  {
+   "venue": "Joe's Garage",
+   "username": null,
+   "why": "Radar feed often times out"
+  },
+  {
+   "venue": "Café Alto",
+   "username": null,
+   "why": "site unreachable; jazz every night"
+  },
+  {
+   "venue": "Waterhole",
+   "username": null,
+   "why": "gigs page empty"
+  },
+  {
+   "venue": "Toomler",
+   "username": null,
+   "why": "site unreachable; comedy"
+  },
+  {
+   "venue": "Doka",
+   "username": null,
+   "why": "club; no agenda source"
+  }
+ ]
 }
