@@ -1,0 +1,1882 @@
+[
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721214",
+  "name": "Souls in Between x Cinetol presents: A Storytelling Night on Neurodivergence",
+  "startDate": "2026-12-02T18:30:00+01:00",
+  "endDate": "2026-12-02T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721214",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464785/sotry-telling-night-web-4f1e.jpg",
+  "description": "Souls in Between x Cinetol presents: A Storytelling Night on Neurodivergence, 02-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "9.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721214",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-02T19:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111647793",
+  "name": "Abel Ghekiere + support: Jack Hippo",
+  "startDate": "2026-12-02T19:30:00+01:00",
+  "endDate": "2026-12-02T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111647793",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1391359/Abel-Ghekiere-IG-d53d.png",
+  "description": "Abel Ghekiere + support: Jack Hippo, 02-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111647793",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-02T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Abel Ghekiere"
+   },
+   {
+    "@type": "PerformingGroup",
+    "name": "Jack Hippo"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111660383",
+  "name": "Jam with Humans Fest ",
+  "startDate": "2026-12-06T17:00:00+01:00",
+  "endDate": "2026-12-06T22:00:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111660383",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1403954/jam-web-1-ad61.jpg",
+  "description": "Jam with Humans Fest , 06-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.35",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111660383",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-06T17:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "< 30 (age) ticket ",
+    "price": "12.25",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111660383",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-06T17:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686944",
+  "name": "TC.KYLIE × JOYA",
+  "startDate": "2026-12-07T19:30:00+01:00",
+  "endDate": "2026-12-07T22:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686944",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1430515/4_5-JOYA-%28left%29-TC.KYLIE-%28right%29-00f3.jpg",
+  "description": "TC.KYLIE × JOYA, 07-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Early Bird ",
+    "price": "17.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686944",
+    "validFrom": "2026-09-03T10:40:00+02:00",
+    "validThrough": "2026-12-07T20:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "21.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686944",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-07T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111656655",
+  "name": "Alexandra Alden + Hana Fatur ",
+  "startDate": "2026-12-08T19:30:00+01:00",
+  "endDate": "2026-12-08T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111656655",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1400226/Alexandra-Alden-IG-e6bf.png",
+  "description": "Alexandra Alden + Hana Fatur , 08-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111656655",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-08T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111726631",
+  "name": "Siep's Cabaret Night ",
+  "startDate": "2026-12-09T20:00:00+01:00",
+  "endDate": "2026-12-09T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111726631",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1470202/Siep%27s-Cabaret-Night-Poster-59a3.png",
+  "description": "Siep's Cabaret Night , 09-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "6.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111726631",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-09T21:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111712937",
+  "name": "Her Loving Aftertaste | EP release | supports: aquelarre * + passive body ",
+  "startDate": "2026-12-10T19:30:00+01:00",
+  "endDate": "2026-12-10T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111712937",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1456508/schorem-web-8e35.jpg",
+  "description": "Her Loving Aftertaste | EP release | supports: aquelarre * + passive body , 10-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "11.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111712937",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-10T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Her Loving Aftertaste"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724787",
+  "name": "Furya",
+  "startDate": "2026-12-11T20:00:00+01:00",
+  "endDate": "2026-12-11T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724787",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1468358/furya-51ea.jpg",
+  "description": "Furya, 11-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724787",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-11T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716390",
+  "name": "VERVERSTIVAL ",
+  "startDate": "2026-12-12T18:30:00+01:00",
+  "endDate": "2026-12-12T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716390",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1459961/VERVERS_Festival_003-a653.png",
+  "description": "VERVERSTIVAL , 12-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "11.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716390",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-12T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714321",
+  "name": "Subbacultcha X Seedlink+ Present: Jazz Lambaux + Groupie",
+  "startDate": "2026-12-15T19:30:00+01:00",
+  "endDate": "2026-12-15T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714321",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457892/jazz-web-29d5.jpg",
+  "description": "Subbacultcha X Seedlink+ Present: Jazz Lambaux + Groupie, 15-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "14.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714321",
+    "validFrom": "2026-11-10T18:00:00+01:00",
+    "validThrough": "2026-12-15T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111634665",
+  "name": "10 jaar kerst met STIPPENLIFT",
+  "startDate": "2026-12-18T20:00:00+01:00",
+  "endDate": "2026-12-18T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111634665",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1378212/Stippenlift-IG-d6e1.png",
+  "description": "10 jaar kerst met STIPPENLIFT, 18-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "17.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111634665",
+    "validFrom": "2026-06-04T12:00:00+02:00",
+    "validThrough": "2026-12-18T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716921",
+  "name": "Melis’in Bandosu (Melis Erdoğan Band)",
+  "startDate": "2026-12-19T20:00:00+01:00",
+  "endDate": "2026-12-19T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716921",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1460492/PHOTO-2026-11-02-13-30-03-4f31.jpg",
+  "description": "Melis’in Bandosu (Melis Erdoğan Band), 19-12-2026, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Early Bird ",
+    "price": "16.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716921",
+    "validFrom": "2026-11-09T16:30:00+01:00",
+    "validThrough": "2026-12-19T20:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "19.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716921",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2026-12-19T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662438",
+  "name": "Eva van Manen + support: Luka",
+  "startDate": "2027-01-07T20:00:00+01:00",
+  "endDate": "2027-01-07T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662438",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1406009/Eva-van-Manen-IG-93f7.png",
+  "description": "Eva van Manen + support: Luka, 07-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662438",
+    "validFrom": "2026-05-19T12:00:00+02:00",
+    "validThrough": "2027-01-07T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714170",
+  "name": "Sign This",
+  "startDate": "2027-01-09T20:00:00+01:00",
+  "endDate": "2027-01-09T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714170",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457741/6ab10e99aa82eb5dc53db0fe_sign-this-web-78f5.jpg",
+  "description": "Sign This, 09-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "13.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714170",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-09T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686955",
+  "name": "Nick Kruit | EP release + support: KRISTEL",
+  "startDate": "2027-01-14T19:00:00+01:00",
+  "endDate": "2027-01-14T23:00:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686955",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1430526/Nick-Kruit-web--8b15.jpg",
+  "description": "Nick Kruit | EP release + support: KRISTEL, 14-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "14.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686955",
+    "validFrom": "2026-09-15T15:00:00+02:00",
+    "validThrough": "2027-01-14T19:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721239",
+  "name": "Textures | Andrius Dereviancenko + Ilya Ziblat Shay + MYOPHANT",
+  "startDate": "2027-01-15T20:00:00+01:00",
+  "endDate": "2027-01-15T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721239",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464810/MYOPHANT-IG-7662.png",
+  "description": "Textures | Andrius Dereviancenko + Ilya Ziblat Shay + MYOPHANT, 15-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721239",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-15T20:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Budget ticket ",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721239",
+    "validFrom": "2026-11-12T17:00:00+01:00",
+    "validThrough": "2027-01-15T20:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Supporter ticket ",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721239",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-15T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111696452",
+  "name": "MixTape Rock Night",
+  "startDate": "2027-01-17T19:30:00+01:00",
+  "endDate": "2027-01-17T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111696452",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1440023/image0-b640.png",
+  "description": "MixTape Rock Night, 17-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "17.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111696452",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-17T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111725640",
+  "name": "NEWBIES #3",
+  "startDate": "2027-01-23T19:30:00+01:00",
+  "endDate": "2027-01-23T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111725640",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1469211/Newbies-Instagram-745b.jpg",
+  "description": "NEWBIES #3, 23-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "13.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111725640",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-23T20:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Budget ticket ",
+    "price": "8.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111725640",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-23T20:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Supporter ticket ",
+    "price": "18.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111725640",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-23T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111711474",
+  "name": "Het Betekenis | EP Release | supports: Fernweh + Faylo",
+  "startDate": "2027-01-28T20:00:00+01:00",
+  "endDate": "2027-01-28T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111711474",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1455045/Het-Betekenis-IG-aa06.png",
+  "description": "Het Betekenis | EP Release | supports: Fernweh + Faylo, 28-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "11.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111711474",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-01-28T20:30:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Het Betekenis "
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111709261",
+  "name": "Automatic Noise Festival VII",
+  "startDate": "2027-01-30T18:30:00+01:00",
+  "endDate": "2027-01-30T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111709261",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1452832/ANF-web-1-6e2a.jpg",
+  "description": "Automatic Noise Festival VII, 30-01-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "24.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111709261",
+    "validFrom": "2026-10-12T16:00:00+02:00",
+    "validThrough": "2027-01-30T19:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111667003",
+  "name": "Will Samson ",
+  "startDate": "2027-02-05T20:00:00+01:00",
+  "endDate": "2027-02-05T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111667003",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1410574/Will-Samson-IG-ed5f.png",
+  "description": "Will Samson , 05-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111667003",
+    "validFrom": "2026-06-03T11:00:00+02:00",
+    "validThrough": "2027-02-05T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111702197",
+  "name": "Goblyns | Album release | support: Dim Pinks",
+  "startDate": "2027-02-06T20:00:00+01:00",
+  "endDate": "2027-02-06T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111702197",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1445768/Goblyns-IG-657b.png",
+  "description": "Goblyns | Album release | support: Dim Pinks, 06-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111702197",
+    "validFrom": "2026-10-12T13:10:00+02:00",
+    "validThrough": "2027-02-06T20:30:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Goblyns"
+   },
+   {
+    "@type": "PerformingGroup",
+    "name": "Dim Pinks"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111694536",
+  "name": "Beaks",
+  "startDate": "2027-02-09T19:30:00+01:00",
+  "endDate": "2027-02-09T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111694536",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1438107/Beaks-IG-50b4.png",
+  "description": "Beaks, 09-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111694536",
+    "validFrom": "2026-10-22T11:00:00+02:00",
+    "validThrough": "2027-02-09T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Beaks"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714299",
+  "name": " De Club Is Stuk - Clubavond",
+  "startDate": "2027-02-12T19:30:00+01:00",
+  "endDate": "2027-02-12T23:59:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714299",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457870/babs-web-1da6.jpg",
+  "description": " De Club Is Stuk - Clubavond, 12-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714299",
+    "validFrom": "2026-10-29T17:00:00+01:00",
+    "validThrough": "2027-02-12T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "De Club Is Stuk - Clubavond"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724117",
+  "name": "hubris.",
+  "startDate": "2027-02-16T19:30:00+01:00",
+  "endDate": "2027-02-16T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724117",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1467688/hubris-IG-2a50.png",
+  "description": "hubris., 16-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724117",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-02-16T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111713706",
+  "name": "Gloria de Oliveira ism Sonic Nurse",
+  "startDate": "2027-02-19T20:00:00+01:00",
+  "endDate": "2027-02-19T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111713706",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457277/Gloria-de-Oliveira-IG-0ae1.png",
+  "description": "Gloria de Oliveira ism Sonic Nurse, 19-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111713706",
+    "validFrom": "2026-10-27T12:00:00+01:00",
+    "validThrough": "2027-02-19T20:30:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Gloria de Oliveira "
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724134",
+  "name": "De Halsband + support: Trio Ome Lou",
+  "startDate": "2027-02-21T18:00:00+01:00",
+  "endDate": "2027-02-21T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724134",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1467705/de-halsband-web-aa1b.jpg",
+  "description": "De Halsband + support: Trio Ome Lou, 21-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724134",
+    "validFrom": "2026-11-21T11:00:00+01:00",
+    "validThrough": "2027-02-21T18:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111708674",
+  "name": " Charli Lucas ",
+  "startDate": "2027-02-26T20:00:00+01:00",
+  "endDate": "2027-02-26T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111708674",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1452245/charli-web-2-cfac.jpg",
+  "description": " Charli Lucas , 26-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "17.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111708674",
+    "validFrom": "2026-11-13T11:00:00+01:00",
+    "validThrough": "2027-02-26T20:30:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Charli Lucas "
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111708787",
+  "name": "Rosalie Cunningham",
+  "startDate": "2027-02-28T19:30:00+01:00",
+  "endDate": "2027-02-28T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111708787",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1452358/Rosalie-Cunningham-IG-576b.png",
+  "description": "Rosalie Cunningham, 28-02-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.25",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111708787",
+    "validFrom": "2026-10-14T11:00:00+02:00",
+    "validThrough": "2027-02-28T20:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724830",
+  "name": "Bianca Steck ",
+  "startDate": "2027-03-12T20:30:00+01:00",
+  "endDate": "2027-03-12T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724830",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1468401/Bianca-Steck-IG-8b8d.png",
+  "description": "Bianca Steck , 12-03-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "14.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724830",
+    "validFrom": "2026-11-27T11:00:00+01:00",
+    "validThrough": "2027-03-12T21:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724940",
+  "name": "Gwendoline",
+  "startDate": "2027-03-17T19:30:00+01:00",
+  "endDate": "2027-03-17T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724940",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1468511/Gwendoline-IG-4ae2.png",
+  "description": "Gwendoline, 17-03-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724940",
+    "validFrom": "2026-11-25T11:00:00+01:00",
+    "validThrough": "2027-03-17T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Gwendoline"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111709362",
+  "name": " Shaemless ",
+  "startDate": "2027-03-19T20:00:00+01:00",
+  "endDate": "2027-03-19T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111709362",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1452933/Shaemless-IG-573c.png",
+  "description": " Shaemless , 19-03-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111709362",
+    "validFrom": "2026-10-14T10:00:00+02:00",
+    "validThrough": "2027-03-19T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111715087",
+  "name": "Bug Teeth ",
+  "startDate": "2027-03-20T20:30:00+01:00",
+  "endDate": "2027-03-20T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111715087",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1458658/Bug-Teeth-IG-2-b532.png",
+  "description": "Bug Teeth , 20-03-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111715087",
+    "validFrom": "2026-11-05T11:00:00+01:00",
+    "validThrough": "2027-03-20T21:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Bug Teeth"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111720980",
+  "name": "chest.",
+  "startDate": "2027-03-23T19:30:00+01:00",
+  "endDate": "2027-03-23T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111720980",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464551/Chest.-IG-ef16.png",
+  "description": "chest., 23-03-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111720980",
+    "validFrom": "2026-11-12T11:00:00+01:00",
+    "validThrough": "2027-03-23T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "chest."
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721319",
+  "name": "KNIVES ",
+  "startDate": "2027-03-25T19:30:00+01:00",
+  "endDate": "2027-03-25T23:30:00+01:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721319",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464890/KNIVES-IG-bc4b.png",
+  "description": "KNIVES , 25-03-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721319",
+    "validFrom": "2026-11-20T11:35:00+01:00",
+    "validThrough": "2027-03-25T20:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "KNIVES"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111715240",
+  "name": "Prima Queen ",
+  "startDate": "2027-04-14T20:00:00+02:00",
+  "endDate": "2027-04-14T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111715240",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1458811/Prima-Queen-IG-d122.png",
+  "description": "Prima Queen , 14-04-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111715240",
+    "validFrom": "2026-11-13T11:00:00+01:00",
+    "validThrough": "2027-04-14T20:30:00+02:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Prima Queen"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662658",
+  "name": "TILAR",
+  "startDate": "2027-04-17T19:30:00+02:00",
+  "endDate": "2027-04-17T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662658",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1406229/tilar-web-1-33a7.jpg",
+  "description": "TILAR, 17-04-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "31.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662658",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-04-17T20:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721286",
+  "name": "M(h)aol",
+  "startDate": "2027-04-20T19:30:00+02:00",
+  "endDate": "2027-04-20T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721286",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464857/M%28h%29aol-IG-a4d4.png",
+  "description": "M(h)aol, 20-04-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721286",
+    "validFrom": "2026-11-20T11:00:00+01:00",
+    "validThrough": "2027-04-20T20:00:00+02:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "M(h)aol"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111701457",
+  "name": "Lone Assembly + support: DARKER ",
+  "startDate": "2027-04-21T20:00:00+02:00",
+  "endDate": "2027-04-21T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111701457",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1445028/Lone-Assembly-IG-0f46.png",
+  "description": "Lone Assembly + support: DARKER , 21-04-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111701457",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-04-21T20:30:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111719865",
+  "name": "Dutch Mustard",
+  "startDate": "2027-05-07T19:30:00+02:00",
+  "endDate": "2027-05-07T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111719865",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1463436/dutch-mustard-web-f410.jpg",
+  "description": "Dutch Mustard, 07-05-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.75",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111719865",
+    "validFrom": "2026-12-02T12:29:27.712740942+01:00",
+    "validThrough": "2027-05-07T20:00:00+02:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Dutch Mustard"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111701701",
+  "name": "DEHAZE",
+  "startDate": "2027-05-09T20:00:00+02:00",
+  "endDate": "2027-05-09T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111701701",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1445272/Dehaze-IG-596a.png",
+  "description": "DEHAZE, 09-05-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "17.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111701701",
+    "validFrom": "2026-10-23T10:00:00+02:00",
+    "validThrough": "2027-05-09T20:30:00+02:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "DEHAZE"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111707145",
+  "name": "Johnny Delaware",
+  "startDate": "2027-05-23T19:30:00+02:00",
+  "endDate": "2027-05-23T23:30:00+02:00",
+  "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111707145",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Cinetol",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tolstraat 182",
+    "postalCode": "1074 VM",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1450716/Johnny-Delaware-IG-9a28.png",
+  "description": "Johnny Delaware, 23-05-2027, Cinetol, Amsterdam",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Cinetol",
+   "url": "https://Cinetol.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111707145",
+    "validFrom": "2026-10-09T10:00:00+02:00",
+    "validThrough": "2027-05-23T20:00:00+02:00"
+   }
+  ],
+  "performer": []
+ }
+]

@@ -1,0 +1,2757 @@
+[
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111711782",
+  "name": " Händel's Divine Recycling",
+  "startDate": "2026-12-02T20:00:00+01:00",
+  "endDate": "2026-12-02T21:10:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111711782",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1455353/261202-duet-SA-LR-fc5f.jpg",
+  "description": "From earthly duets to heavenly glory",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111711782",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-02T21:10:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111711782",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-02T21:10:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111711782",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-02T21:10:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Claron McFadden"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111714566",
+  "name": "Cluster Formation Quartet // Sin Palabras - Albert van Veenendaal solo piano",
+  "startDate": "2026-12-03T20:00:00+01:00",
+  "endDate": "2026-12-03T22:30:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111714566",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1458137/261203pose-6e85.jpg",
+  "description": "Cluster Formation speelt muziek van componist Anthony Braxton //  Miniaturen voor piano solo",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111714566",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-03T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "8.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111714566",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-03T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "8.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111714566",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-03T22:30:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Double Bill"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111653623",
+  "name": "Maar wat er ook gebeurt er klinkt muziek",
+  "startDate": "2026-12-04T20:15:00+01:00",
+  "endDate": "2026-12-04T23:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111653623",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1397192/26120405-MWEOG-Poster-VK-SA-04e1.png",
+  "description": "Reprise van de voorstelling van Olga Zuiderhoek en Gerard Bouwhuis",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://splendor.stager.co/shop/default/events/111653623",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-04T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://splendor.stager.co/shop/default/events/111653623",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-04T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://splendor.stager.co/shop/default/events/111653623",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-04T23:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111653624",
+  "name": "Maar wat er ook gebeurt er klinkt muziek",
+  "startDate": "2026-12-05T20:15:00+01:00",
+  "endDate": "2026-12-05T23:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111653624",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1397193/26120405-MWEOG-Poster-VK-SA-af0a.png",
+  "description": "Reprise van de voorstelling van Olga Zuiderhoek en Gerard Bouwhuis",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://splendor.stager.co/shop/default/events/111653624",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-05T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://splendor.stager.co/shop/default/events/111653624",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-05T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/SoldOut",
+    "url": "https://splendor.stager.co/shop/default/events/111653624",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-05T23:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681861",
+  "name": "Thelonious Monk op klarinet",
+  "startDate": "2026-12-06T15:00:00+01:00",
+  "endDate": "2026-12-06T17:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681861",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425432/261206-MM-FP-SA-LS-ea2f.png",
+  "description": "Michael speelt Monk",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681861",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-06T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681861",
+    "validFrom": "2026-10-07T00:00:00+02:00",
+    "validThrough": "2026-12-06T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111716677",
+  "name": "Felicity Provan Quartet // Bassemble Önder ",
+  "startDate": "2026-12-07T20:00:00+01:00",
+  "endDate": "2026-12-07T22:30:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111716677",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1460248/261207-FPQ-Felicity-bc4d.jpeg",
+  "description": "Double Bill - twee bands met onalledaagse bezetting",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111716677",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-07T21:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111716677",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-07T21:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111721923",
+  "name": "Doctoral Concert Tony Roe",
+  "startDate": "2026-12-08T20:00:00+01:00",
+  "endDate": "2026-12-08T21:30:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111721923",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1465494/261208-Tony-Roe-463a.jpg",
+  "description": "Tony Roe’s promotieconcert",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111721923",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-08T21:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "12.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111721923",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-08T21:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111721923",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-08T21:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681862",
+  "name": "Pioneers",
+  "startDate": "2026-12-09T20:00:00+01:00",
+  "endDate": "2026-12-09T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681862",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425433/261209-America-voor-Splendor_261022_134829-0a33.jpg",
+  "description": "The good things about America",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681862",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-09T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681862",
+    "validFrom": "2026-10-10T00:00:00+02:00",
+    "validThrough": "2026-12-09T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111712033",
+  "name": "Legendes, muziek en wijn uit de bergen van Noord-Italië",
+  "startDate": "2026-12-10T20:00:00+01:00",
+  "endDate": "2026-12-10T21:45:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111712033",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1455604/261210-kleur-31f4.jpeg",
+  "description": "Verhalen uit het Valtellina, Domenico Scarlatti, Barbara Strozzi en wijnen uit de Alpen",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "17.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111712033",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-10T21:45:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111712033",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-10T21:45:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "5.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111712033",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-10T21:45:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "Legends, music and wines from the mountains in Northern Italy"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111613707",
+  "name": "Badhuislezing met Dik van der Meulen",
+  "startDate": "2026-12-13T11:00:00+01:00",
+  "endDate": "2026-12-13T13:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111613707",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1357234/Collage-met-Splendor-en-literaire-erfgoed-8892.png",
+  "description": "Muziek, natuur en literatuur in het badhuis",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111613707",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-13T13:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111613707",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-13T13:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111692901",
+  "name": "Splendor Kinderconcert (4+)",
+  "startDate": "2026-12-13T15:00:00+01:00",
+  "endDate": "2026-12-13T16:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111692901",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1436472/MUZIEK-VOOR-KIDS-IN-SPLENDOR-ROZE-LOGO-MET-TEKST-a520.jpg",
+  "description": "“Mag ik dat ook proberen?” Tijdens de Kinderconcerten van Splendor krijgt die nieuwsgierigheid alle ruimte",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111692901",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-13T16:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "12.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111692901",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-13T16:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Kinderticket ",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111692901",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-13T16:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111718333",
+  "name": "Reflections - Brice Soniano strijkkwintet",
+  "startDate": "2026-12-14T20:15:00+01:00",
+  "endDate": "2026-12-14T21:30:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111718333",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1461904/Scherm%C2%ADafbeelding-2026-11-05-om-20.00.59-8808.png",
+  "description": "Een muzikale vertaling van beeldende kunst als ruimte voor verstilling en contemplatie",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111718333",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-14T21:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111718333",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-14T21:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "5.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111718333",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-14T21:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111713774",
+  "name": "Traces",
+  "startDate": "2026-12-15T20:00:00+01:00",
+  "endDate": "2026-12-15T21:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111713774",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1457345/261215-Rabbit-enHaas-SKPhotography-SA-705a.png",
+  "description": "Nieuwe compositie voor pianoduo en sampler",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111713774",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-15T21:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111713774",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-15T21:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "rabbit&haas"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111725315",
+  "name": "Silent Night",
+  "startDate": "2026-12-16T20:00:00+01:00",
+  "endDate": "2026-12-16T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111725315",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1468886/261216-duo-Hartig-Broekhans-LR-by-Claudia-Hansen-duo-b905.jpeg",
+  "description": "Julija Hartig (viool) & Reineke Broekhans (piano)",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111725315",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-16T22:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111725315",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-16T22:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111725315",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-16T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111718998",
+  "name": "Sanki",
+  "startDate": "2026-12-19T20:30:00+01:00",
+  "endDate": "2026-12-19T21:45:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111718998",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1462569/Scherm%C2%ADafbeelding-2026-11-06-om-22.04.17-aad8.png",
+  "description": "Een muzikale reis voorbij grenzen",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111718998",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-19T21:45:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111718998",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-19T21:45:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111718998",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-19T21:45:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681863",
+  "name": "Soms is het raak maar meestal is het mis",
+  "startDate": "2026-12-20T14:30:00+01:00",
+  "endDate": "2026-12-20T16:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681863",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425434/261220-Bart-de-Vrees-LC-SA-VK-f360.png",
+  "description": "Een concert, performance en expo in één!",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681863",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-20T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681863",
+    "validFrom": "2026-10-21T00:00:00+02:00",
+    "validThrough": "2026-12-20T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111726641",
+  "name": "Composing Musical Journalism",
+  "startDate": "2026-12-20T15:00:00+01:00",
+  "endDate": "2026-12-20T17:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111726641",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470212/Scherm%C2%ADafbeelding-2026-11-30-om-13.58.07-d38b.png",
+  "description": "Where Music meets Journalism - Workshop met Andrea Voets",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "9.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111726641",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-20T18:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "5.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111726641",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-20T18:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111727029",
+  "name": "Sonic Catoptric // Playing the Solstice",
+  "startDate": "2026-12-21T19:30:00+01:00",
+  "endDate": "2026-12-21T21:30:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111727029",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470600/261220-J-Hughes-by-Cristina-Marx-d837.jpg",
+  "description": "Twee improviserende groepen luiden de langste nacht van het jaar in",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727029",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-21T20:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "9.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727029",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-21T20:30:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "8.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727029",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-21T20:30:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111707262",
+  "name": "Concert op Kerstavond",
+  "startDate": "2026-12-24T20:30:00+01:00",
+  "endDate": "2026-12-24T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111707262",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1450833/261224-DSC-Kerst-18dc.JPG",
+  "description": "Niet naar de nachtmis, maar naar Splendor!",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "24.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111707262",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-24T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111707262",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-24T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111707262",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-24T23:00:00+01:00"
+   }
+  ],
+  "performer": [
+   {
+    "@type": "PerformingGroup",
+    "name": "marieke de Bruijn"
+   }
+  ]
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111716347",
+  "name": "Kerstconcert",
+  "startDate": "2026-12-26T14:00:00+01:00",
+  "endDate": "2026-12-26T15:15:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111716347",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1459918/261226-kerstconcert-953e.JPG",
+  "description": "Another Sleighride in the Snow",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111716347",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-26T15:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111716347",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-26T15:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111716347",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-26T15:15:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111714039",
+  "name": "Carol of the bells!",
+  "startDate": "2026-12-27T16:00:00+01:00",
+  "endDate": "2026-12-27T17:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111714039",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1457610/241228-Maryana-Golovchenko-Antonii-Splendor-Amsterdam-d525-8b06-4b65-a3a6.jpeg",
+  "description": "Kerstvolksliederen uit Oekraïne",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111714039",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-27T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111714039",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-27T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "5.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111714039",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2026-12-27T23:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681864",
+  "name": "Ledenconcert Maarten Ornstein",
+  "startDate": "2027-01-09T20:00:00+01:00",
+  "endDate": "2027-01-09T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681864",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425435/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681864",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-09T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681864",
+    "validFrom": "2026-11-10T00:00:00+01:00",
+    "validThrough": "2027-01-09T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111701509",
+  "name": "Splendor Kinderconcert (4+)",
+  "startDate": "2027-01-10T11:00:00+01:00",
+  "endDate": "2027-01-10T12:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111701509",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1445080/MUZIEK-VOOR-KIDS-IN-SPLENDOR-ROZE-LOGO-MET-TEKST-1cbc.jpg",
+  "description": "“Mag ik dat ook proberen?” Tijdens de Kinderconcerten van Splendor krijgt die nieuwsgierigheid alle ruimte",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111701509",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-10T12:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "12.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111701509",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-10T12:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Kinderticket ",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111701509",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-10T12:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681865",
+  "name": "Ledenconcert Daria van den Bercken",
+  "startDate": "2027-01-12T20:15:00+01:00",
+  "endDate": "2027-01-12T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681865",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425436/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681865",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-12T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681865",
+    "validFrom": "2026-11-13T00:00:00+01:00",
+    "validThrough": "2027-01-12T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681866",
+  "name": "Ties Mellema: albumpresentatie",
+  "startDate": "2027-01-14T20:30:00+01:00",
+  "endDate": "2027-01-14T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681866",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425437/270114-Ties-Mellema-2-by-Rafal-Nowicki-795f.png",
+  "description": "m.m.v. onder meer Bram van Sambeek en Ping-En Hung",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681866",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-14T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681866",
+    "validFrom": "2026-11-15T00:00:00+01:00",
+    "validThrough": "2027-01-14T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681867",
+  "name": "Ledenconcert Luke Deane",
+  "startDate": "2027-01-18T20:00:00+01:00",
+  "endDate": "2027-01-18T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681867",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425438/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681867",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-18T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681867",
+    "validFrom": "2026-11-19T00:00:00+01:00",
+    "validThrough": "2027-01-18T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681868",
+  "name": "Ledenconcert Michiel Weidner",
+  "startDate": "2027-01-28T20:00:00+01:00",
+  "endDate": "2027-01-28T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681868",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425439/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681868",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-01-28T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681868",
+    "validFrom": "2026-11-29T00:00:00+01:00",
+    "validThrough": "2027-01-28T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681869",
+  "name": "Ledenconcert Brandt Attema",
+  "startDate": "2027-02-04T20:15:00+01:00",
+  "endDate": "2027-02-04T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681869",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425440/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681869",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-02-04T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681869",
+    "validFrom": "2026-12-06T00:00:00+01:00",
+    "validThrough": "2027-02-04T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111727066",
+  "name": "Tales and Mutability",
+  "startDate": "2027-02-07T20:00:00+01:00",
+  "endDate": "2027-02-07T21:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111727066",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470637/270207-Wilma-Pistorius-2024-07-photo-Claudia-Hansen-5ed8.jpg",
+  "description": "An opera in the making – work in progress presentation",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727066",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-02-07T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727066",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-02-07T23:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681870",
+  "name": "Ledenconcert Katrien Baerts",
+  "startDate": "2027-02-14T20:00:00+01:00",
+  "endDate": "2027-02-14T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681870",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425441/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681870",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-02-14T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681870",
+    "validFrom": "2026-12-16T00:00:00+01:00",
+    "validThrough": "2027-02-14T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681871",
+  "name": "The Sound of Rebellion",
+  "startDate": "2027-02-18T20:30:00+01:00",
+  "endDate": "2027-02-18T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681871",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425442/270218-Felix-Schlarmann-Splendor-Amsterdam-sep2024-by-Martijn-De-Koning-0d83.jpg",
+  "description": "Solo-optreden, lezing en luistersessie over jazz als stem in de strijd voor gelijkheid en vrijheid",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681871",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-02-18T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681871",
+    "validFrom": "2026-12-20T00:00:00+01:00",
+    "validThrough": "2027-02-18T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681872",
+  "name": "Ledenconcert Martin Fondse",
+  "startDate": "2027-02-20T20:30:00+01:00",
+  "endDate": "2027-02-20T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681872",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425443/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681872",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-02-20T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681872",
+    "validFrom": "2026-12-22T00:00:00+01:00",
+    "validThrough": "2027-02-20T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681873",
+  "name": "Ledenconcert Emi Ohi Resnick",
+  "startDate": "2027-03-04T20:15:00+01:00",
+  "endDate": "2027-03-04T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681873",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425444/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681873",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-04T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681873",
+    "validFrom": "2027-01-03T00:00:00+01:00",
+    "validThrough": "2027-03-04T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681874",
+  "name": "Ledenconcert Francien Schatborn",
+  "startDate": "2027-03-09T20:00:00+01:00",
+  "endDate": "2027-03-09T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681874",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425445/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681874",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-09T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681874",
+    "validFrom": "2027-01-08T00:00:00+01:00",
+    "validThrough": "2027-03-09T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111719619",
+  "name": "Lost Seasons",
+  "startDate": "2027-03-10T19:30:00+01:00",
+  "endDate": "2027-03-10T23:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111719619",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1463190/270310-Elucian-Show-20-c7c0.jpg",
+  "description": "Vivaldi’s Vier Jaargetijden, getransformeerd met soloviool, elektronica en live looping",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111719619",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-10T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111719619",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-10T23:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Studenten",
+    "price": "5.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111719619",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-10T23:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111727549",
+  "name": "Behind the Scenes",
+  "startDate": "2027-03-14T10:00:00+01:00",
+  "endDate": "2027-03-14T18:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111727549",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1471120/270314-Emily-Beynon-f6be.jpeg",
+  "description": "Fluitmasterclass met Emily Beynon",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Passe-partout",
+    "price": "42.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727549",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T18:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Passe-partout (CJP/Stadpas/Studenten)",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111727549",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T18:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681875",
+  "name": "Behind the Scenes 10-12",
+  "startDate": "2027-03-14T10:00:00+01:00",
+  "endDate": "2027-03-14T12:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681875",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425446/270314-Emily-Beynon-3aec.jpeg",
+  "description": "Fluitmasterclass met Emily Beynon & Vital Stahievitch",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681875",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "7.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681875",
+    "validFrom": "2027-01-13T00:00:00+01:00",
+    "validThrough": "2027-03-14T22:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Passe-partout",
+    "price": "42.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681875",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T12:00:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "Passe-partout (CJP/Stadpas/Studenten)",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681875",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T12:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681876",
+  "name": "Behind the Scenes 13-15",
+  "startDate": "2027-03-14T13:00:00+01:00",
+  "endDate": "2027-03-14T15:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681876",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425447/270314-Emily-Beynon-5510.jpeg",
+  "description": "Fluitmasterclass met Emily Beynon & Vital Stahievitch",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681876",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "7.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681876",
+    "validFrom": "2027-01-13T00:00:00+01:00",
+    "validThrough": "2027-03-14T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111726646",
+  "name": "Behind the Scenes 16-18",
+  "startDate": "2027-03-14T16:00:00+01:00",
+  "endDate": "2027-03-14T18:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111726646",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470217/270314-Emily-Beynon-eec1.jpeg",
+  "description": "Fluitmasterclass met Emily Beynon & Vital Stahievitch",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "16.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111726646",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-14T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "7.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111726646",
+    "validFrom": "2027-01-13T00:00:00+01:00",
+    "validThrough": "2027-03-14T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111681877",
+  "name": "Ledenconcert Andrea Voets",
+  "startDate": "2027-03-19T20:00:00+01:00",
+  "endDate": "2027-03-19T22:00:00+01:00",
+  "url": "https://splendor.stager.co/shop/default/events/111681877",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425448/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111681877",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-03-19T21:15:00+01:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111681877",
+    "validFrom": "2027-01-18T00:00:00+01:00",
+    "validThrough": "2027-03-19T22:00:00+01:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682314",
+  "name": "Ledenconcert Nuala McKenna",
+  "startDate": "2027-04-03T20:00:00+02:00",
+  "endDate": "2027-04-03T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682314",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425885/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682314",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-03T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682314",
+    "validFrom": "2027-02-02T00:00:00+01:00",
+    "validThrough": "2027-04-03T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682315",
+  "name": "Ledenconcert Julija Hartig",
+  "startDate": "2027-04-08T20:00:00+02:00",
+  "endDate": "2027-04-08T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682315",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425886/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682315",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-08T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682315",
+    "validFrom": "2027-02-07T00:00:00+01:00",
+    "validThrough": "2027-04-08T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111726656",
+  "name": "Hybrid Strings - Dareyn Ensemble",
+  "startDate": "2027-04-09T20:15:00+02:00",
+  "endDate": "2027-04-09T21:15:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111726656",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470227/Scherm%C2%ADafbeelding-2026-11-26-om-21.44.37-042d.png",
+  "description": "Opening ARC Festival of Traditional Bowed Strings",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111726656",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-09T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111726656",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-09T21:15:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682317",
+  "name": "Ledenconcert Renske Vrolijk",
+  "startDate": "2027-04-17T20:00:00+02:00",
+  "endDate": "2027-04-17T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682317",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425888/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682317",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-17T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682317",
+    "validFrom": "2027-02-16T00:00:00+01:00",
+    "validThrough": "2027-04-17T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682329",
+  "name": "Ledenconcert Mike Fentross",
+  "startDate": "2027-04-23T20:00:00+02:00",
+  "endDate": "2027-04-23T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682329",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425900/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682329",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-23T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682329",
+    "validFrom": "2027-02-22T00:00:00+01:00",
+    "validThrough": "2027-04-23T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682332",
+  "name": "Ledenconcert Miro Petkov",
+  "startDate": "2027-04-24T19:15:00+02:00",
+  "endDate": "2027-04-24T20:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682332",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425903/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682332",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-24T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682332",
+    "validFrom": "2027-02-23T00:00:00+01:00",
+    "validThrough": "2027-04-24T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682333",
+  "name": "Ledenconcert Joris van Rijn",
+  "startDate": "2027-04-26T20:15:00+02:00",
+  "endDate": "2027-04-26T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682333",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425904/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682333",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-04-26T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682333",
+    "validFrom": "2027-02-25T00:00:00+01:00",
+    "validThrough": "2027-04-26T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682335",
+  "name": "Ledenconcert Heleen Hulst",
+  "startDate": "2027-05-11T20:00:00+02:00",
+  "endDate": "2027-05-11T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682335",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425906/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682335",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-05-11T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682335",
+    "validFrom": "2027-03-12T00:00:00+01:00",
+    "validThrough": "2027-05-11T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682336",
+  "name": "Ledenconcert David Dramm",
+  "startDate": "2027-05-15T20:30:00+02:00",
+  "endDate": "2027-05-15T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682336",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425907/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682336",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-05-15T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682336",
+    "validFrom": "2027-03-16T00:00:00+01:00",
+    "validThrough": "2027-05-15T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ },
+ {
+  "@type": "Event",
+  "@id": "https://splendor.stager.co/shop/default/events/111682339",
+  "name": "Ledenconcert Francien Schatborn",
+  "startDate": "2027-05-20T19:30:00+02:00",
+  "endDate": "2027-05-20T22:00:00+02:00",
+  "url": "https://splendor.stager.co/shop/default/events/111682339",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Splendor",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nieuwe Uilenburgerstraat 116",
+    "postalCode": "1011 LX",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+   }
+  },
+  "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425910/Splendor-buitenkant-met-letters-mei-2026.jpg",
+  "description": "Splendormuzikant in de spotlight",
+  "organizer": {
+   "@type": "Organization",
+   "name": "Splendor",
+   "url": "https://splendor.stager.co"
+  },
+  "offers": [
+   {
+    "@type": "Offer",
+    "name": "Ticket",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://splendor.stager.co/shop/default/events/111682339",
+    "validFrom": "2026-12-02T12:34:55.618799963+01:00",
+    "validThrough": "2027-05-20T21:15:00+02:00"
+   },
+   {
+    "@type": "Offer",
+    "name": "CJP/Stadspas/Studenten",
+    "price": "9.50",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "url": "https://splendor.stager.co/shop/default/events/111682339",
+    "validFrom": "2027-03-21T00:00:00+01:00",
+    "validThrough": "2027-05-20T22:00:00+02:00"
+   }
+  ],
+  "performer": []
+ }
+]

@@ -86,6 +86,13 @@ Recon date: 2026-11-23. Build status updated after phase 2–4 (see "Status" col
 | Marktkantine | – | domain now a casino spam site → venue gone | ✗ |
 | Café Alto, Toomler | – | sites don't respond from here | ⛔ |
 | Eye single specials | – | not in the server-rendered page, no public API found; only programme series | ⚠ |
+| Splendor | `splendor` | Stager shop `splendor.stager.co/shop/default` (JSON-LD, `_stager`) | ✅ (also in AA → deduped) |
+| Cinetol | `cinetol` | Stager shop `cinetol.stager.co/shop/cinetol-tickets` | ✅ |
+| De Roode Bioscoop | `roodebioscoop` | HTML `div.agenda-item` on /programma (`_cards`); no type labels → music unless film/cabaret/foyer words | ✅ |
+| De Nieuwe Liefde | – | WordPress, only ~2 upcoming events | ⏸ not worth a scraper (Dec 2026) |
+| Taste Before You Waste | – | Wix site, no agenda feed | ⛔ |
+| I amsterdam (agenda) | – | Next.js payload with Amsterdam Marketing events per venue page; robots.txt allows venue pages. Tried for Bitterzoet: only 5 concerts (same as Paradiso) → not used | ⏸ |
+| Stager shops of Bitterzoet, Kriterion, Doka, De Duivel, Toomler, … | – | shop slug unknown (`/shop/<name>` and `/shop/default` empty) | ⛔ |
 | Instagram accounts (`instagram/accounts.json`) | `instagram` | official Graph API Business Discovery (user's token, GitHub secrets IG_TOKEN/IG_USER_ID) → inbox branch → weekly Claude task reads posters → `instagram/events.json` | ⏳ waiting for token |
 
 ---

@@ -1,6 +1,6 @@
 """Shared reader for Stager ticket shops: schema.org Event JSON-LD on https://<org>.stager.co/shop/<shop>.
 
-Used by Nachbar and Radion. Items: name, startDate/endDate (with offset), url, eventStatus,
+Used by Nachbar, Radion, Splendor and Cinetol. Items: name, startDate/endDate (with offset), url, eventStatus,
 offers[].availability (SoldOut) and price.
 """
 from __future__ import annotations
@@ -25,7 +25,7 @@ def fetch_shop(client, url: str) -> list[dict]:
     return items
 
 
-def parse_shop(raw: list[dict], source: str, venue: str, club: bool = True) -> list[Event]:
+def parse_shop(raw: list[dict], source: str, venue: str, club: bool = True, default_category: str = "music") -> list[Event]:
     out = []
     for e in raw:
         offers = e.get("offers") or []
@@ -48,7 +48,7 @@ def parse_shop(raw: list[dict], source: str, venue: str, club: bool = True) -> l
             start=start,
             end=end if end and end > start else None,
             url=e["url"],
-            category="club" if club and late else guess_category(title, "music"),
+            category="club" if club and late else guess_category(title, default_category),
             status=status,
             price=(fmt(prices[0]) if prices[0] == prices[-1] else f"{fmt(prices[0])}–{fmt(prices[-1])}")
             if prices and prices[-1] > 0 else None,

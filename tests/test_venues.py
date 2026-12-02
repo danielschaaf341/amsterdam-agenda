@@ -464,3 +464,17 @@ def test_more_venues_batch4():
     da = deappel.parse(load_fixture("deappel"), today)
     perf = by_title(da, "Caregiving Rumbles")
     assert perf.start == datetime(2026, 12, 15, 19, 0, tzinfo=TZ) and perf.category == "theatre"
+
+
+def test_more_venues_batch5():
+    from scrapers import cinetol, roodebioscoop, splendor
+    today = date(2026, 12, 2)
+    sp = splendor.parse(load_fixture("splendor"), today)
+    h = by_title(sp, "Händel's Divine Recycling")
+    assert h.start == datetime(2026, 12, 2, 20, 0, tzinfo=TZ) and h.category == "music" and h.price.startswith("€ 12")
+    ct = cinetol.parse(load_fixture("cinetol"), today)
+    assert by_title(ct, "Abel Ghekiere").start == datetime(2026, 12, 2, 19, 30, tzinfo=TZ)
+    rb = roodebioscoop.parse(load_fixture("roodebioscoop"), today)
+    assert by_title(rb, "Strijktrio Laag").start == datetime(2026, 12, 2, 20, 0, tzinfo=TZ)
+    foyer = by_title(rb, "FOYER")
+    assert foyer.category == "other" and foyer.price == "gratis"

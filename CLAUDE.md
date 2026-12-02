@@ -14,7 +14,8 @@ scrapers/            one module per venue (+ shared helpers starting with "_")
   _peppered.py       shared: Bellevue, Kleine Komedie, Frascati (Playwright, BunnyCDN JS check)
   _weticket.py       shared: WeTicket storefront RSS feeds (Skatecafé, Garage Noord, Ingang)
   _radar.py          shared: one Radar group per venue (Vrankrijk, Joe's Garage, Molli Chaoot, MKZ)
-  _stager.py         shared: Stager shop JSON-LD (Nachbar, Radion)
+  _stager.py         shared: Stager shop JSON-LD (Nachbar, Radion, Splendor, Cinetol) – check a venue's ticket
+                     links for '<org>.stager.co/shop/<shop>' first: full agenda with exact times
   _nuxt.py           evaluates Nuxt `window.__NUXT__` payloads with node (Rialto, ITA)
   _tribe.py          shared: WordPress 'The Events Calendar' iCal feeds (Comedy Café, Maloe Melo)
   _cards.py          generic HTML 'cards' parser (date/time/price/status from card text; Orgelpark, Pllek, …)
