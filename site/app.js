@@ -15,7 +15,7 @@ const store = {
   set(key, value) { try { localStorage.setItem("agenda." + key, JSON.stringify(value)); } catch { /* private mode */ } },
 };
 
-const URL_VIEWS = { lijst: "list", week: "week", kaart: "map" };
+const URL_VIEWS = { lijst: "list", week: "week", kaart: "map", bewaard: "saved" };
 const urlParams = new URLSearchParams(location.search);
 
 const state = {
@@ -291,9 +291,10 @@ function parseWeekly(ev) {
 function renderList() {
   const list = $("#list");
   const days = new Map();
+  const saved = state.view === "saved";
   for (const ev of state.events) {
-    if (ev.kind !== "event" && ev.kind !== undefined || !matches(ev)) continue;
-    if (ev._day < todayKey()) continue;   // the list starts today (data can be from yesterday morning)
+    if (saved ? !state.favEvents.has(ev.id) : (ev.kind !== "event" && ev.kind !== undefined || !matches(ev))) continue;
+    if ((ev.kind === "series" ? (ev._endDay || ev._day) : ev._day) < todayKey()) continue;   // the list starts today
     if (!days.has(ev._day)) days.set(ev._day, []);
     days.get(ev._day).push(ev);
   }
@@ -318,7 +319,9 @@ function renderList() {
   }
   list.replaceChildren(frag);
   renderDayStrip([...days.keys()]);
-  if (!count) list.innerHTML = '<p class="empty">Geen events gevonden met deze filters.</p>';
+  if (!count) list.innerHTML = saved
+    ? '<p class="empty">Nog niets bewaard.<br>Tik op ☆ bij een event om het hier te bewaren.</p>'
+    : '<p class="empty">Geen events gevonden met deze filters.</p>';
   $("#summary").textContent = `${count} event${count === 1 ? "" : "s"}`;
 }
 
@@ -435,12 +438,13 @@ function render() {
   document.querySelectorAll("#quick button").forEach((b) => b.classList.toggle("on", b.dataset.quick === activeQuick()));
   document.querySelectorAll(".club-mode button[data-club]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.club === state.clubMode)));
   $("#free-btn").setAttribute("aria-pressed", String(state.freeOnly));
-  $("#list").hidden = state.view !== "list";
+  $("#list").hidden = state.view !== "list" && state.view !== "saved";
   $("#week").hidden = state.view !== "week";
   $("#map-view").hidden = state.view !== "map";
   syncURL();
   renderChrome();
   if (state.view === "map") { renderMapView(); return; }
+  if (state.view === "saved") { $("#series").hidden = true; $("#weekly").hidden = true; renderList(); return; }
   renderSeries();
   if (state.view === "list") renderList(); else renderWeek();
 }
@@ -454,12 +458,11 @@ function visibleCount() {
   return state.events.filter((ev) => (!ev.kind || ev.kind === "event") && matches(ev)).length;
 }
 function renderChrome() {
-  const h1 = state.view === "map" ? (state.quick === "fav" ? "Bewaard" : "Kaart")
-    : state.view === "week" ? (state.quick === "fav" ? "Bewaard · week" : "Week")
+  const h1 = state.view === "saved" ? "Bewaard" : state.view === "map" ? "Kaart" : state.view === "week" ? "Week"
     : PERIOD_TITLE[state.quick] || "Agenda";
   $("#top-h1").textContent = h1;
-  $("#top-sub").textContent = fmtDay.format(keyToDate(todayKey()));
-  $("#fav-tab").setAttribute("aria-pressed", String(state.quick === "fav"));
+  $("#top-sub").textContent = state.view === "saved"
+    ? `${state.favEvents.size ? "Je bewaarde events" : "Nog niets bewaard"}` : fmtDay.format(keyToDate(todayKey()));
   const n = activeFilterCount();
   const badge = $("#filter-badge");
   badge.hidden = !n; badge.textContent = n;
@@ -475,7 +478,7 @@ function renderChrome() {
   if (state.freeOnly) pill("€0 gratis", () => { state.freeOnly = false; store.set("freeOnly", false); });
   if (state.hiddenVenues.size) pill("Plekken", () => { state.hiddenVenues.clear(); store.set("hiddenVenues", []); renderVenues(); });
   if (state.search) pill(`“${state.search}”`, () => { state.search = ""; $("#search").value = ""; });
-  box.hidden = !box.childElementCount;
+  box.hidden = !box.childElementCount || state.view === "saved";
   const done = $("#fs-done");
   if (state.view === "map") done.textContent = "Toon op de kaart";
   else { const c = visibleCount(); done.textContent = `Toon ${c} event${c === 1 ? "" : "s"}`; }
@@ -579,7 +582,6 @@ function bind() {
     const b = e.target.closest("button");
     if (!b) return;
     if (b.id === "filter-tab") { openSheet($("#filter-sheet").hidden); return; }
-    if (b.id === "fav-tab") { state.quick = state.quick === "fav" ? "all" : "fav"; render(); window.scrollTo({ top: 0 }); return; }
     const v = b.dataset.view;
     if (!v) return;
     if (v === state.view) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }

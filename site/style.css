@@ -439,8 +439,8 @@ body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
   align-items: center; gap: 2px; font-size: .68rem; font-weight: 600; padding: 4px 0; }
 .tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .tabbar button[aria-selected="true"] { color: var(--accent); }
-.tabbar #fav-tab[aria-pressed="true"] { color: var(--star); }
-.tabbar #fav-tab[aria-pressed="true"] svg { fill: currentColor; }
+.tabbar button[data-view="saved"][aria-selected="true"] { color: var(--star); }
+.tabbar button[data-view="saved"][aria-selected="true"] svg { fill: currentColor; }
 .tabbar #filter-tab[aria-expanded="true"] { color: var(--text); }
 .tabbar .badge { position: absolute; top: 0; left: calc(50% + 6px); min-width: 17px; height: 17px; border-radius: 999px;
   background: var(--accent); color: #fff; font-size: .66rem; display: grid; place-items: center; padding: 0 4px; }
@@ -475,6 +475,6 @@ body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
 html.sheet-open { overflow: hidden; }
 
 /* views: day strip only in the list; map leaves room for the tab bar */
-html[data-view="week"] #daystrip { display: none !important; }
+html[data-view="week"] #daystrip, html[data-view="saved"] #daystrip { display: none !important; }
 .map { height: calc(100dvh - var(--header-h, 70px) - 128px - 68px - env(safe-area-inset-bottom)); }
 @media (max-width: 899px) { .map-sheet { bottom: calc(66px + env(safe-area-inset-bottom)); max-height: 55vh; } }
