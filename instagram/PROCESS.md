@@ -1,13 +1,29 @@
-# Weekly Instagram processing (run by a scheduled Claude task, Monday morning)
+# Daily Instagram processing (run by a scheduled Claude task, ~04:45 Amsterdam)
 
-Posts are fetched on Sunday evening by `.github/workflows/instagram.yml` into the branch
+Posts are fetched every morning (~04:17) by `.github/workflows/instagram.yml` into the branch
 `instagram-inbox` (`pending/<user>__<id>.json` + `_0.jpg`, `_1.jpg` … posters).
 Your job: turn the posts that announce events into entries in `instagram/events.json` on `main`.
 
+## Working efficiently (lessons from the first batch, 142 posts → 11 events)
+
+- Most posts are not events (food photos, looking back, merch, condolences). Read **all captions first**
+  (one script printing `[id] date | caption[:250]` per account), then open images only for candidates.
+- For each candidate, check `data/events.json` first: a venue's own scraper (Q-Factory, Radion, Nachbar,
+  Thuishaven, Mezrab, Cavia, Lofi, …) usually has the event already → skip. Instagram adds most for
+  venues without a usable agenda (Shelter, LAB111, Studio/K when its site blocks, Café 40, Sexyland pop-ups).
+- Look at posters in **one contact sheet** (PIL: paste 3–6 images side by side, label each with the post
+  id) instead of one Read per image; crop + enlarge small print (opening hours are often tiny in a corner,
+  e.g. Shelter '23.00 – 06.00').
+- The `id` is the post id from the file name (`<user>__<id>.json`), never a made-up number; add `-2`, `-3`
+  or a date suffix for several events from one post.
+- A new venue name needs coordinates in `venues.json` (see CLAUDE.md "Map view").
+
 ## Steps
 
-1. `git fetch origin instagram-inbox main` and check out `main` (pull). Read the inbox with
-   `git worktree add /tmp/inbox origin/instagram-inbox` (or `git show`). Nothing in `pending/` → stop.
+1. In a fresh cloud session: the repo is `danielschaaf341/amsterdam-agenda` (attach/clone it first).
+   `git fetch origin instagram-inbox main`, work on `main` (pull). Read the inbox with
+   `git worktree add <scratch>/inbox origin/instagram-inbox`. Nothing in `pending/` → stop and report "niets nieuws".
+   Python deps for step 7: `pip install -r requirements.txt` (Playwright browsers are not needed for `--only instagram`).
 2. For every `pending/*.json`: read the caption **and look at every image** (the date is often only on
    the poster). Decide per post:
    - **Event in Amsterdam with a date** (concert, club night, screening, dinner, talk, exhibition,
