@@ -202,8 +202,7 @@ function renderSeries() {
     const from = ev._day > t ? "vanaf " + fmtShort.format(keyToDate(ev._day)) + " " : "";
     box.append(seriesCard(ev, `${ev.venue} · ${from}${until}`));
   }
-  const weekly = state.events.filter((e) => e.kind === "weekly" && matches(e, { ignoreQuick }));
-  renderWeekly(weekly);
+  $("#weekly").hidden = true;   // weekly items are now regular events per day (see expandWeekly)
 }
 
 const DAY_NAMES = ["Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag", "Zaterdag", "Zondag"];
@@ -243,6 +242,30 @@ function renderWeekly(weekly) {
     }
     box.append(group);
   });
+}
+
+const WEEKLY_DAYS_AHEAD = 42;
+function expandWeekly(ev) {
+  const w = parseWeekly(ev);
+  const m = /^(\d{1,2}):(\d{2})(?:[–-](\d{1,2}):(\d{2}))?/.exec(w.time || "");
+  const out = [], t = todayKey();
+  for (let i = 0; i < WEEKLY_DAYS_AHEAD; i++) {
+    const k = addDays(t, i);
+    if (!w.days.includes(weekday(k))) continue;
+    // local time on that day: build an ISO string with the Amsterdam offset of that date
+    const start = m ? amsDate(k, +m[1], +m[2]) : amsDate(k, 0, 0);
+    const end = m && m[3] ? amsDate(k, +m[3], +m[4]) : null;
+    out.push({ ...ev, id: `${ev.id}@${k}`, kind: "event", weekly: true, all_day: !m,
+      start: start.toISOString(), end: end ? end.toISOString() : null,
+      _start: start, _day: k, _endDay: null });
+  }
+  return out;
+}
+// Date for local Amsterdam wall-clock time hh:mm on day k (CET +1 / CEST +2, taken from that day's noon)
+function amsDate(k, h, mi) {
+  const offset = Number(fmtTime.format(new Date(`${k}T12:00:00Z`)).split(":")[0]) - 12;
+  const [y, mo, d] = k.split("-").map(Number);
+  return new Date(Date.UTC(y, mo - 1, d, h - offset, mi));
 }
 
 // "Elke wo, do, vr, za 12:00–14:00 · Café Gilde" → label "wo–za 12:00–14:00", rest "Café Gilde", firstDay 2
@@ -659,9 +682,6 @@ function bind() {
   $("#prev-week").addEventListener("click", () => { state.weekOffset = Math.max(0, state.weekOffset - 1); render(); });
   $("#next-week").addEventListener("click", () => { state.weekOffset = Math.min(WEEKS_AHEAD - 1, state.weekOffset + 1); render(); });
 
-  const wk = $("#weekly");
-  wk.open = store.get("weeklyOpen", false);
-  wk.addEventListener("toggle", () => store.set("weeklyOpen", wk.open));
   const sr = $("#series");
   sr.open = store.get("seriesOpen", false);
   sr.addEventListener("toggle", () => store.set("seriesOpen", sr.open));
@@ -696,10 +716,14 @@ async function load() {
   try {
     const [evRes, stRes] = await Promise.all([fetch("data/events.json", { cache: "no-cache" }), fetch("data/status.json", { cache: "no-cache" })]);
     const data = await evRes.json();
-    state.events = data.events.map((ev) => {
+    const loaded = data.events.map((ev) => {
       const s = new Date(ev.start);
       return { ...ev, _start: s, _day: dayKey(s), _endDay: ev.end ? dayKey(new Date(ev.end)) : null };
     });
+    // fixed weekly items (Zaal 100 restaurant, Community Kitchen, voku's…) become one event per day they run,
+    // so they show up in the day lists, the week, the map and under "Eten" (user wish Dec 2026)
+    state.events = loaded.filter((ev) => ev.kind !== "weekly").concat(loaded.filter((ev) => ev.kind === "weekly").flatMap(expandWeekly))
+      .sort((a, b) => a._start - b._start);
     if (stRes.ok) renderStatus(await stRes.json(), data.generated);
   } catch (err) {
     $("#list").innerHTML = '<p class="empty">Kon de agenda niet laden.</p>';

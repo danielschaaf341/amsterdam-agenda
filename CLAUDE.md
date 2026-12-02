@@ -131,9 +131,11 @@ Validation (`Event.validate`) runs in run.py; invalid events are dropped with a 
 
 ## Site filters
 
-"Loopt nu" (kind=series) and "Vaste prik" (kind=weekly) are collapsed by default (state remembered). "Vaste prik" is a list grouped per weekday (Maandag…Zondag, items repeated on
-each day they run, sorted by time; open/closed remembered). Days/time are parsed from the subtitle
-"Elke wo, do 12:00 · …" – keep that format in scrapers and recurring.json.
+"Loopt nu" (kind=series) is collapsed by default (state remembered). **Weekly items (kind=weekly) are shown as a
+normal event on every day they run** (app.js `expandWeekly`, 6 weeks ahead, user wish Dec 2026: "Eten" must list
+all food places on each day) – there is no separate "Vaste prik" list any more. Days/time are parsed from the
+subtitle "Elke wo, do 12:00–14:00 · …" – keep that format in scrapers and recurring.json. Don't add a weekly
+item that an aggregator already lists per day (Zaal 100: jazzin has wo/do separately → recurring.json only ma).
 **Layout (user choice Dec 2026, "option C")**: slim header (date + title that names the current view/period,
 🔍 opens the search row, removable pills for active filters), **bottom tab bar** Lijst · Week · Kaart · Bewaard (★
 filter) · Filters (badge = number of active filters; floating pill ≥ 900 px), and a **filter sheet** with Wanneer,
