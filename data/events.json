@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T22:48:33+01:00",
+ "generated": "2026-12-02T23:14:08+01:00",
  "window_days": 42,
- "count": 1324,
+ "count": 1321,
  "events": [
   {
    "id": "eye-1633828",
@@ -523,30 +523,6 @@
    "free": true,
    "subtitle": "Chidi Ebere",
    "source": "amsterdamalternative",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "concertgebouw-526c04dcf8e6",
-   "title": "Cellist Isaac Lottman speelt Ravel en Poulenc",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-02T20:15:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/41701219-cellist-isaac-lottman-speelt-ravel-en-poulenc",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "concertgebouw-d401cc1e1afa",
-   "title": "Iván Fischer leidt Stravinsky's Vuurvogel bij het Concertgebouworkest",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-02T20:15:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/45889153-ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "concertgebouw",
    "added": "2026-12-02"
   },
   {
@@ -3136,8 +3112,8 @@
    "start": "2026-12-05T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/de-theatertroep-1jsk",
    "category": "theatre",
-   "status": "sold_out",
-   "price": "€ 14,00–€ 26,00",
+   "status": "normal",
+   "price": "€ 14,00–€ 28,00",
    "image": "https://img.dekleinekomedie.nl/DcIi3c32lVXe4qrlWazC6-H5edL0NKcRuQr4avQSEs4/c:4000:2257:nowe:0:199/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzMl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Fuck pakjesavond",
@@ -4812,7 +4788,7 @@
    "start": "2026-12-08T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
-   "status": "sold_out",
+   "status": "normal",
    "price": "€ 14,00–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
@@ -6300,20 +6276,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "richel-13007",
-   "title": "De Interventie",
-   "venue": "Theater De Richel",
-   "start": "2026-12-11T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/de-interventie-3/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Comedy, Theater",
-   "source": "richel",
-   "added": "2026-12-02"
-  },
-  {
    "id": "westergas-httpswwwzanzaranl20261211",
    "title": "Theatercircus Zanzara brengt de magie van de speelgoedfabriek naar Amsterdam",
    "venue": "Westergas",
@@ -6734,6 +6696,19 @@
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "richel-13007",
+   "title": "De Interventie",
+   "venue": "Theater De Richel",
+   "start": "2026-12-11T20:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/de-interventie-3/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Comedy, Theater",
+   "source": "richel",
    "added": "2026-12-02"
   },
   {
@@ -14145,20 +14120,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "concertgebouw-1d663f40f6ae",
-   "title": "Gratis Lunchconcert: Concertgebouw Young Talent Award 2026",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-23T12:30:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/46174123-gratis-lunchconcert-concertgebouw-young-talent-award-2026",
-   "category": "music",
-   "status": "normal",
-   "price": "gratis",
-   "kind": "event",
-   "free": true,
-   "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
    "id": "muziekgebouw-15710-202612231330",
    "title": "Kerstspel",
    "venue": "Muziekgebouw aan 't IJ",
@@ -14185,18 +14146,6 @@
    "kind": "event",
    "subtitle": "dOFt · VOORSTELLING MET RANDPROGRAMMA",
    "source": "bijlmerparktheater",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "concertgebouw-bdc9661f2df6",
-   "title": "Zing-Cirkel Concertgebouw",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-23T14:00:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/45913703-zing-cirkel-concertgebouw",
-   "category": "music",
-   "status": "sold_out",
-   "kind": "event",
-   "source": "concertgebouw",
    "added": "2026-12-02"
   },
   {
@@ -18126,6 +18075,18 @@
    "kind": "event",
    "subtitle": "Cinema!",
    "source": "nieuweanita",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "concertgebouw-7ec3b7557481",
+   "title": "Amsterdam Sinfonietta & Huub van der Lubbe",
+   "venue": "Het Concertgebouw",
+   "start": "2027-01-11T20:15:00+01:00",
+   "url": "https://www.concertgebouw.nl/concerten/45838790-amsterdam-sinfonietta-huub-van-der-lubbe",
+   "category": "music",
+   "status": "sold_out",
+   "kind": "event",
+   "source": "concertgebouw",
    "added": "2026-12-02"
   },
   {
