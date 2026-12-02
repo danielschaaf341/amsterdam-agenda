@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T13:45:35+01:00",
+ "generated": "2026-12-02T14:13:21+01:00",
  "window_days": 42,
- "count": 1300,
+ "count": 1299,
  "events": [
   {
    "id": "eye-1633828",
@@ -191,17 +191,17 @@
    "source": "debalie"
   },
   {
-   "id": "concertgebouw-94a3a404e600",
-   "title": "Gratis Lunchconcert: Composer in Residence - Carlos Simon",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-02T12:30:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/46170140-gratis-lunchconcert-composer-in-residence---carlos-simon",
-   "category": "music",
+   "id": "richel-14141",
+   "title": "The Comedy Underground",
+   "venue": "Theater De Richel",
+   "start": "2026-12-02T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/the-comedy-underground-43/",
+   "category": "theatre",
    "status": "normal",
-   "price": "gratis",
    "kind": "event",
-   "free": true,
-   "source": "concertgebouw"
+   "all_day": true,
+   "subtitle": "Comedy, English",
+   "source": "richel"
   },
   {
    "id": "richel-14875",
@@ -767,7 +767,7 @@
    "start": "2026-12-02T20:30:00+01:00",
    "url": "https://www.frascatitheater.nl/nl/agenda/i-like-art-and-art-likes-me-q79p",
    "category": "theatre",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/QMNAsN-uO5wo1DGuZh7SHxMPBsgNKdrs6eqmPQ2C5FI/c:3500:1979:nowe:0:350/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTI0M19vcmlnLmpwZw",
    "kind": "event",
@@ -876,18 +876,6 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
-  },
-  {
-   "id": "richel-14141",
-   "title": "The Comedy Underground",
-   "venue": "Theater De Richel",
-   "start": "2026-12-02T21:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/the-comedy-underground-43/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Comedy, English",
-   "source": "richel"
   },
   {
    "id": "vrankrijk-6307037d1b9e",
@@ -1816,19 +1804,6 @@
    "source": "lofi"
   },
   {
-   "id": "richel-13197",
-   "title": "Betty Friday – vrij-mi-bo cabaret – MC020",
-   "venue": "Theater De Richel",
-   "start": "2026-12-04T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/betty-friday-vrij-mi-bo-cabaret-mc020-72/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Kleinkunst, Muziek, Theater",
-   "source": "richel"
-  },
-  {
    "id": "orgelpark-7929264a8c1c",
    "title": "Bachs Triosonates - concert met gratis lunch vooraf",
    "venue": "Orgelpark",
@@ -1928,6 +1903,18 @@
    "kind": "event",
    "subtitle": "K-Pop · Grote Zaal",
    "source": "qfactory"
+  },
+  {
+   "id": "richel-13197",
+   "title": "Betty Friday – vrij-mi-bo cabaret – MC020",
+   "venue": "Theater De Richel",
+   "start": "2026-12-04T17:30:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/betty-friday-vrij-mi-bo-cabaret-mc020-72/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Kleinkunst, Muziek, Theater",
+   "source": "richel"
   },
   {
    "id": "jazzin-2191170",
@@ -6968,7 +6955,7 @@
    "price": "gratis",
    "kind": "event",
    "free": true,
-   "subtitle": "TBC",
+   "subtitle": "Fajadja [live] ⭐️ Sjors van der Mark [live] ⭐️ JKO [live] ⭐️ DJ Jackie D ⭐️ DJ El Natty aka El Rub-a-Dub ⭐️ Paul Schaaps ⭐️ Fabian Campuzano ⭐️ The Assets [live] ⭐️ more tba",
    "source": "amsterdamalternative"
   },
   {
@@ -10557,7 +10544,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/magnificat-163z",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/gb8FOIrq5Nf7G9fGrC6POh5LguREJIVhgvDHu7hKPIQ/c:8069:4560:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDI5Nl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nederlandse Bachvereniging",
@@ -10920,17 +10907,16 @@
    "source": "concertgebouw"
   },
   {
-   "id": "bijlmerparktheater-1702-202612191245",
-   "title": "Kerstvakantie: Samar en de bange koning (8+)",
+   "id": "bijlmerparktheater-1843-202612191245",
+   "title": "Kerstvakantie: Workshop Kankantri van de Toekomst",
    "venue": "Bijlmer Parktheater",
    "start": "2026-12-19T12:45:00+01:00",
-   "url": "https://www.bijlmerparktheater.nl/agenda/kerstvakantie-samar-en-de-bange-koning-8-zw38",
+   "url": "https://www.bijlmerparktheater.nl/agenda/kerstvakantie-workshop-kankantri-van-de-toekomst-7jg6",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 12,50",
-   "image": "https://img.bijlmerparktheater.nl/_yj-BNNJYAdfQDvJPptT9kIWusLAd9B4LGsIdfldrhQ/c:5842:3302:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTY0MF9vcmlnLmpwZw",
+   "image": "https://img.bijlmerparktheater.nl/QAeopnpRDT_n63vgsuFqScp0JMXcj6Uan3_vOnWPAeA/c:4672:2640:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTc4NF9vcmlnLmpwZw",
    "kind": "event",
-   "subtitle": "George Tobal Producties & Theater de Krakeling · VOORSTELLING MET RANDPROGRAMMA",
+   "subtitle": "Bijlmer Parktheater x OBA Maakplaats Zuidoost",
    "source": "bijlmerparktheater"
   },
   {
@@ -12977,17 +12963,6 @@
    "kind": "event",
    "subtitle": "Nieuw Vocaal Amsterdam + Holland Baroque",
    "source": "muziekgebouw"
-  },
-  {
-   "id": "concertgebouw-4996bd223f16",
-   "title": "Zing-Cirkel Concertgebouw",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-23T11:00:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/45913704-zing-cirkel-concertgebouw",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "concertgebouw"
   },
   {
    "id": "concertgebouw-1d663f40f6ae",
@@ -15437,19 +15412,6 @@
    "source": "muziekgebouw"
   },
   {
-   "id": "richel-15594",
-   "title": "Passe Partout Stadsdichtersgala: Voorronde + Finale",
-   "venue": "Theater De Richel",
-   "start": "2027-01-06T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/passe-partout-stadsdichtersgala-voorronde-finale/",
-   "category": "talk",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Poëzie",
-   "source": "richel"
-  },
-  {
    "id": "concertgebouw-ee37a0ef2b29",
    "title": "Gratis Lunchconcert: Nederlandse Strijkkwartet Academie",
    "venue": "Het Concertgebouw",
@@ -15514,6 +15476,18 @@
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
    "source": "ita"
+  },
+  {
+   "id": "richel-15594",
+   "title": "Passe Partout Stadsdichtersgala: Voorronde + Finale",
+   "venue": "Theater De Richel",
+   "start": "2027-01-06T19:30:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/passe-partout-stadsdichtersgala-voorronde-finale/",
+   "category": "talk",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Poëzie",
+   "source": "richel"
   },
   {
    "id": "richel-15389",
@@ -16442,6 +16416,17 @@
    "kind": "event",
    "subtitle": "(A)Live in 2027",
    "source": "kleinekomedie"
+  },
+  {
+   "id": "concertgebouw-cf00281ec821",
+   "title": "Grote Pianisten: Mitsuko Uchida speelt Schubert",
+   "venue": "Het Concertgebouw",
+   "start": "2027-01-10T20:15:00+01:00",
+   "url": "https://www.concertgebouw.nl/concerten/41271742-grote-pianisten-mitsuko-uchida-speelt-schubert",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "source": "concertgebouw"
   },
   {
    "id": "muziekgebouw-15584-202701102015",
