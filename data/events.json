@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T22:34:23+01:00",
+ "generated": "2026-12-02T22:48:33+01:00",
  "window_days": 42,
- "count": 1319,
+ "count": 1324,
  "events": [
   {
    "id": "eye-1633828",
@@ -159,21 +159,6 @@
    "kind": "series",
    "all_day": true,
    "source": "mediamatic",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "melkweg-28605",
-   "title": "Techno Tuesday: Dexon",
-   "venue": "Melkweg",
-   "start": "2026-12-01T23:30:00+01:00",
-   "url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-01-12-2026",
-   "category": "club",
-   "end": "2026-12-02T05:00:00+01:00",
-   "status": "normal",
-   "image": "https://assets.melkweg.nl/eventpages/25e3432d-8b6f-4db6-b612-a4e042acb87b/techno-tuesday-maart-header-(2).jpg",
-   "kind": "event",
-   "subtitle": "Dexon / Monoritam / Rick Dyno",
-   "source": "melkweg",
    "added": "2026-12-02"
   },
   {
@@ -1650,9 +1635,9 @@
    "category": "club",
    "end": "2026-12-04T05:00:00+01:00",
    "status": "normal",
-   "image": "https://assets.melkweg.nl/eventpages/91b56ad8-e94c-45e0-86bd-75f835f4b6bb/261204-Miss-Bashful-Afterparty-CMS.png",
+   "image": "https://assets.melkweg.nl/eventpages/cde366f0-6429-4564-8c8f-2517eb487b09/261203_MissBashfulAfter_Story_16x9.jpg",
    "kind": "event",
-   "subtitle": "SUPERGLOSS / Slim Soledad / GDA",
+   "subtitle": "KAHORSA / SUPERGLOSS / Slim Soledad / GDA",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -2601,6 +2586,7 @@
    "status": "sold_out",
    "image": "https://assets.melkweg.nl/eventpages/bd82b43b-8299-4b06-8a33-5379fe5463ee/Noisia_Banner2.jpg",
    "kind": "event",
+   "subtitle": "NOISIA / Deets b2b DJ Boeing 747 / S.Maze / Kietsune / Banoozled",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -2893,7 +2879,7 @@
    "status": "sold_out",
    "image": "https://assets.melkweg.nl/eventpages/a5438d9a-85ad-4f7a-adf5-a1c9fa7c5efa/ARTEMAS-press-photo-@eleonoramur.jpg",
    "kind": "event",
-   "subtitle": "SUPPORTS: HENRY MORRIS / ELLA BOH",
+   "subtitle": "SUPPORT: HENRY MORRIS",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -3432,6 +3418,7 @@
    "status": "sold_out",
    "image": "https://assets.melkweg.nl/eventpages/6901cc9f-b736-449e-a955-b18134ff04c5/Noisia_Banner2.jpg",
    "kind": "event",
+   "subtitle": "NOISIA / LGnius / J.Axon b2b Nora B / Seven-headed b2b Yannons / Vaces b2b RUPS",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -4256,7 +4243,7 @@
    "status": "sold_out",
    "image": "https://assets.melkweg.nl/eventpages/569a9fd8-2329-4f62-b4b6-d1c984174b4c/ARTEMAS-press-photo-@eleonoramur.jpg",
    "kind": "event",
-   "subtitle": "SUPPORTS: HENRY MORRIS / ELLA BOH",
+   "subtitle": "SUPPORT: HENRY MORRIS",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -6533,7 +6520,7 @@
    "start": "2026-12-11T19:30:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/sons-of-the-culture-clash-11-12-2026",
    "category": "music",
-   "status": "normal",
+   "status": "moved",
    "image": "https://assets.melkweg.nl/eventpages/d07db161-4472-4106-9933-fb1fe293c763/Sons-of-the-culture-clash-header.jpg",
    "kind": "event",
    "source": "melkweg",
@@ -8146,8 +8133,9 @@
    "category": "club",
    "end": "2026-12-13T05:00:00+01:00",
    "status": "normal",
-   "image": "https://assets.melkweg.nl/eventpages/4d59e7ee-abfe-4a15-9a82-b9fb49360d4b/Banner_EAST.png",
+   "image": "https://assets.melkweg.nl/eventpages/c6caab7d-605a-4820-a183-fd6432cf2ce2/EAST-banner-Melkweg-12-Dec.png",
    "kind": "event",
+   "subtitle": "STEVEN SHADE [DE] / JAYZO / NERYA / DIEL APOLLO",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -12611,6 +12599,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "melkweg-27445",
+   "title": "Raving Charlie",
+   "venue": "Melkweg",
+   "start": "2026-12-19T23:30:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/raving-charlie-19-12-2026",
+   "category": "club",
+   "end": "2026-12-20T05:00:00+01:00",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/8a1fc15d-024d-4a63-9f9e-55e844a9bdf8/RavingCharlie_Banner.png",
+   "kind": "event",
+   "subtitle": "SUPRA / BØBUS / UTOPIA / POKEDECKS / HRTLESS ANGL",
+   "source": "melkweg",
+   "added": "2026-12-02"
+  },
+  {
    "id": "melkweg-27563",
    "title": "Luminosity 19 Year Anniversary",
    "venue": "Melkweg",
@@ -12622,20 +12625,6 @@
    "image": "https://assets.melkweg.nl/eventpages/fae3bcb3-2469-45f6-9e0b-540d6669d74d/LUMI253-December-Edition-2026-Cover-NIGHT.jpg",
    "kind": "event",
    "subtitle": "KEY4050 / Mark Sherry / The Thrillseekers",
-   "source": "melkweg",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "melkweg-27445",
-   "title": "Raving Charlie",
-   "venue": "Melkweg",
-   "start": "2026-12-19T23:59:00+01:00",
-   "url": "https://www.melkweg.nl/nl/agenda/raving-charlie-19-12-2026",
-   "category": "club",
-   "end": "2026-12-20T05:00:00+01:00",
-   "status": "normal",
-   "image": "https://assets.melkweg.nl/eventpages/8a1fc15d-024d-4a63-9f9e-55e844a9bdf8/RavingCharlie_Banner.png",
-   "kind": "event",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -17531,6 +17520,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "melkweg-28627",
+   "title": "gladde paling presenteert: VISSA",
+   "venue": "Melkweg",
+   "start": "2027-01-08T22:00:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/gladde-paling-presenteert-vissa-08-01-2027",
+   "category": "club",
+   "end": "2027-01-09T05:00:00+01:00",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/74908ce7-fbdb-4045-b71e-e054d4ea88a7/Onderwatercircus-in-Amsterdam.png",
+   "kind": "event",
+   "subtitle": "René le Blanc / gladde paling B2B explorers of the internet / Runerave",
+   "source": "melkweg",
+   "added": "2026-12-02"
+  },
+  {
    "id": "paradiso-2924506",
    "title": "ICONIC",
    "venue": "Paradiso",
@@ -17559,6 +17563,32 @@
    "free": true,
    "subtitle": "In gesprek met Coen Verbraak: live radioprogramma over persoonlijke verhalen en thema's die menig mens bezighoudt. · IJzaal",
    "source": "tolhuistuin",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "melkweg-27995",
+   "title": "Loïs Lane",
+   "venue": "Melkweg",
+   "start": "2027-01-09T19:00:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/lois-lane-09-01-2027",
+   "category": "music",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/beadbb52-d199-431e-abad-667d87dacc3f/Lois-Lane-cms.png",
+   "kind": "event",
+   "source": "melkweg",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "melkweg-28765",
+   "title": "Samya presents: Filmhits Sing-Along",
+   "venue": "Melkweg",
+   "start": "2027-01-09T19:00:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/samya-presents-filmhits-sing-along-09-01-2027",
+   "category": "music",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/da91b350-66e5-4a86-b7e1-f067134cc19d/C176054C-66CF-438F-9097-E03D47F5A501.jpeg",
+   "kind": "event",
+   "source": "melkweg",
    "added": "2026-12-02"
   },
   {
@@ -17646,6 +17676,20 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457741/6ab10e99aa82eb5dc53db0fe_sign-this-web-78f5.jpg",
    "kind": "event",
    "source": "cinetol",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "melkweg-28733",
+   "title": "Hart Verloren",
+   "venue": "Melkweg",
+   "start": "2027-01-09T20:00:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/hart-verloren-09-01-2027",
+   "category": "club",
+   "end": "2027-01-10T00:00:00+01:00",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/3007e8cf-9f9c-4af3-b781-1cff1e522b77/270109-Hart-Verloren-16-9.png",
+   "kind": "event",
+   "source": "melkweg",
    "added": "2026-12-02"
   },
   {
@@ -17763,6 +17807,20 @@
    "free": true,
    "subtitle": "Stichting Studio Bruijs/Annelinde Bruijs/Maartje Wortel/Suze Milius · pay what you can",
    "source": "bellevue",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "melkweg-28843",
+   "title": "Homohop",
+   "venue": "Melkweg",
+   "start": "2027-01-09T23:00:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027",
+   "category": "club",
+   "end": "2027-01-10T05:00:00+01:00",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/cda312eb-b792-4f69-bfaa-78b9ef45feac/Homohop-Ticketmaster-afbeelding.png",
+   "kind": "event",
+   "source": "melkweg",
    "added": "2026-12-02"
   },
   {
@@ -18068,6 +18126,19 @@
    "kind": "event",
    "subtitle": "Cinema!",
    "source": "nieuweanita",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "melkweg-27603",
+   "title": "Afterhours",
+   "venue": "Melkweg",
+   "start": "2027-01-12T19:00:00+01:00",
+   "url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027",
+   "category": "music",
+   "status": "normal",
+   "image": "https://assets.melkweg.nl/eventpages/c67f1d3d-ec1b-45b2-b940-f82c020cfe1f/AFTERHOURS_cms.jpg",
+   "kind": "event",
+   "source": "melkweg",
    "added": "2026-12-02"
   },
   {
