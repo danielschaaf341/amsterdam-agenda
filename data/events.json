@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:31:36+01:00",
+ "generated": "2026-12-02T13:45:35+01:00",
  "window_days": 42,
  "count": 1300,
  "events": [
@@ -1816,6 +1816,19 @@
    "source": "lofi"
   },
   {
+   "id": "richel-13197",
+   "title": "Betty Friday – vrij-mi-bo cabaret – MC020",
+   "venue": "Theater De Richel",
+   "start": "2026-12-04T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/betty-friday-vrij-mi-bo-cabaret-mc020-72/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Kleinkunst, Muziek, Theater",
+   "source": "richel"
+  },
+  {
    "id": "orgelpark-7929264a8c1c",
    "title": "Bachs Triosonates - concert met gratis lunch vooraf",
    "venue": "Orgelpark",
@@ -1915,18 +1928,6 @@
    "kind": "event",
    "subtitle": "K-Pop · Grote Zaal",
    "source": "qfactory"
-  },
-  {
-   "id": "richel-13197",
-   "title": "Betty Friday – vrij-mi-bo cabaret – MC020",
-   "venue": "Theater De Richel",
-   "start": "2026-12-04T17:30:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/betty-friday-vrij-mi-bo-cabaret-mc020-72/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Kleinkunst, Muziek, Theater",
-   "source": "richel"
   },
   {
    "id": "jazzin-2191170",
@@ -3949,7 +3950,7 @@
   },
   {
    "id": "paradiso-2886934",
-   "title": "The Tubs",
+   "title": "The Tubs + The Hobknobs",
    "venue": "Tolhuistuin",
    "start": "2026-12-06T20:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/the-tubs/2886934",
@@ -15436,6 +15437,19 @@
    "source": "muziekgebouw"
   },
   {
+   "id": "richel-15594",
+   "title": "Passe Partout Stadsdichtersgala: Voorronde + Finale",
+   "venue": "Theater De Richel",
+   "start": "2027-01-06T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/passe-partout-stadsdichtersgala-voorronde-finale/",
+   "category": "talk",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Poëzie",
+   "source": "richel"
+  },
+  {
    "id": "concertgebouw-ee37a0ef2b29",
    "title": "Gratis Lunchconcert: Nederlandse Strijkkwartet Academie",
    "venue": "Het Concertgebouw",
@@ -15500,18 +15514,6 @@
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
    "source": "ita"
-  },
-  {
-   "id": "richel-15594",
-   "title": "Passe Partout Stadsdichtersgala: Voorronde + Finale",
-   "venue": "Theater De Richel",
-   "start": "2027-01-06T19:30:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/passe-partout-stadsdichtersgala-voorronde-finale/",
-   "category": "talk",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Poëzie",
-   "source": "richel"
   },
   {
    "id": "richel-15389",
