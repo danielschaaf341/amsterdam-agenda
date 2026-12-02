@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T13:00:00+01:00",
+ "generated": "2026-12-02T13:31:36+01:00",
  "window_days": 42,
- "count": 1263,
+ "count": 1300,
  "events": [
   {
    "id": "eye-1633828",
@@ -308,6 +308,20 @@
    "source": "jazzin"
   },
   {
+   "id": "cinetol-111721214",
+   "title": "Souls in Between x Cinetol presents: A Storytelling Night on Neurodivergence",
+   "venue": "Cinetol",
+   "start": "2026-12-02T18:30:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721214",
+   "category": "music",
+   "end": "2026-12-02T23:30:00+01:00",
+   "status": "sold_out",
+   "price": "€ 9,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464785/sotry-telling-night-web-4f1e.jpg",
+   "kind": "event",
+   "source": "cinetol"
+  },
+  {
    "id": "ketelhuis-15cd98eb5748",
    "title": "Persona",
    "venue": "Het Ketelhuis",
@@ -397,17 +411,19 @@
    "source": "tolhuistuin"
   },
   {
-   "id": "amsterdamalternative-21831",
-   "title": "Abel Ghekiere",
+   "id": "cinetol-111647793",
+   "title": "Abel Ghekiere + support: Jack Hippo",
    "venue": "Cinetol",
    "start": "2026-12-02T19:30:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/21831",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111647793",
    "category": "music",
+   "end": "2026-12-02T23:30:00+01:00",
    "status": "normal",
-   "price": "€ 18",
+   "price": "€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1391359/Abel-Ghekiere-IG-d53d.png",
    "kind": "event",
    "subtitle": "Abel Ghekiere",
-   "source": "amsterdamalternative"
+   "source": "cinetol"
   },
   {
    "id": "melkweg-28237",
@@ -580,6 +596,18 @@
    "source": "nieuweanita"
   },
   {
+   "id": "roodebioscoop-3d7cad26bf2a",
+   "title": "Strijktrio Laag",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-02T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/strijktrio-laag",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 18,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "frascati-3262-202612022000",
    "title": "VACUÜM NIGHT",
    "venue": "Frascati",
@@ -604,6 +632,20 @@
    "kind": "event",
    "subtitle": "An evening on the complicity of architects and bankers from the Netherlands in the corruption that caused The Flamingo Revolution. · Independent School for the City, Rotterdam",
    "source": "zwijger"
+  },
+  {
+   "id": "splendor-111711782",
+   "title": "Händel's Divine Recycling",
+   "venue": "Splendor",
+   "start": "2026-12-02T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111711782",
+   "category": "music",
+   "end": "2026-12-02T21:10:00+01:00",
+   "status": "normal",
+   "price": "€ 12,00–€ 20,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1455353/261202-duet-SA-LR-fc5f.jpg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "westergas-65a9c1bc7a71",
@@ -1279,16 +1321,16 @@
    "source": "debalie"
   },
   {
-   "id": "jazzin-2339907",
-   "title": "Cor Voor De Leeuwen Met Jacques Klöters",
+   "id": "roodebioscoop-dda5fcff5f04",
+   "title": "Cor voor de leeuwen met Jacques Klöters",
    "venue": "De Roode Bioscoop",
    "start": "2026-12-03T20:00:00+01:00",
    "url": "https://www.roodebioscoop.nl/cor-bakker-cor-voor-de-leeuwen-2026",
-   "category": "jazz",
+   "category": "music",
    "status": "normal",
-   "price": "€22.5",
+   "price": "€ 22,50",
    "kind": "event",
-   "source": "jazzin"
+   "source": "roodebioscoop"
   },
   {
    "id": "frascati-3277-202612032000",
@@ -1409,17 +1451,19 @@
    "source": "radion"
   },
   {
-   "id": "amsterdamalternative-23573",
-   "title": "Michael Moore presents: Cluster Formation Quartet // Sin Palabras - Albert van Veenendaal Solo",
+   "id": "splendor-111714566",
+   "title": "Cluster Formation Quartet // Sin Palabras - Albert van Veenendaal solo piano",
    "venue": "Splendor",
    "start": "2026-12-03T20:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23573",
+   "url": "https://splendor.stager.co/shop/default/events/111714566",
    "category": "music",
+   "end": "2026-12-03T22:30:00+01:00",
    "status": "normal",
-   "price": "€ 18.00",
+   "price": "€ 8,00–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1458137/261203pose-6e85.jpg",
    "kind": "event",
    "subtitle": "Cluster Formation plays music by composer Anthony Braxton // Miniatures for solo piano",
-   "source": "amsterdamalternative"
+   "source": "splendor"
   },
   {
    "id": "amsterdamalternative-23309",
@@ -1797,6 +1841,19 @@
    "source": "w139"
   },
   {
+   "id": "roodebioscoop-a5e190a167c8",
+   "title": "FOYER | WIM ELZINGA | HONDENPORTRETTEN",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-04T16:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/foyer-wim-elzinga-hondenportretten",
+   "category": "other",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "roodebioscoop"
+  },
+  {
    "id": "pllek-78382877f62b",
    "title": "Dine & DJ | DJ Marcelo Umaña",
    "venue": "Pllek",
@@ -2125,6 +2182,18 @@
    "source": "nieuweanita"
   },
   {
+   "id": "roodebioscoop-70f6529d899d",
+   "title": "HARMEN FRAANJE SOLO",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-04T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/fraanje-4-december",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 18,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "frascati-3136-202612042000",
    "title": "A TRIBUTE TO EVERYTHING THAT BREAKS",
    "venue": "Frascati",
@@ -2251,17 +2320,19 @@
    "source": "concertgebouw"
   },
   {
-   "id": "amsterdamalternative-23574",
-   "title": "Heleen Hulst presents: Maar wat er ook gebeurt er klinkt muziek",
+   "id": "splendor-111653623",
+   "title": "Maar wat er ook gebeurt er klinkt muziek",
    "venue": "Splendor",
    "start": "2026-12-04T20:15:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23574",
+   "url": "https://splendor.stager.co/shop/default/events/111653623",
    "category": "music",
-   "status": "normal",
-   "price": "€ 20.00",
+   "end": "2026-12-04T23:00:00+01:00",
+   "status": "sold_out",
+   "price": "€ 10,00–€ 20,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1397192/26120405-MWEOG-Poster-VK-SA-04e1.png",
    "kind": "event",
    "subtitle": "Reprise van de voorstelling van Olga Zuiderhoek en Gerard Bouwhuis",
-   "source": "amsterdamalternative"
+   "source": "splendor"
   },
   {
    "id": "bimhuis-0cf310b5f8fa",
@@ -2717,6 +2788,18 @@
    "source": "tolhuistuin"
   },
   {
+   "id": "roodebioscoop-631dc720b727",
+   "title": "Liedcafé - A LA CARTE 5 december",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-05T15:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/liedcafé-a-la-carte-5december",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 10,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "plantagedok-12526-1796482800-1796497200",
    "title": "Fermenting Resistance",
    "venue": "Plantage Dok",
@@ -2908,6 +2991,18 @@
    "source": "nieuweanita"
   },
   {
+   "id": "roodebioscoop-5e9312c322b7",
+   "title": "Orbits Fall Series 2026 #3",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-05T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/the-orbits-fall-series-3",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 14,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "felixmeritis-13780",
    "title": "It's Never Just Hair",
    "venue": "Felix Meritis",
@@ -3037,17 +3132,19 @@
    "source": "muziekgebouw"
   },
   {
-   "id": "amsterdamalternative-23576",
-   "title": "Heleen Hulst presents: Maar wat er ook gebeurt er klinkt muziek",
+   "id": "splendor-111653624",
+   "title": "Maar wat er ook gebeurt er klinkt muziek",
    "venue": "Splendor",
    "start": "2026-12-05T20:15:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23576",
+   "url": "https://splendor.stager.co/shop/default/events/111653624",
    "category": "music",
-   "status": "normal",
-   "price": "€ 20.00",
+   "end": "2026-12-05T23:00:00+01:00",
+   "status": "sold_out",
+   "price": "€ 10,00–€ 20,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1397193/26120405-MWEOG-Poster-VK-SA-af0a.png",
    "kind": "event",
    "subtitle": "Reprise van de voorstelling van Olga Zuiderhoek en Gerard Bouwhuis",
-   "source": "amsterdamalternative"
+   "source": "splendor"
   },
   {
    "id": "bimhuis-d6cf6bdcdfb3",
@@ -3445,16 +3542,16 @@
    "source": "carre"
   },
   {
-   "id": "jazzin-2339908",
-   "title": "Boi Akih | De Messiah Van HäNdel",
+   "id": "roodebioscoop-f0d07df5ab5c",
+   "title": "Boi Akih | De Messiah van Händel",
    "venue": "De Roode Bioscoop",
    "start": "2026-12-06T15:00:00+01:00",
    "url": "https://www.roodebioscoop.nl/boi-akih-2026",
-   "category": "jazz",
+   "category": "music",
    "status": "normal",
-   "price": "€20",
+   "price": "€ 20,00",
    "kind": "event",
-   "source": "jazzin"
+   "source": "roodebioscoop"
   },
   {
    "id": "paradiso-2853003",
@@ -3494,6 +3591,20 @@
    "kind": "event",
    "subtitle": "Michael plays Monk",
    "source": "amsterdamalternative"
+  },
+  {
+   "id": "splendor-111681861",
+   "title": "Thelonious Monk op klarinet",
+   "venue": "Splendor",
+   "start": "2026-12-06T15:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111681861",
+   "category": "music",
+   "end": "2026-12-06T17:00:00+01:00",
+   "status": "normal",
+   "price": "€ 9,50–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425432/261206-MM-FP-SA-LS-ea2f.png",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "bellevue-6033-202612061500",
@@ -3634,6 +3745,20 @@
    "kind": "event",
    "free": true,
    "source": "jazzin"
+  },
+  {
+   "id": "cinetol-111660383",
+   "title": "Jam with Humans Fest",
+   "venue": "Cinetol",
+   "start": "2026-12-06T17:00:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111660383",
+   "category": "music",
+   "end": "2026-12-06T22:00:00+01:00",
+   "status": "normal",
+   "price": "€ 12,25–€ 18,35",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1403954/jam-web-1-ad61.jpg",
+   "kind": "event",
+   "source": "cinetol"
   },
   {
    "id": "comedycafe-10003704-1796580000-1796587200",
@@ -3963,6 +4088,20 @@
    "source": "melkweg"
   },
   {
+   "id": "cinetol-111686944",
+   "title": "TC.KYLIE × JOYA",
+   "venue": "Cinetol",
+   "start": "2026-12-07T19:30:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111686944",
+   "category": "music",
+   "end": "2026-12-07T22:30:00+01:00",
+   "status": "normal",
+   "price": "€ 17,75–€ 21,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1430515/4_5-JOYA-%28left%29-TC.KYLIE-%28right%29-00f3.jpg",
+   "kind": "event",
+   "source": "cinetol"
+  },
+  {
    "id": "paradiso-2853007",
    "title": "Bente + Brittneysgat",
    "venue": "Paradiso",
@@ -4027,16 +4166,16 @@
    "source": "rodehoed"
   },
   {
-   "id": "jazzin-2339909",
-   "title": "1234G Beetroot & Oil Change",
+   "id": "roodebioscoop-7d2e275878ec",
+   "title": "1234g beetroot & Oil Change",
    "venue": "De Roode Bioscoop",
    "start": "2026-12-07T20:00:00+01:00",
    "url": "https://www.roodebioscoop.nl/1234g-beetroot-support-oil-change",
-   "category": "jazz",
+   "category": "music",
    "status": "normal",
-   "price": "€15",
+   "price": "€ 15,00",
    "kind": "event",
-   "source": "jazzin"
+   "source": "roodebioscoop"
   },
   {
    "id": "cavia-dyke-march-202612072000",
@@ -4077,17 +4216,19 @@
    "source": "zwijger"
   },
   {
-   "id": "amsterdamalternative-23578",
-   "title": "Michael Moore presents: Felicity Provan Quartet // Bassemble Önder",
+   "id": "splendor-111716677",
+   "title": "Felicity Provan Quartet // Bassemble Önder",
    "venue": "Splendor",
    "start": "2026-12-07T20:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23578",
+   "url": "https://splendor.stager.co/shop/default/events/111716677",
    "category": "music",
+   "end": "2026-12-07T22:30:00+01:00",
    "status": "normal",
-   "price": "€ 18.00",
+   "price": "€ 12,00–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1460248/261207-FPQ-Felicity-bc4d.jpeg",
    "kind": "event",
    "subtitle": "Double Bill – Two Bands with Unusual Line-ups",
-   "source": "amsterdamalternative"
+   "source": "splendor"
   },
   {
    "id": "kleinekomedie-3437-202612072015",
@@ -4460,6 +4601,20 @@
    "kind": "event",
    "subtitle": "Cherella Gessel / Well Made Productions / Bijlmer Parktheater",
    "source": "frascati"
+  },
+  {
+   "id": "splendor-111721923",
+   "title": "Doctoral Concert Tony Roe",
+   "venue": "Splendor",
+   "start": "2026-12-08T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111721923",
+   "category": "music",
+   "end": "2026-12-08T21:30:00+01:00",
+   "status": "normal",
+   "price": "€ 10,00–€ 15,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1465494/261208-Tony-Roe-463a.jpg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "jazzin-2340034",
@@ -4940,6 +5095,20 @@
    "source": "jazzin"
   },
   {
+   "id": "cinetol-111726631",
+   "title": "Siep's Cabaret Night",
+   "venue": "Cinetol",
+   "start": "2026-12-09T20:00:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111726631",
+   "category": "theatre",
+   "end": "2026-12-09T23:30:00+01:00",
+   "status": "normal",
+   "price": "€ 6,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1470202/Siep%27s-Cabaret-Night-Poster-59a3.png",
+   "kind": "event",
+   "source": "cinetol"
+  },
+  {
    "id": "comedycafe-10003695-1796846400-1796853600",
    "title": "PowerPints",
    "venue": "Comedy Café",
@@ -5017,6 +5186,20 @@
    "source": "plantagedok"
   },
   {
+   "id": "splendor-111681862",
+   "title": "Pioneers",
+   "venue": "Splendor",
+   "start": "2026-12-09T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111681862",
+   "category": "music",
+   "end": "2026-12-09T22:00:00+01:00",
+   "status": "normal",
+   "price": "€ 9,50–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425433/261209-America-voor-Splendor_261022_134829-0a33.jpg",
+   "kind": "event",
+   "source": "splendor"
+  },
+  {
    "id": "tolhuistuin-b63810572f6b",
    "title": "The Space Choir",
    "venue": "Tolhuistuin",
@@ -5050,7 +5233,7 @@
    "start": "2026-12-09T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 25,00–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
@@ -5360,17 +5543,19 @@
    "source": "w139"
   },
   {
-   "id": "amsterdamalternative-23425",
-   "title": "Her Loving Aftertaste | EP Release",
+   "id": "cinetol-111712937",
+   "title": "Her Loving Aftertaste | EP release | supports: aquelarre * + passive body",
    "venue": "Cinetol",
    "start": "2026-12-10T19:30:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23425",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111712937",
    "category": "music",
+   "end": "2026-12-10T23:30:00+01:00",
    "status": "normal",
-   "price": "€ €11,75",
+   "price": "€ 11,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1456508/schorem-web-8e35.jpg",
    "kind": "event",
    "subtitle": "Her Loving Aftertaste",
-   "source": "amsterdamalternative"
+   "source": "cinetol"
   },
   {
    "id": "nieuweanita-9656",
@@ -5477,6 +5662,18 @@
    "source": "debalie"
   },
   {
+   "id": "roodebioscoop-7611b405781d",
+   "title": "Laagland Trio & Antje Lohse | Nachtmuziek",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-10T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/laagland-trio-antje-lohse-nachtmuziek",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 18,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "frascati-3235-202612102000",
    "title": "KENKI KRIN KRIN",
    "venue": "Frascati",
@@ -5514,6 +5711,20 @@
    "kind": "event",
    "subtitle": "Film screening of Traces in support of Ukraine. Together with Robert Serry, Joris Voorhoeve (Open Door Ukraine) and Beja Kluiters (Stichting Spoetnik). · Studio PDZ",
    "source": "zwijger"
+  },
+  {
+   "id": "splendor-111712033",
+   "title": "Legendes, muziek en wijn uit de bergen van Noord-Italië",
+   "venue": "Splendor",
+   "start": "2026-12-10T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111712033",
+   "category": "music",
+   "end": "2026-12-10T21:45:00+01:00",
+   "status": "normal",
+   "price": "€ 5,00–€ 17,50",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1455604/261210-kleur-31f4.jpeg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "ita-2063",
@@ -6027,6 +6238,20 @@
    "source": "bijlmerparktheater"
   },
   {
+   "id": "cinetol-111724787",
+   "title": "Furya",
+   "venue": "Cinetol",
+   "start": "2026-12-11T20:00:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111724787",
+   "category": "music",
+   "end": "2026-12-11T23:30:00+01:00",
+   "status": "normal",
+   "price": "€ 16,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1468358/furya-51ea.jpg",
+   "kind": "event",
+   "source": "cinetol"
+  },
+  {
    "id": "jazzin-2341946",
    "title": "Friday Night Live ft. Isaac Turner",
    "venue": "Contra",
@@ -6240,16 +6465,16 @@
    "source": "debalie"
   },
   {
-   "id": "jazzin-2339910",
+   "id": "roodebioscoop-baa260966724",
    "title": "William | Jelle | Rafael",
    "venue": "De Roode Bioscoop",
    "start": "2026-12-11T20:30:00+01:00",
    "url": "https://www.roodebioscoop.nl/william-jelle-rafael",
-   "category": "jazz",
+   "category": "music",
    "status": "normal",
-   "price": "€15",
+   "price": "€ 15,00",
    "kind": "event",
-   "source": "jazzin"
+   "source": "roodebioscoop"
   },
   {
    "id": "cavia-color-wheel-202612112030",
@@ -6819,6 +7044,21 @@
    "source": "occii"
   },
   {
+   "id": "cinetol-111716390",
+   "title": "VERVERSTIVAL",
+   "venue": "Cinetol",
+   "start": "2026-12-12T18:30:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716390",
+   "category": "music",
+   "end": "2026-12-12T23:30:00+01:00",
+   "status": "normal",
+   "price": "€ 11,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1459961/VERVERS_Festival_003-a653.png",
+   "kind": "event",
+   "subtitle": "herder, lady overdrive, gabi, beatrice sberna, djalan-djalan, flat news, yulya divakova, goatmother",
+   "source": "cinetol"
+  },
+  {
    "id": "akhnaton-2c6f14ce1650",
    "title": "Bunkerbeats 4 Polar Expedition",
    "venue": "Akhnaton",
@@ -7016,19 +7256,6 @@
    "kind": "event",
    "subtitle": "Dubbelconcert met dromerige indiefolk",
    "source": "paradiso"
-  },
-  {
-   "id": "amsterdamalternative-23491",
-   "title": "VERVERSTIVAL: herder + lady overdrive + gabi + beatrice sberna + djalan-djalan + flat news + yulya divakova + goatmother",
-   "venue": "Cinetol",
-   "start": "2026-12-12T20:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23491",
-   "category": "music",
-   "status": "normal",
-   "price": "€ €11,75",
-   "kind": "event",
-   "subtitle": "herder, lady overdrive, gabi, beatrice sberna, djalan-djalan, flat news, yulya divakova, goatmother",
-   "source": "amsterdamalternative"
   },
   {
    "id": "jazzin-2341947",
@@ -7387,14 +7614,14 @@
   },
   {
    "id": "garagenoord-69951786-7e0d-4a33-8ead-63164694264a",
-   "title": "Night Visions by Chinnamasta + bar40 hosted by Vakabon w/SYJ, Kandy Crush, Naphysa,SOSS",
+   "title": "Night Visions by Chinnamasta w/april222.,Chinnamasta, Calvo (Baltimore), TAH (Jersey) + bar40 hosted by Vakabon w/SYJ, Kandy Crush, Naphysa,SOSS",
    "venue": "Garage Noord",
    "start": "2026-12-12T23:30:00+01:00",
    "url": "https://garagenoord.weticket.io/co-curated-by-tba-bar40-hosted-by-vakabon-wsyj-kandy-crush-naphysasoss",
    "category": "club",
    "end": "2026-12-13T10:00:00+01:00",
    "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/co-curated-by-tba-bar40-hosted-by-vakabon-wsyj-kandy-crush-naphysasoss__by_garagenoord__cover_photo-01a229c1-961e-7bd7-946a-bc43be07f318.jpg",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/co-curated-by-tba-bar40-hosted-by-vakabon-wsyj-kandy-crush-naphysasoss__by_garagenoord__cover_photo-01a236b3-e8da-7893-a2ed-def0a1e6e90d.jpg",
    "kind": "event",
    "source": "garagenoord"
   },
@@ -7498,6 +7725,20 @@
    "kind": "event",
    "subtitle": "Psychedelische folk van voormalige frontman van Kikagaku Moyo",
    "source": "paradiso"
+  },
+  {
+   "id": "splendor-111613707",
+   "title": "Badhuislezing met Dik van der Meulen",
+   "venue": "Splendor",
+   "start": "2026-12-13T11:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111613707",
+   "category": "music",
+   "end": "2026-12-13T13:00:00+01:00",
+   "status": "normal",
+   "price": "€ 9,50–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1357234/Collage-met-Splendor-en-literaire-erfgoed-8892.png",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "amsterdamalternative-23315",
@@ -7713,6 +7954,18 @@
    "source": "nieuweanita"
   },
   {
+   "id": "roodebioscoop-afe8b4444ef3",
+   "title": "Trio Britta Maria | Houd Moed-Courage",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-13T15:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/trio-britta-maria-houd-moed-courage",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 22,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "jazzin-1165476",
    "title": "Concert Deborah Carter Quintet",
    "venue": "Greene Room",
@@ -7790,6 +8043,20 @@
    "kind": "event",
    "subtitle": "Keren Motseri (sopraan), Joseph Puglia (viool)",
    "source": "amsterdamalternative"
+  },
+  {
+   "id": "splendor-111692901",
+   "title": "Splendor Kinderconcert (4+)",
+   "venue": "Splendor",
+   "start": "2026-12-13T15:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111692901",
+   "category": "music",
+   "end": "2026-12-13T16:00:00+01:00",
+   "status": "normal",
+   "price": "€ 0,00–€ 15,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1436472/MUZIEK-VOOR-KIDS-IN-SPLENDOR-ROZE-LOGO-MET-TEKST-a520.jpg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "ita-2066",
@@ -8318,6 +8585,18 @@
    "source": "jazzin"
   },
   {
+   "id": "roodebioscoop-5fde48f9c281",
+   "title": "DE ROODE LOOPER | De Burgemeester: Halsema & Amsterdam",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-14T18:30:00+01:00",
+   "url": "https://www.roodebioscoop.nl/de-roode-looper-de-burgemeester-halsema-amsterdam",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 26,00",
+   "kind": "event",
+   "source": "roodebioscoop"
+  },
+  {
    "id": "joesgarage-c55b8beb70a4",
    "title": "Voku for Vrankrijk's roof renovation",
    "venue": "Joe's Garage",
@@ -8459,17 +8738,19 @@
    "source": "muziekgebouw"
   },
   {
-   "id": "amsterdamalternative-23580",
-   "title": "Oene van Geel presents: Reflections – Brice Soniano String Quintet",
+   "id": "splendor-111718333",
+   "title": "Reflections - Brice Soniano strijkkwintet",
    "venue": "Splendor",
    "start": "2026-12-14T20:15:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23580",
+   "url": "https://splendor.stager.co/shop/default/events/111718333",
    "category": "music",
+   "end": "2026-12-14T21:30:00+01:00",
    "status": "normal",
-   "price": "€ 18.00",
+   "price": "€ 5,00–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1461904/Scherm%C2%ADafbeelding-2026-11-05-om-20.00.59-8808.png",
    "kind": "event",
    "subtitle": "A musical interpretation of visual art as a space for stillness and contemplation",
-   "source": "amsterdamalternative"
+   "source": "splendor"
   },
   {
    "id": "richel-13998",
@@ -8610,6 +8891,21 @@
    "source": "zwijger"
   },
   {
+   "id": "cinetol-111714321",
+   "title": "Subbacultcha X Seedlink+ Present: Jazz Lambaux + Groupie",
+   "venue": "Cinetol",
+   "start": "2026-12-15T19:30:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714321",
+   "category": "jazz",
+   "end": "2026-12-15T23:30:00+01:00",
+   "status": "normal",
+   "price": "€ 14,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457892/jazz-web-29d5.jpg",
+   "kind": "event",
+   "subtitle": "Jazz Lambaux + Groupie",
+   "source": "cinetol"
+  },
+  {
    "id": "zwijger-de-sleutel-van-pete",
    "title": "VPRO Meet Up: De sleutel van Pete",
    "venue": "Pakhuis de Zwijger",
@@ -8677,19 +8973,6 @@
    "source": "bijlmerparktheater"
   },
   {
-   "id": "amsterdamalternative-23633",
-   "title": "subbacultcha x seedlink+ present: Jazz Lambaux + Groupie",
-   "venue": "Cinetol",
-   "start": "2026-12-15T20:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23633",
-   "category": "music",
-   "status": "normal",
-   "price": "€ €14,75",
-   "kind": "event",
-   "subtitle": "Jazz Lambaux + Groupie",
-   "source": "amsterdamalternative"
-  },
-  {
    "id": "debalie-123200",
    "title": "De uitgesproken ambtenaar",
    "venue": "De Balie",
@@ -8752,6 +9035,20 @@
    "price": "€13,50",
    "kind": "event",
    "source": "perdu"
+  },
+  {
+   "id": "splendor-111713774",
+   "title": "Traces",
+   "venue": "Splendor",
+   "start": "2026-12-15T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111713774",
+   "category": "music",
+   "end": "2026-12-15T21:00:00+01:00",
+   "status": "normal",
+   "price": "€ 10,00–€ 15,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1457345/261215-Rabbit-enHaas-SKPhotography-SA-705a.png",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "kleinekomedie-3440-202612152015",
@@ -9285,6 +9582,20 @@
    "source": "zwijger"
   },
   {
+   "id": "splendor-111725315",
+   "title": "Silent Night",
+   "venue": "Splendor",
+   "start": "2026-12-16T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111725315",
+   "category": "music",
+   "end": "2026-12-16T22:00:00+01:00",
+   "status": "normal",
+   "price": "€ 10,00–€ 20,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1468886/261216-duo-Hartig-Broekhans-LR-by-Claudia-Hansen-duo-b905.jpeg",
+   "kind": "event",
+   "source": "splendor"
+  },
+  {
    "id": "ita-1101",
    "title": "Wuthering Heights",
    "venue": "Stadsschouwburg (ITA)",
@@ -9616,6 +9927,18 @@
    "kind": "event",
    "subtitle": "With live music by Marmoucha Orchestra",
    "source": "debalie"
+  },
+  {
+   "id": "roodebioscoop-3b7b507eba94",
+   "title": "Rockopera Wander | NS Dansorkest",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-17T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/rockopera-wander",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 16,00",
+   "kind": "event",
+   "source": "roodebioscoop"
   },
   {
    "id": "frascati-3285-202612172000",
@@ -10981,17 +11304,19 @@
    "source": "jazzin"
   },
   {
-   "id": "amsterdamalternative-23531",
-   "title": "Melis’in Bandosu",
+   "id": "cinetol-111716921",
+   "title": "Melis’in Bandosu (Melis Erdoğan Band)",
    "venue": "Cinetol",
    "start": "2026-12-19T20:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23531",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111716921",
    "category": "music",
+   "end": "2026-12-19T23:30:00+01:00",
    "status": "normal",
-   "price": "€ €16,75",
+   "price": "€ 16,75–€ 19,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1460492/PHOTO-2026-11-02-13-30-03-4f31.jpg",
    "kind": "event",
    "subtitle": "Melis’in Bandosu",
-   "source": "amsterdamalternative"
+   "source": "cinetol"
   },
   {
    "id": "comedycafe-10003563-1797710400-1797717600",
@@ -11041,6 +11366,18 @@
    "kind": "event",
    "subtitle": "Live!",
    "source": "nieuweanita"
+  },
+  {
+   "id": "roodebioscoop-50268c6c8b6b",
+   "title": "SAARTJE VAN CAMP",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-19T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/saartje-van-camp",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 22,00",
+   "kind": "event",
+   "source": "roodebioscoop"
   },
   {
    "id": "cavia-onvoltooide-tulp-202612192000",
@@ -11209,6 +11546,20 @@
    "kind": "event",
    "subtitle": "A Romantic Christmas Concert",
    "source": "rodehoed"
+  },
+  {
+   "id": "splendor-111718998",
+   "title": "Sanki",
+   "venue": "Splendor",
+   "start": "2026-12-19T20:30:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111718998",
+   "category": "music",
+   "end": "2026-12-19T21:45:00+01:00",
+   "status": "normal",
+   "price": "€ 10,00–€ 20,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1462569/Scherm%C2%ADafbeelding-2026-11-06-om-22.04.17-aad8.png",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "bellevue-5915-202612192030",
@@ -11566,6 +11917,20 @@
    "source": "bimhuis"
   },
   {
+   "id": "splendor-111681863",
+   "title": "Soms is het raak maar meestal is het mis",
+   "venue": "Splendor",
+   "start": "2026-12-20T14:30:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111681863",
+   "category": "music",
+   "end": "2026-12-20T16:00:00+01:00",
+   "status": "normal",
+   "price": "€ 9,50–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425434/261220-Bart-de-Vrees-LC-SA-VK-f360.png",
+   "kind": "event",
+   "source": "splendor"
+  },
+  {
    "id": "westergas-88dda9ad32b5",
    "title": "Robin Hood (4+)",
    "venue": "Westergas",
@@ -11641,6 +12006,20 @@
    "kind": "event",
    "subtitle": "Dierenband (Lotte Voets, Lotje Lammers, Babette Voets, Kiki Weerts, Olga Middendorp)",
    "source": "amsterdamalternative"
+  },
+  {
+   "id": "splendor-111726641",
+   "title": "Composing Musical Journalism",
+   "venue": "Splendor",
+   "start": "2026-12-20T15:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111726641",
+   "category": "music",
+   "end": "2026-12-20T17:00:00+01:00",
+   "status": "normal",
+   "price": "€ 5,00–€ 9,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470212/Scherm%C2%ADafbeelding-2026-11-30-om-13.58.07-d38b.png",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "ita-1122",
@@ -11885,6 +12264,18 @@
    "kind": "event",
    "subtitle": "Persoonlijke folk uit Rotterdam",
    "source": "paradiso"
+  },
+  {
+   "id": "roodebioscoop-64a143e77bf5",
+   "title": "Ernst Reijseger en Harmen Fraanje",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-20T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/ernst-reijseger-harmen-fraanje-4",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 20,00",
+   "kind": "event",
+   "source": "roodebioscoop"
   },
   {
    "id": "frascati-3285-202612202000",
@@ -12138,6 +12529,20 @@
    "kind": "event",
    "subtitle": "Arabische melodieën met Amsterdamse habibs",
    "source": "paradiso"
+  },
+  {
+   "id": "splendor-111727029",
+   "title": "Sonic Catoptric // Playing the Solstice",
+   "venue": "Splendor",
+   "start": "2026-12-21T19:30:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111727029",
+   "category": "music",
+   "end": "2026-12-21T21:30:00+01:00",
+   "status": "normal",
+   "price": "€ 8,00–€ 15,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470600/261220-J-Hughes-by-Cristina-Marx-d837.jpg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "ita-1158",
@@ -12749,16 +13154,16 @@
    "source": "jazzin"
   },
   {
-   "id": "jazzin-2339911",
-   "title": "David Kweksilber En Peter Kuit | Als Wiske Een Dichterlijke Bui Heeft",
+   "id": "roodebioscoop-c17b542c18a0",
+   "title": "David Kweksilber en Peter Kuit | Als Wiske een dichterlijke bui heeft",
    "venue": "De Roode Bioscoop",
    "start": "2026-12-23T20:00:00+01:00",
    "url": "https://www.roodebioscoop.nl/david-kweksilber-en-peter-kuit-als-wiske-een-dichterlijke-bui-heeft",
-   "category": "jazz",
+   "category": "music",
    "status": "normal",
-   "price": "€20",
+   "price": "€ 20,00",
    "kind": "event",
-   "source": "jazzin"
+   "source": "roodebioscoop"
   },
   {
    "id": "ita-900",
@@ -12983,6 +13388,20 @@
    "source": "paradiso"
   },
   {
+   "id": "splendor-111707262",
+   "title": "Concert op Kerstavond",
+   "venue": "Splendor",
+   "start": "2026-12-24T20:30:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111707262",
+   "category": "music",
+   "end": "2026-12-24T22:00:00+01:00",
+   "status": "normal",
+   "price": "€ 10,00–€ 24,50",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1450833/261224-DSC-Kerst-18dc.JPG",
+   "kind": "event",
+   "source": "splendor"
+  },
+  {
    "id": "maloemelo-3894-1798149600-1798165800",
    "title": "Jamsession",
    "venue": "Maloe Melo",
@@ -13134,6 +13553,20 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
+  },
+  {
+   "id": "splendor-111716347",
+   "title": "Kerstconcert",
+   "venue": "Splendor",
+   "start": "2026-12-26T14:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111716347",
+   "category": "music",
+   "end": "2026-12-26T15:15:00+01:00",
+   "status": "normal",
+   "price": "€ 10,00–€ 20,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1459918/261226-kerstconcert-953e.JPG",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "concertgebouw-9e1fad421eeb",
@@ -13419,16 +13852,16 @@
    "source": "bimhuis"
   },
   {
-   "id": "jazzin-2339912",
+   "id": "roodebioscoop-751d13c9a46f",
    "title": "Kerstconcert!",
    "venue": "De Roode Bioscoop",
    "start": "2026-12-27T14:00:00+01:00",
    "url": "https://www.roodebioscoop.nl/kerstconcert-2",
-   "category": "jazz",
+   "category": "music",
    "status": "normal",
-   "price": "€20",
+   "price": "€ 20,00",
    "kind": "event",
-   "source": "jazzin"
+   "source": "roodebioscoop"
   },
   {
    "id": "concertgebouw-a10bb98a1d5a",
@@ -13529,6 +13962,20 @@
    "price": "€5",
    "kind": "event",
    "source": "mkz"
+  },
+  {
+   "id": "splendor-111714039",
+   "title": "Carol of the bells!",
+   "venue": "Splendor",
+   "start": "2026-12-27T16:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111714039",
+   "category": "music",
+   "end": "2026-12-27T17:00:00+01:00",
+   "status": "normal",
+   "price": "€ 5,00–€ 15,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1457610/241228-Maryana-Golovchenko-Antonii-Splendor-Amsterdam-d525-8b06-4b65-a3a6.jpeg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "paradiso-2902321",
@@ -13916,6 +14363,18 @@
    "kind": "event",
    "subtitle": "Vrij Spel!",
    "source": "nieuweanita"
+  },
+  {
+   "id": "roodebioscoop-d05576bf1692",
+   "title": "Bo van de Graaf presenteert: VRIJ SPEL",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-29T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/bo-van-de-graaf-presenteert-vrij-spel",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 19,00",
+   "kind": "event",
+   "source": "roodebioscoop"
   },
   {
    "id": "paradiso-2959764",
@@ -15238,17 +15697,19 @@
    "source": "bijlmerparktheater"
   },
   {
-   "id": "amsterdamalternative-23031",
-   "title": "Eva van Manen",
+   "id": "cinetol-111662438",
+   "title": "Eva van Manen + support: Luka",
    "venue": "Cinetol",
    "start": "2027-01-07T20:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23031",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111662438",
    "category": "music",
+   "end": "2027-01-07T23:30:00+01:00",
    "status": "normal",
-   "price": "€ €18,00",
+   "price": "€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1406009/Eva-van-Manen-IG-93f7.png",
    "kind": "event",
    "subtitle": "Eva van Manen",
-   "source": "amsterdamalternative"
+   "source": "cinetol"
   },
   {
    "id": "frascati-3282-202701072000",
@@ -15665,6 +16126,34 @@
    "source": "carre"
   },
   {
+   "id": "cinetol-111714170",
+   "title": "Sign This",
+   "venue": "Cinetol",
+   "start": "2027-01-09T20:00:00+01:00",
+   "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714170",
+   "category": "music",
+   "end": "2027-01-09T23:30:00+01:00",
+   "status": "normal",
+   "price": "€ 13,75",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457741/6ab10e99aa82eb5dc53db0fe_sign-this-web-78f5.jpg",
+   "kind": "event",
+   "source": "cinetol"
+  },
+  {
+   "id": "splendor-111681864",
+   "title": "Ledenconcert Maarten Ornstein",
+   "venue": "Splendor",
+   "start": "2027-01-09T20:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111681864",
+   "category": "music",
+   "end": "2027-01-09T22:00:00+01:00",
+   "status": "normal",
+   "price": "€ 9,50–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425435/Splendor-buitenkant-met-letters-mei-2026.jpg",
+   "kind": "event",
+   "source": "splendor"
+  },
+  {
    "id": "ita-1135",
    "title": "Wuthering Heights",
    "venue": "Stadsschouwburg (ITA)",
@@ -15796,6 +16285,20 @@
    "kind": "event",
    "subtitle": "30 jaar backstage & toekomstvisie in één rondleiding",
    "source": "paradiso"
+  },
+  {
+   "id": "splendor-111701509",
+   "title": "Splendor Kinderconcert (4+)",
+   "venue": "Splendor",
+   "start": "2027-01-10T11:00:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111701509",
+   "category": "music",
+   "end": "2027-01-10T12:00:00+01:00",
+   "status": "normal",
+   "price": "€ 0,00–€ 15,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1445080/MUZIEK-VOOR-KIDS-IN-SPLENDOR-ROZE-LOGO-MET-TEKST-1cbc.jpg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "muziekgebouw-15828-202701101300",
@@ -16084,6 +16587,20 @@
    "kind": "series",
    "subtitle": "Micha Wertheim voor iedereen - reprise",
    "source": "kleinekomedie"
+  },
+  {
+   "id": "splendor-111681865",
+   "title": "Ledenconcert Daria van den Bercken",
+   "venue": "Splendor",
+   "start": "2027-01-12T20:15:00+01:00",
+   "url": "https://splendor.stager.co/shop/default/events/111681865",
+   "category": "music",
+   "end": "2027-01-12T22:00:00+01:00",
+   "status": "normal",
+   "price": "€ 9,50–€ 18,00",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425436/Splendor-buitenkant-met-letters-mei-2026.jpg",
+   "kind": "event",
+   "source": "splendor"
   },
   {
    "id": "richel-13154",
