@@ -364,6 +364,12 @@
    "address": "Roetersstraat 170, 1018 WE, Weesp",
    "source": "osm:adres"
   },
+  "LAB111": {
+   "lat": 52.363672,
+   "lng": 4.867249,
+   "address": "Arie Biemondstraat 111, Amsterdam",
+   "source": "poster/site"
+  },
   "Laurierstraat 72": {
    "lat": 52.372314,
    "lng": 4.881144,
@@ -613,6 +619,12 @@
    "address": "ms. van Riemsdijkweg 39, 1033 RC, Amsterdam",
    "source": "osm:naam",
    "note": "onzeker: oude plek Ms. van Riemsdijkweg 39; wordt verbouwd, pop-ups zijn elders"
+  },
+  "Shelter": {
+   "lat": 52.383826,
+   "lng": 4.901997,
+   "address": "Overhoeksplein 3, 1031 KS, Amsterdam (onder A'DAM Toren)",
+   "source": "poster/site"
   },
   "Skatecafé": {
    "lat": 52.385421,
