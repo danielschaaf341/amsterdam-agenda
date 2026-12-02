@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T14:27:38+01:00",
+ "generated": "2026-12-02T15:33:31+01:00",
  "window_days": 42,
- "count": 1312,
+ "count": 1329,
  "events": [
   {
    "id": "eye-1633828",
@@ -191,17 +191,17 @@
    "source": "debalie"
   },
   {
-   "id": "richel-13300",
-   "title": "The Secretary",
-   "venue": "Theater De Richel",
+   "id": "instagram-35mm-black-narcissus-20261202",
+   "title": "35MM: Black Narcissus (1947)",
+   "venue": "Studio/K",
    "start": "2026-12-02T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/the-secretary/",
-   "category": "theatre",
+   "url": "https://www.instagram.com/reel/DgPpk80MNQA/",
+   "category": "film",
    "status": "normal",
    "kind": "event",
    "all_day": true,
-   "subtitle": "English, Theater, Verhuur",
-   "source": "richel"
+   "subtitle": "35mm-vertoning",
+   "source": "instagram"
   },
   {
    "id": "richel-14875",
@@ -502,6 +502,18 @@
    "kind": "event",
    "subtitle": "Bureau Vergezicht / Theater Rotterdam · Theater",
    "source": "ita"
+  },
+  {
+   "id": "richel-13300",
+   "title": "The Secretary",
+   "venue": "Theater De Richel",
+   "start": "2026-12-02T19:30:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/the-secretary/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "English, Theater, Verhuur",
+   "source": "richel"
   },
   {
    "id": "paradiso-2852178",
@@ -864,6 +876,18 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
+  },
+  {
+   "id": "richel-14141",
+   "title": "The Comedy Underground",
+   "venue": "Theater De Richel",
+   "start": "2026-12-02T21:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/the-comedy-underground-43/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Comedy, English",
+   "source": "richel"
   },
   {
    "id": "vrankrijk-6307037d1b9e",
@@ -2527,6 +2551,18 @@
    "source": "radion"
   },
   {
+   "id": "instagram-17981636714937959",
+   "title": "Sam Alfred (all night long)",
+   "venue": "Shelter",
+   "start": "2026-12-04T23:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgK1ZLQgPH9/",
+   "category": "club",
+   "end": "2026-12-05T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "instagram"
+  },
+  {
    "id": "kriterion-af45845d47a8",
    "title": "Club Kid (late night)",
    "venue": "Kriterion",
@@ -3298,6 +3334,18 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1441319/Aura_radion_5_12_26_1080x1440h-2-450d.png",
    "kind": "event",
    "source": "radion"
+  },
+  {
+   "id": "instagram-18124925207057399",
+   "title": "Hot Since 82",
+   "venue": "Shelter",
+   "start": "2026-12-05T23:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgcbknWgq3l/",
+   "category": "club",
+   "end": "2026-12-06T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "instagram"
   },
   {
    "id": "bitterzoet-14d6e6fc-47b1-4860-8966-14c7b79d7eb0",
@@ -4156,18 +4204,6 @@
    "source": "paradiso"
   },
   {
-   "id": "comedycafe-10003691-1796673600-1796680800",
-   "title": "Matt & Tamas - Laughs in motion",
-   "venue": "Comedy Café",
-   "start": "2026-12-07T20:00:00+01:00",
-   "url": "https://www.comedycafe.nl/agenda/matt-tamas-laughs-in-motion/",
-   "category": "theatre",
-   "end": "2026-12-07T22:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "comedycafe"
-  },
-  {
    "id": "debalie-121688",
    "title": "The Future is Farming: What Do Young Farmers Need?",
    "venue": "De Balie",
@@ -4452,18 +4488,6 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
-  },
-  {
-   "id": "comedycafe-10003699-1796756400-1796763600",
-   "title": "Felix Redka",
-   "venue": "Comedy Café",
-   "start": "2026-12-08T19:00:00+01:00",
-   "url": "https://www.comedycafe.nl/agenda/felix-redka/",
-   "category": "theatre",
-   "end": "2026-12-08T21:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "comedycafe"
   },
   {
    "id": "melkweg-27487",
@@ -4800,6 +4824,32 @@
    "kind": "event",
    "all_day": true,
    "source": "debalie"
+  },
+  {
+   "id": "instagram-17929620021428951",
+   "title": "Women of the L.A. Rebellion: Short Films",
+   "venue": "LAB111",
+   "start": "2026-12-09T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgUZoQMjpBu/",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "vier korte films (Julie Dash, Alile Sharon Larkin, Zeinabu Irene Davis) · met inleiding",
+   "source": "instagram"
+  },
+  {
+   "id": "instagram-35mm-black-narcissus-20261209",
+   "title": "35MM: Black Narcissus (1947)",
+   "venue": "Studio/K",
+   "start": "2026-12-09T00:00:00+01:00",
+   "url": "https://www.instagram.com/reel/DgPpk80MNQA/",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "35mm-vertoning",
+   "source": "instagram"
   },
   {
    "id": "westergas-00428a96c29b",
@@ -6720,19 +6770,6 @@
    "source": "paradiso"
   },
   {
-   "id": "paradiso-2933947",
-   "title": "Pornceptual",
-   "venue": "Parallel",
-   "start": "2026-12-11T22:00:00+01:00",
-   "url": "https://www.paradiso.nl/programma/pornceptual/2933947",
-   "category": "club",
-   "status": "normal",
-   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/nov-pc-1_11zon.jpg",
-   "kind": "event",
-   "subtitle": "Clubnacht met dj-sets, pornografische kunst en performances",
-   "source": "paradiso"
-  },
-  {
    "id": "skatecafe-38332993-85c9-47f0-a91c-6bae993528c3",
    "title": "NEW AMSTERDAM SURF ASSOCIATION W/ AMÈL (LIVE), ETERNAL JOE, JESSY, JOLANI JHONES, LYLO, MUDFAT, RAFFIE DE DRIVER (LIVE), SIM-OJ, SUN SOL",
    "venue": "Skatecafé",
@@ -6782,6 +6819,19 @@
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/WeLove00s.jpg",
    "kind": "event",
    "subtitle": "Nostalgische clubnacht brengt je terug naar de noughties",
+   "source": "paradiso"
+  },
+  {
+   "id": "paradiso-2933947",
+   "title": "Pornceptual",
+   "venue": "Parallel",
+   "start": "2026-12-11T23:00:00+01:00",
+   "url": "https://www.paradiso.nl/programma/pornceptual/2933947",
+   "category": "club",
+   "status": "normal",
+   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/nov-pc-1_11zon.jpg",
+   "kind": "event",
+   "subtitle": "Clubnacht met dj-sets, pornografische kunst en performances",
    "source": "paradiso"
   },
   {
@@ -6923,6 +6973,19 @@
    "kind": "event",
    "all_day": true,
    "source": "studiok"
+  },
+  {
+   "id": "instagram-ycse-voorpremiere-2026-12-12",
+   "title": "Voorpremière: You Can See Everything",
+   "venue": "Studio/K",
+   "start": "2026-12-12T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/DfzoLEcDF6Z/",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "documentaire (Nathan Fielder, Lance Oppenheim)",
+   "source": "instagram"
   },
   {
    "id": "pllek-b568545c090e",
@@ -7730,6 +7793,19 @@
    "kind": "event",
    "all_day": true,
    "source": "lofi"
+  },
+  {
+   "id": "instagram-ycse-voorpremiere-2026-12-13",
+   "title": "Voorpremière: You Can See Everything",
+   "venue": "Studio/K",
+   "start": "2026-12-13T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/DfzoLEcDF6Z/",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "documentaire (Nathan Fielder, Lance Oppenheim)",
+   "source": "instagram"
   },
   {
    "id": "bijlmerparktheater-1825-202612131000",
@@ -8760,7 +8836,7 @@
    "start": "2026-12-14T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -10252,6 +10328,20 @@
    "source": "jazzin"
   },
   {
+   "id": "themovies-210009",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-17T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-17T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
+  },
+  {
    "id": "nachbar-111699209",
    "title": "7fm by Tins",
    "venue": "Nachbar",
@@ -10277,6 +10367,19 @@
    "kind": "event",
    "subtitle": "Voor nieuwsgierige oren en doorgewinterde ravers",
    "source": "paradiso"
+  },
+  {
+   "id": "instagram-18156682786539298",
+   "title": "10 jaar LAB111: Alone in the Dark Together",
+   "venue": "LAB111",
+   "start": "2026-12-18T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgNiopeiuqS/",
+   "category": "club",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Doppelgang, Bunkerface, Josie Pop, Allicht (live), Zoë Blue (live), David/s Oasis & meer · karaoke",
+   "source": "instagram"
   },
   {
    "id": "lofi-9ba85a3725a9",
@@ -10601,7 +10704,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43714216-christmas-classics-at-the-movies",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw"
   },
@@ -10819,6 +10922,20 @@
    "image": "https://assets.melkweg.nl/eventpages/9ecd71a3-8835-4d2c-bb54-537b4690026b/0e7c94f9-36dc-464a-b113-11ad69f7900e.jpeg",
    "kind": "event",
    "source": "melkweg"
+  },
+  {
+   "id": "themovies-210010",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-18T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-18T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
   },
   {
    "id": "richel-12985",
@@ -11679,6 +11796,20 @@
    "source": "ot301"
   },
   {
+   "id": "themovies-210011",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-19T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-19T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
+  },
+  {
    "id": "maloemelo-3888-1797717600-1797735600",
    "title": "Def Ras",
    "venue": "Maloe Melo",
@@ -11799,6 +11930,19 @@
    "source": "paradiso"
   },
   {
+   "id": "instagram-ycse-voorpremiere-2026-12-20",
+   "title": "Voorpremière: You Can See Everything",
+   "venue": "Studio/K",
+   "start": "2026-12-20T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/DfzoLEcDF6Z/",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "documentaire (Nathan Fielder, Lance Oppenheim)",
+   "source": "instagram"
+  },
+  {
    "id": "pllek-f81daa8d2db6",
    "title": "Yogales Amsterdam met uitzicht | Vinyasa Flow",
    "venue": "Pllek",
@@ -11830,7 +11974,7 @@
    "start": "2026-12-20T11:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/37899487-kerst-met-the-choir-of-st-johns-college-cambridge",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw"
   },
@@ -12255,6 +12399,20 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
+  },
+  {
+   "id": "themovies-210015",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-20T18:15:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-20T20:50:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
   },
   {
    "id": "melkweg-27389",
@@ -12766,6 +12924,20 @@
    "source": "bimhuis"
   },
   {
+   "id": "themovies-210012",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-21T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-21T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
+  },
+  {
    "id": "melkweg-28833",
    "title": "Cheeky Monday: CHEEKY x JUNGLISM!",
    "venue": "Melkweg",
@@ -13043,6 +13215,20 @@
    "source": "jazzin"
   },
   {
+   "id": "themovies-210013",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-22T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-22T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
+  },
+  {
    "id": "melkweg-28611",
    "title": "Techno Tuesday: Dexon",
    "venue": "Melkweg",
@@ -13068,6 +13254,17 @@
    "kind": "event",
    "subtitle": "Nieuw Vocaal Amsterdam + Holland Baroque",
    "source": "muziekgebouw"
+  },
+  {
+   "id": "concertgebouw-4996bd223f16",
+   "title": "Zing-Cirkel Concertgebouw",
+   "venue": "Het Concertgebouw",
+   "start": "2026-12-23T11:00:00+01:00",
+   "url": "https://www.concertgebouw.nl/concerten/45913704-zing-cirkel-concertgebouw",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "source": "concertgebouw"
   },
   {
    "id": "concertgebouw-1d663f40f6ae",
@@ -13294,6 +13491,20 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
+  },
+  {
+   "id": "themovies-210014",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-23T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-23T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "themovies"
   },
   {
    "id": "westergas-427920c09203",
@@ -14207,6 +14418,18 @@
    "source": "bimhuis"
   },
   {
+   "id": "comedycafe-10003615-1798405200-1798412400",
+   "title": "BETWIXMAS COMEDY WEEK: Masters of Comedy",
+   "venue": "Comedy Café",
+   "start": "2026-12-27T21:00:00+01:00",
+   "url": "https://www.comedycafe.nl/agenda/masters-of-comedy-16/",
+   "category": "theatre",
+   "end": "2026-12-27T23:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "comedycafe"
+  },
+  {
    "id": "nachbar-111717083",
    "title": "Espen B2B Netnak All night long",
    "venue": "Nachbar",
@@ -14271,6 +14494,18 @@
    "kind": "event",
    "subtitle": "Dolfijn met benen",
    "source": "amsterdamalternative"
+  },
+  {
+   "id": "comedycafe-10003612-1798480800-1798488000",
+   "title": "BETWIXMAS COMEDY WEEK: Cocktails & Comedy",
+   "venue": "Comedy Café",
+   "start": "2026-12-28T18:00:00+01:00",
+   "url": "https://www.comedycafe.nl/agenda/cocktails-comedy-25/",
+   "category": "theatre",
+   "end": "2026-12-28T20:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "comedycafe"
   },
   {
    "id": "joesgarage-9a3771f31a07",
@@ -14937,6 +15172,19 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1451275/FURTHER_NYE_2026_4x5-1a88.png",
    "kind": "event",
    "source": "radion"
+  },
+  {
+   "id": "instagram-18100898762112654",
+   "title": "New Year's Eve",
+   "venue": "Shelter",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgM1wk5AgOq/",
+   "category": "club",
+   "end": "2027-01-01T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Emvae B2B Laura Meester, PHIA, Tsepo, Young Marco · second area: Pablo, Walter, Zeldenrust",
+   "source": "instagram"
   },
   {
    "id": "nachbar-111698197",
@@ -16226,7 +16474,7 @@
    "start": "2027-01-09T20:00:00+01:00",
    "url": "https://carre.nl/voorstelling/dolf-jansen-schaamteloos",
    "category": "theatre",
-   "end": "2027-01-10T00:00:00+01:00",
+   "end": "2027-01-09T21:35:00+01:00",
    "status": "normal",
    "kind": "event",
    "subtitle": "Schaamteloos",
