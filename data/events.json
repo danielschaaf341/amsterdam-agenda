@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T15:59:34+01:00",
+ "generated": "2026-12-02T20:00:50+01:00",
  "window_days": 42,
- "count": 1318,
+ "count": 1329,
  "events": [
   {
    "id": "eye-1633828",
@@ -260,19 +260,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "mkz-0dfccbe215e4",
-   "title": "Early Wednesday @ MKZ",
-   "venue": "MKZ",
-   "start": "2026-12-02T17:00:00+01:00",
-   "url": "https://radar.squat.net/en/event/amsterdam/mkz/2026-12-02/early-wednesday-mkz",
-   "category": "food",
-   "status": "normal",
-   "kind": "weekly",
-   "subtitle": "Elke wo 17:00",
-   "source": "mkz",
-   "added": "2026-12-02"
-  },
-  {
    "id": "recurring-5881cc1ac209",
    "title": "Community Kitchen: vegan diner (op donatie)",
    "venue": "De Sering",
@@ -302,20 +289,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "recurring-318833ace260",
-   "title": "Restaurant Zaal 100: vegetarisch 3-gangenmenu",
-   "venue": "Zaal 100",
-   "start": "2026-12-02T18:00:00+01:00",
-   "url": "https://zaal100.nl/",
-   "category": "food",
-   "end": "2027-01-13T18:00:00+01:00",
-   "status": "normal",
-   "kind": "weekly",
-   "subtitle": "Elke ma, wo, do 18:00–20:00 · € 12 · wo vaak Yayang (Aziatisch) · reserveren 020-6880127 na 14:00, op = op",
-   "source": "recurring",
-   "added": "2026-12-02"
-  },
-  {
    "id": "jazzin-47c45335cf06",
    "title": "Restaurant: Yayang",
    "venue": "Zaal 100",
@@ -338,25 +311,10 @@
    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111721214",
    "category": "talk",
    "end": "2026-12-02T23:30:00+01:00",
-   "status": "sold_out",
-   "price": "€ 9,75",
+   "status": "normal",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1464785/sotry-telling-night-web-4f1e.jpg",
    "kind": "event",
    "source": "cinetol",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "ketelhuis-15cd98eb5748",
-   "title": "Persona",
-   "venue": "Het Ketelhuis",
-   "start": "2026-12-02T18:30:00+01:00",
-   "url": "https://www.ketelhuis.nl/films/persona-hoe-lees-ik-een-film/",
-   "category": "film",
-   "status": "normal",
-   "image": "https://www.ketelhuis.nl/wp-content/uploads/2026/11/Persona-digitale-restauratie-_st_1_jpg_sd-high.jpg",
-   "kind": "event",
-   "subtitle": "Hoe lees ik een film?",
-   "source": "ketelhuis",
    "added": "2026-12-02"
   },
   {
@@ -569,21 +527,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "bijlmerparktheater-1743-202612022000",
-   "title": "Wapens",
-   "venue": "Bijlmer Parktheater",
-   "start": "2026-12-02T20:00:00+01:00",
-   "url": "https://www.bijlmerparktheater.nl/agenda/wapens-r22j",
-   "category": "theatre",
-   "status": "normal",
-   "price": "€ 16,50–€ 19,00",
-   "image": "https://img.bijlmerparktheater.nl/lmKPzuAaGhYDo9A1zDZB2hdCDNcsAmkHrb_hvjqA3og/c:3543:2002:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTc1N19vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Firma Mes & Nic Bruckman Projecten",
-   "source": "bijlmerparktheater",
-   "added": "2026-12-02"
-  },
-  {
    "id": "jazzin-2328864",
    "title": "Muurbloem Jazz Jam Session",
    "venue": "Café de Muurbloem",
@@ -651,20 +594,6 @@
    "price": "€ 18,00",
    "kind": "event",
    "source": "roodebioscoop",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "frascati-3262-202612022000",
-   "title": "VACUÜM NIGHT",
-   "venue": "Frascati",
-   "start": "2026-12-02T20:00:00+01:00",
-   "url": "https://www.frascatitheater.nl/nl/agenda/vacuum-night-studio-vacuum-mees-vervuurt-zklq",
-   "category": "theatre",
-   "status": "normal",
-   "image": "https://img.frascatitheater.nl/Hx353Y4p7oMb6-6eO5nOmSGl3dEX0bjpTpyQYGTuJoU/c:900:508:nowe:0:187/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNDY4Nl9vcmlnLndlYnA",
-   "kind": "event",
-   "subtitle": "Studio Vacuüm / Mees Vervuurt",
-   "source": "frascati",
    "added": "2026-12-02"
   },
   {
@@ -811,7 +740,7 @@
    "start": "2026-12-02T20:30:00+01:00",
    "url": "https://debalie.nl/programma/viva-la-revolucion-hoever-mag-de-demonstratie-gaan-02-12-2026/",
    "category": "talk",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://debalie.nl/wp-content/uploads/2026/10/ANP-517225943-1024x683.jpg",
    "kind": "event",
    "subtitle": "Over demonstreren, blokkeren en rebelleren. Met o.a Marieke Vellekoop (Greenpeace) en Sieta van Keimpema (Farmers Defence Force)",
@@ -826,7 +755,6 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/i-like-art-and-art-likes-me-q79p",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/QMNAsN-uO5wo1DGuZh7SHxMPBsgNKdrs6eqmPQ2C5FI/c:3500:1979:nowe:0:350/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTI0M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Zuidelijk Toneel / Silke van Kamp",
@@ -854,7 +782,7 @@
    "start": "2026-12-02T20:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/radio-z/2924100",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/RADIO-Z-2026.jpg",
    "kind": "event",
    "subtitle": "Amsterdamse hiphoptrio van Ray Fuego, Dio en Kabul $lim",
@@ -883,7 +811,7 @@
    "url": "https://ita.nl/nl/voorstellingen/het-incident",
    "category": "theatre",
    "end": "2026-12-02T21:45:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/het-incident_pers_fee-golin-.jpg?guid=4ba916f4-9989-4882-bfbe-147e02bc3acf",
    "kind": "event",
    "subtitle": "ITA / June Yanez / Leila Sahir / Zephyr Brüggen · Theater",
@@ -1670,7 +1598,7 @@
    "start": "2026-12-03T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/lebbis-verhallen-shlx",
    "category": "theatre",
-   "status": "sold_out",
+   "status": "normal",
    "price": "€ 11,75–€ 28,00",
    "image": "https://img.dekleinekomedie.nl/kUdKUNG_sqkUnRx7gPJrRBXLtKjkbLiaLKjLXidMwII/c:3000:1697:nowe:0:168/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzc3OF9vcmlnLnBuZw",
    "kind": "event",
@@ -1835,7 +1763,6 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/i-like-art-and-art-likes-me-q79p",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/QMNAsN-uO5wo1DGuZh7SHxMPBsgNKdrs6eqmPQ2C5FI/c:3500:1979:nowe:0:350/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTI0M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Zuidelijk Toneel / Silke van Kamp",
@@ -1953,6 +1880,20 @@
    "kind": "event",
    "all_day": true,
    "source": "lofi",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "frascati-3315-202612041100",
+   "title": "Day Time Hang out for cultural workers",
+   "venue": "Frascati",
+   "start": "2026-12-04T11:00:00+01:00",
+   "url": "https://www.frascatitheater.nl/nl/agenda/day-time-hang-out-for-cultural-workers-sg8w",
+   "category": "theatre",
+   "status": "normal",
+   "image": "https://img.frascatitheater.nl/_85c4b38En6pYh2nS0VEzPtKFknivAGooZSNtDVnvSw/c:636:359:nowe:7:1/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQzNV9vcmlnLmpwZw",
+   "kind": "event",
+   "subtitle": "Antonella Fittipaldi",
+   "source": "frascati",
    "added": "2026-12-02"
   },
   {
@@ -2550,7 +2491,7 @@
    "url": "https://ita.nl/nl/voorstellingen/het-incident",
    "category": "theatre",
    "end": "2026-12-04T21:45:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/het-incident_pers_fee-golin-.jpg?guid=4ba916f4-9989-4882-bfbe-147e02bc3acf",
    "kind": "event",
    "subtitle": "ITA / June Yanez / Leila Sahir / Zephyr Brüggen · Theater",
@@ -2675,7 +2616,7 @@
    "end": "2026-12-05T03:30:00+01:00",
    "status": "normal",
    "kind": "event",
-   "subtitle": "Live Concert",
+   "subtitle": "DJ, Live Concert",
    "source": "maloemelo",
    "added": "2026-12-02"
   },
@@ -3393,8 +3334,8 @@
    "start": "2026-12-05T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/de-theatertroep-1jsk",
    "category": "theatre",
-   "status": "sold_out",
-   "price": "€ 14,00–€ 26,00",
+   "status": "normal",
+   "price": "€ 14,00–€ 28,00",
    "image": "https://img.dekleinekomedie.nl/DcIi3c32lVXe4qrlWazC6-H5edL0NKcRuQr4avQSEs4/c:4000:2257:nowe:0:199/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzMl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Fuck pakjesavond",
@@ -3463,7 +3404,7 @@
    "start": "2026-12-05T20:30:00+01:00",
    "url": "https://www.theaterbellevue.nl/agenda/kelapa-muda-4bpy",
    "category": "theatre",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 21,00",
    "image": "https://img.theaterbellevue.nl/yKelBeZqd3EfJZDSqZXZ375kz2I8Rr8TxpvU7243KyI/c:5436:3073/s:690:390:1/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMDM1OF9vcmlnLmpwZw",
    "kind": "event",
@@ -4245,6 +4186,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-2342715",
+   "title": "TEMPERATURA w/ Iakovos Pavlopoulos, Wytze Minne de Swart, Ivo Bol, Marc Nukoop, Jasna Veličković, Fani Konstantinidou",
+   "venue": "GROND",
+   "start": "2026-12-06T20:00:00+01:00",
+   "url": "https://grond.community/event/temperatura-06-12-26/",
+   "category": "jazz",
+   "end": "2026-12-06T23:59:00+01:00",
+   "status": "normal",
+   "price": "10",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-02"
+  },
+  {
    "id": "occii-103991-1790605000",
    "title": "Pretty Ontregeld: Findom (London) + Blanco Teta (Buenos Aires)",
    "venue": "OCCII",
@@ -4437,6 +4392,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "recurring-318833ace260",
+   "title": "Restaurant Zaal 100: vegetarisch 3-gangenmenu",
+   "venue": "Zaal 100",
+   "start": "2026-12-07T18:00:00+01:00",
+   "url": "https://zaal100.nl/",
+   "category": "food",
+   "end": "2027-01-13T18:00:00+01:00",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke ma 18:00–20:00 · € 12 · reserveren 020-6880127 na 14:00, op = op · wo (Yayang) en do (gastkoks) staan apart via Jazzin",
+   "source": "recurring",
+   "added": "2026-12-02"
+  },
+  {
    "id": "mezrab-5127",
    "title": "Persian language storytelling night",
    "venue": "Mezrab",
@@ -4624,7 +4593,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 25,00–€ 31,00",
+   "price": "€ 14,00–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Over de liefde - reprise",
@@ -5041,7 +5010,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 25,00–€ 31,00",
+   "price": "€ 14,00–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Over de liefde - reprise",
@@ -5129,6 +5098,21 @@
    "status": "normal",
    "price": "€5",
    "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-2335599",
+   "title": "Tuesday Jazz Rosamint Faas vocal Dimitri Shapko sax",
+   "venue": "Elsa's Cafe",
+   "start": "2026-12-08T21:30:00+01:00",
+   "url": "https://www.elsascafe.nl/",
+   "category": "jazz",
+   "end": "2026-12-08T23:59:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
    "source": "jazzin",
    "added": "2026-12-02"
   },
@@ -5298,6 +5282,19 @@
    "status": "normal",
    "kind": "event",
    "source": "joesgarage",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "mkz-0dfccbe215e4",
+   "title": "Early Wednesday @ MKZ",
+   "venue": "MKZ",
+   "start": "2026-12-09T17:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/mkz/2026-12-09/early-wednesday-mkz",
+   "category": "food",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke wo 17:00",
+   "source": "mkz",
    "added": "2026-12-02"
   },
   {
@@ -5713,7 +5710,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 25,00–€ 31,00",
+   "price": "€ 14,00–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Over de liefde - reprise",
@@ -6569,6 +6566,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "ot301-23705",
+   "title": "Brancorasco opening",
+   "venue": "OT301",
+   "start": "2026-12-11T18:00:00+01:00",
+   "url": "https://www.ot301.nl/agenda/23705",
+   "category": "other",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "subtitle": "Café Gilde",
+   "source": "ot301",
+   "added": "2026-12-02"
+  },
+  {
    "id": "ot301-2133036fc41e",
    "title": "Dinner at Café Gilde",
    "venue": "OT301",
@@ -6718,7 +6730,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-11T23:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -7755,6 +7767,19 @@
    "status": "normal",
    "kind": "event",
    "source": "vrankrijk",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w139-44442-1797102000-1797109200",
+   "title": "Maybe a Song",
+   "venue": "W139",
+   "start": "2026-12-12T19:00:00+01:00",
+   "url": "https://w139.nl/event/maybe-a-song/",
+   "category": "other",
+   "end": "2026-12-12T21:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "w139",
    "added": "2026-12-02"
   },
   {
@@ -9434,7 +9459,6 @@
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 26,00",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -9826,7 +9850,6 @@
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 26,00",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -11027,6 +11050,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "filmhallen-209996",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-17T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-17T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
+   "added": "2026-12-02"
+  },
+  {
    "id": "themovies-210009",
    "title": "Dune: Part Three (Preview)",
    "venue": "The Movies",
@@ -11068,6 +11106,19 @@
    "kind": "event",
    "subtitle": "Voor nieuwsgierige oren en doorgewinterde ravers",
    "source": "paradiso",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "boomchicago-fb4f1b7e1303",
+   "title": "Closing December 18 • Sweet Home Amsterdama • Our Brand New Comedy Show!",
+   "venue": "Boom Chicago",
+   "start": "2026-12-18T00:00:00+01:00",
+   "url": "https://boomchicago.nl/sweet-home-amsterdama/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "source": "boomchicago",
    "added": "2026-12-02"
   },
   {
@@ -11627,6 +11678,21 @@
    "status": "normal",
    "kind": "event",
    "source": "comedycafe",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-209997",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-18T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-18T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
    "added": "2026-12-02"
   },
   {
@@ -12583,6 +12649,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "filmhallen-209998",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-19T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-19T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
+   "added": "2026-12-02"
+  },
+  {
    "id": "ot301-23215",
    "title": "Massief",
    "venue": "OT301",
@@ -12649,7 +12730,7 @@
    "end": "2026-12-20T07:00:00+01:00",
    "status": "normal",
    "price": "€ 16,50–€ 21,50",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1451273/SPND20-Radion26-artwork-7a03.jpg",
+   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1451273/SPND20-Radion26-artwork-lineup-3300.jpeg",
    "kind": "event",
    "source": "radion",
    "added": "2026-12-02"
@@ -13333,6 +13414,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "filmhallen-209999",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-20T19:30:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-20T22:05:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
+   "added": "2026-12-02"
+  },
+  {
    "id": "concertgebouw-72c2b5435bd7",
    "title": "Händels Messiah door de Nederlandse Händelvereniging onder leiding van Ed Spanjaard",
    "venue": "Het Concertgebouw",
@@ -13813,6 +13909,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "filmhallen-210000",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-21T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-21T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
+   "added": "2026-12-02"
+  },
+  {
    "id": "themovies-210012",
    "title": "Dune: Part Three (Preview)",
    "venue": "The Movies",
@@ -14110,6 +14221,21 @@
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-210001",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-22T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-22T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
    "added": "2026-12-02"
   },
   {
@@ -14412,6 +14538,21 @@
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-210002",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-23T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-23T23:35:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "event",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
    "added": "2026-12-02"
   },
   {
@@ -15559,6 +15700,19 @@
    "kind": "event",
    "subtitle": "Cinema!",
    "source": "nieuweanita",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "roodebioscoop-a3f1e45a223b",
+   "title": "Strijktrio Laag",
+   "venue": "De Roode Bioscoop",
+   "start": "2026-12-28T20:00:00+01:00",
+   "url": "https://www.roodebioscoop.nl/strijktrio-laag",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 18,00",
+   "kind": "event",
+   "source": "roodebioscoop",
    "added": "2026-12-02"
   },
   {
@@ -17012,7 +17166,7 @@
    "url": "https://www.paradiso.nl/programma/opening-50-jaar-punk-in-paradiso/2959307",
    "category": "film",
    "status": "normal",
-   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/Sex_Pistols_in_Paradiso-1796222913.jpg",
+   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/Sex_Pistols_in_Paradiso-1796227123.jpg",
    "kind": "event",
    "subtitle": "Sex Pistols-bassist met film, Q&A en concert",
    "source": "paradiso",
