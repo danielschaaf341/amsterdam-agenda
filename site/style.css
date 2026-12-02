@@ -432,7 +432,7 @@ html[data-design="beeld"] .map-sheet { border-radius: 22px 22px 0 0; }
 
 /* bottom tab bar (floating pill on wide screens) */
 body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
-.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 900; display: grid; grid-template-columns: repeat(5, 1fr);
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 900; display: grid; grid-template-columns: repeat(4, 1fr);
   background: var(--card); border-top: 1px solid var(--line); padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
   box-shadow: 0 -4px 18px rgba(0,0,0,.06); }
 .tabbar button { position: relative; border: 0; background: none; color: var(--muted); display: flex; flex-direction: column;
@@ -447,7 +447,7 @@ body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
 .tabbar .badge[hidden] { display: none; }
 @media (min-width: 900px) {
   .tabbar { left: 50%; right: auto; bottom: 16px; width: 460px; transform: translateX(-50%); border: 1px solid var(--line);
-    border-radius: 999px; padding: 6px 10px; box-shadow: 0 8px 28px rgba(0,0,0,.16); }
+    border-radius: 999px; padding: 6px 10px; box-shadow: 0 8px 28px rgba(0,0,0,.16); width: 380px; }
   body { padding-bottom: 96px; }
 }
 
@@ -470,7 +470,7 @@ body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
 .filter-sheet .venue-btn { width: 100%; text-align: left; }
 .fs-done { margin-top: 10px; border: 0; border-radius: 12px; background: var(--text); color: var(--bg); padding: 13px; font-weight: 700; font-size: 1rem; }
 @media (min-width: 900px) {
-  .filter-sheet { left: 50%; right: auto; bottom: 90px; width: 460px; transform: translateX(-50%); border-radius: 18px; max-height: 76vh; }
+  .filter-sheet { left: 0; right: 0; margin: 0 auto; bottom: 90px; width: 460px; border-radius: 18px; max-height: 76vh; }
 }
 html.sheet-open { overflow: hidden; }
 
@@ -478,3 +478,17 @@ html.sheet-open { overflow: hidden; }
 html[data-view="week"] #daystrip, html[data-view="saved"] #daystrip { display: none !important; }
 .map { height: calc(100dvh - var(--header-h, 70px) - 128px - 68px - env(safe-area-inset-bottom)); }
 @media (max-width: 899px) { .map-sheet { bottom: calc(66px + env(safe-area-inset-bottom)); max-height: 55vh; } }
+
+/* Filters as a button at the top (all views), sheet slides in and can be swiped down */
+.filter-btn { position: relative; flex: none; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-weight: 600; font-size: .9rem; }
+.filter-btn[aria-expanded="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.filter-btn .badge { min-width: 19px; height: 19px; border-radius: 999px; background: var(--accent); color: #fff; font-size: .7rem;
+  display: inline-grid; place-items: center; padding: 0 5px; margin-left: 1px; }
+.filter-btn .badge[hidden] { display: none; }
+.filter-sheet { transition: transform .18s ease-out; touch-action: pan-y; }
+.filter-sheet.dragging { transition: none; }
+.filter-sheet.in { animation: sheetIn .22s ease-out; }
+@keyframes sheetIn { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@media (min-width: 900px) { @keyframes sheetIn { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } } }
+.fs-grab { width: 44px; height: 5px; margin: 4px auto 10px; cursor: grab; }

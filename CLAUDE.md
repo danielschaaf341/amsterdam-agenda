@@ -136,10 +136,12 @@ normal event on every day they run** (app.js `expandWeekly`, 6 weeks ahead, user
 all food places on each day) – there is no separate "Vaste prik" list any more. Days/time are parsed from the
 subtitle "Elke wo, do 12:00–14:00 · …" – keep that format in scrapers and recurring.json. Don't add a weekly
 item that an aggregator already lists per day (Zaal 100: jazzin has wo/do separately → recurring.json only ma).
-**Layout (user choice Dec 2026, "option C")**: slim header (date + title that names the current view/period,
-🔍 opens the search row, removable pills for active filters), **bottom tab bar** Lijst · Week · Kaart · Bewaard (own view
-`?view=bewaard`: only starred events from today on, filters don't apply) · Filters (badge = number of active filters; floating pill ≥ 900 px), and a **filter sheet** with Wanneer,
-Wat, Clubavonden, Prijs, Plekken, Weergave and a live "Toon N events" button. Design: **beeld** (default) or
+**Layout (user choice Dec 2026, mix of sketches A and C)**: slim header (date + title that names the current
+view/period, a **Filters button** with badge = number of active filters – in every view –, 🔍 opens the search row,
+removable pills for active filters), **bottom tab bar** Lijst · Week · Kaart · Bewaard (own view `?view=bewaard`:
+only starred events from today on, filters don't apply; floating pill ≥ 900 px), and a **filter sheet** (swipe
+down to close on phones) with Wanneer, Wat, Clubavonden, Prijs, Plekken, Weergave and a live "Toon N events"
+button. All filter choices incl. Wanneer are remembered (localStorage). Design: **beeld** (default) or
 **compact** only (`?design=`, remembered). The list starts today (past days of yesterday's data are hidden).
 Quick periods, categories, venues (+ ★ favourites), search, a **"€0 Gratis" toggle** (combines with
 everything, remembered) and a **club switch** (Aan / Alleen / Uit,

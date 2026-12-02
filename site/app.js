@@ -21,7 +21,7 @@ const urlParams = new URLSearchParams(location.search);
 const state = {
   events: [],
   view: URL_VIEWS[urlParams.get("view")] || store.get("view", "list"),
-  quick: "all",
+  quick: ["all", "today", "weekend", "week"].includes(store.get("quick", "all")) ? store.get("quick", "all") : "all",
   cats: new Set(store.get("cats", [])),          // empty = all categories
   hiddenVenues: new Set(store.get("hiddenVenues", [])),
   favEvents: new Set(store.get("favEvents", [])),
@@ -485,10 +485,40 @@ function renderChrome() {
 }
 
 function openSheet(open) {
-  $("#filter-sheet").hidden = !open;
+  const sheet = $("#filter-sheet");
+  sheet.style.transform = "";
+  sheet.hidden = !open;
   $("#sheet-backdrop").hidden = !open;
   $("#filter-tab").setAttribute("aria-expanded", String(open));
   document.documentElement.classList.toggle("sheet-open", open);
+  if (open) { sheet.classList.remove("in"); void sheet.offsetWidth; sheet.classList.add("in"); }
+}
+
+// swipe the sheet down to close it (phone): from the grab bar/title, or from the list when scrolled to the top
+function bindSheetSwipe() {
+  const sheet = $("#filter-sheet"), body = sheet.querySelector(".fs-body");
+  let y0 = null, dy = 0, t0 = 0;
+  sheet.addEventListener("touchstart", (e) => {
+    if (body.contains(e.target) && body.scrollTop > 0) { y0 = null; return; }
+    y0 = e.touches[0].clientY; dy = 0; t0 = Date.now();
+    sheet.classList.add("dragging");
+  }, { passive: true });
+  sheet.addEventListener("touchmove", (e) => {
+    if (y0 === null) return;
+    dy = Math.max(0, e.touches[0].clientY - y0);
+    if (dy > 0) { sheet.style.transform = `translateY(${dy}px)`; if (e.cancelable) e.preventDefault(); }
+  }, { passive: false });
+  const end = () => {
+    if (y0 === null) return;
+    sheet.classList.remove("dragging");
+    if (dy > 110 || (dy > 40 && Date.now() - t0 < 250)) {
+      sheet.style.transform = "translateY(110%)";
+      setTimeout(() => openSheet(false), 180);
+    } else sheet.style.transform = "";
+    y0 = null; dy = 0;
+  };
+  sheet.addEventListener("touchend", end);
+  sheet.addEventListener("touchcancel", end);
 }
 
 // which period chip is lit: on the map the chips drive the map's day/range
@@ -581,17 +611,19 @@ function bind() {
   document.querySelector(".tabbar").addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
-    if (b.id === "filter-tab") { openSheet($("#filter-sheet").hidden); return; }
     const v = b.dataset.view;
     if (!v) return;
     if (v === state.view) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
     state.view = v; store.set("view", v); render(); window.scrollTo({ top: 0 });
   });
+  $("#filter-tab").addEventListener("click", () => openSheet($("#filter-sheet").hidden));
+  bindSheetSwipe();
   $("#sheet-backdrop").addEventListener("click", () => openSheet(false));
   $("#fs-done").addEventListener("click", () => { openSheet(false); window.scrollTo({ top: 0 }); });
   $("#fs-reset").addEventListener("click", () => {
     state.cats.clear(); state.clubMode = "on"; state.freeOnly = false; state.hiddenVenues.clear();
     if (state.quick !== "fav") state.quick = "all";
+    store.set("quick", "all");
     state.mapRange = "day";
     store.set("cats", []); store.set("clubMode", "on"); store.set("freeOnly", false); store.set("hiddenVenues", []);
     renderCats(); renderVenues(); render();
@@ -617,6 +649,7 @@ function bind() {
       return;
     }
     state.quick = state.quick === q ? "all" : q;
+    store.set("quick", state.quick);
     if (state.view === "week") state.weekOffset = 0;
     render();
   });
