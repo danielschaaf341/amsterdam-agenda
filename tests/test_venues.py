@@ -478,3 +478,12 @@ def test_more_venues_batch5():
     assert by_title(rb, "Strijktrio Laag").start == datetime(2026, 12, 2, 20, 0, tzinfo=TZ)
     foyer = by_title(rb, "FOYER")
     assert foyer.category == "other" and foyer.price == "gratis"
+
+
+def test_bitterzoet_weticket():
+    from scrapers import bitterzoet
+    evs = bitterzoet.parse(load_fixture("bitterzoet"), date(2026, 12, 2))
+    assert by_title(evs, "Wasserette").category == "club"
+    senser = by_title(evs, "Senser")
+    assert senser.category == "music" and senser.start == datetime(2026, 12, 5, 19, 30, tzinfo=TZ)
+    assert all(e.venue == "Bitterzoet" for e in evs)

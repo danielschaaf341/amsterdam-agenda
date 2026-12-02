@@ -46,6 +46,9 @@ def parse_feed(xml: str, source: str, venue: str) -> list[Event]:
             category = "club"
         elif re.search(r"\blive\b|concert|band", raw_title, re.I):
             category = "music"
+        elif start.hour < 21 and re.search(r"\b(band|guitars?|gitaar|album|tour|singer|zanger|zangeres|concert)\b",
+                                           desc, re.I):
+            category = "music"  # early show whose blurb is about a band, even if it name-drops "rave"
         else:
             category = guess_category(text, "music")
         media = item.find("media:content", NS)

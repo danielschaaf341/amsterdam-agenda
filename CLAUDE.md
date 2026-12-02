@@ -12,7 +12,7 @@ scrapers/            one module per venue (+ shared helpers starting with "_")
   http.py            polite Client: UA, 1.5 s delay per host, 6 h disk cache, Playwright render()
   _koepel.py         shared: The Movies + Filmhallen (/fk-feed/agenda JSON)
   _peppered.py       shared: Bellevue, Kleine Komedie, Frascati (Playwright, BunnyCDN JS check)
-  _weticket.py       shared: WeTicket storefront RSS feeds (Skatecafé, Garage Noord, Ingang)
+  _weticket.py       shared: WeTicket storefront RSS feeds (Skatecafé, Garage Noord, Ingang, Bitterzoet)
   _radar.py          shared: one Radar group per venue (Vrankrijk, Joe's Garage, Molli Chaoot, MKZ)
   _stager.py         shared: Stager shop JSON-LD (Nachbar, Radion, Splendor, Cinetol) – check a venue's ticket
                      links for '<org>.stager.co/shop/<shop>' first: full agenda with exact times
