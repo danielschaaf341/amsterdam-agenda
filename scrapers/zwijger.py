@@ -92,7 +92,8 @@ def parse(raw: list[str], today: date) -> list[Event]:
                 venue=VENUE,
                 start=start,
                 url=BASE + href if href.startswith("/") else href,
-                category=guess_category(f"{title} {sub}", "talk"),
+                category="film" if re.search(r"filmvertoning|filmscreening|pakhuis kino|film screening", title, re.I)
+                else guess_category(f"{title} {sub}", "talk"),
                 status=status,
                 image=img,
             ))

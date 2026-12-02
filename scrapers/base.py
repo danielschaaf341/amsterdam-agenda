@@ -35,6 +35,7 @@ class Event:
     free: bool = False     # free or donation-based entry; set centrally by run.py via is_free()
     subtitle: str | None = None
     source: str = ""  # scraper module name, filled in by run.py
+    added: str | None = None  # date (YYYY-MM-DD) this event id was first seen; set by run.py (daily QA)
 
     def validate(self) -> None:
         if not self.id or not self.title or not self.venue or not self.url:
@@ -69,6 +70,7 @@ def clean(text: str | None) -> str:
         return ""
     text = re.sub(r"<[^>]+>", " ", text)
     text = html.unescape(text).replace("\xa0", " ")
+    text = re.sub(r"[\u200b-\u200d\u2060\ufeff]", "", text)  # zero-width spaces break matching/dedupe
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -266,7 +268,9 @@ _CATEGORY_KEYWORDS = [
     ("jazz", r"\bjazz"),
     ("food", r"\b(diner|dinner|lunch|brunch|eetcaf[eé]|volkskeuken|voku|vokü|community kitchen|pop-?up dinner|"
              r"supper ?club|kitchen night|food)\b"),
-    ("club", r"\b(clubnacht|club ?night|dj|djs|techno|house|rave|party|feest|disco|all ?nighter|all night long)\b"),
+    # "house" only as a genre (not "SHIBAURA HOUSE", "Opera House", "Mike's house")
+    ("club", r"\b(clubnacht|club ?night|dj|djs|techno|(deep|tech|afro|acid|progressive|minimal)[- ]?house|"
+             r"house (music|night|party|en techno|& techno)|rave|party|feest|disco|all ?nighter|all night long)\b"),
     ("talk", r"\b(talk|lezing|debat|gesprek|in conversation|lecture|panel|podcast|boekpresentatie|interview)\b"),
     ("film", r"\b(film|films|screening|cinema|vertoning|documentaire)\b"),
     ("theatre", r"\b(theater\w*|theatre|toneel\w*|voorstelling|dans|dansvoorstelling|dance performance|cabaret|comedy|opera)\b"),

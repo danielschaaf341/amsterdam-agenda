@@ -1,0 +1,800 @@
+{
+ "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
+ "_last_review": "2026-12-02",
+ "events": {
+  "jazzin-2337745": {
+   "category": "music",
+   "why": "open podium voor kamermuziek (klassiek)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337748": {
+   "category": "music",
+   "why": "Braziliaanse muziek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337750": {
+   "category": "music",
+   "why": "blues",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337707": {
+   "category": "other",
+   "why": "dansles",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2340034": {
+   "category": "theatre",
+   "why": "theatershow in Torpedo Theater",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2336873": {
+   "category": "music",
+   "why": "klassiek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337710": {
+   "category": "music",
+   "why": "filmmuziek-ensemble",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337764": {
+   "category": "talk",
+   "why": "poëzieavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337765": {
+   "category": "other",
+   "why": "klimaatfestival",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337711": {
+   "category": "food",
+   "why": "diner + dansles + live muziek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337767": {
+   "category": "music",
+   "why": "rock/punk-bands",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337712": {
+   "category": "other",
+   "why": "dansles",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2337713": {
+   "category": "music",
+   "why": "filmmuziek-ensemble",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2336349": {
+   "hide": true,
+   "why": "dubbel: zelfde avond als 'Jazz Thursdays w/ Amsterdam Jazz Trio + Jula Kalshoven & Goldmund'",
+   "by": "qa 2026-12-02",
+   "was": "Jazz Thursdays w/ Jula Kalshoven & Goldmund"
+  },
+  "jazzin-2225367": {
+   "hide": true,
+   "why": "dubbel: zelfde show als 'Christmas Dinner Show with Laura Dooge' (Contra)",
+   "by": "qa 2026-12-02",
+   "was": "\"A Very Dooge Christmas\" CHRISTMAS DINNER SHOW with quartet"
+  },
+  "jazzin-1572557": {
+   "hide": true,
+   "why": "dubbel: zelfde avond als 'Jazz Night W/ The Trace' (Oedipus)",
+   "by": "qa 2026-12-02",
+   "was": "The Naishtat - The Trace"
+  },
+  "paradiso-2947758": {
+   "category": "other",
+   "why": "vintagemarkt",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2925263": {
+   "category": "talk",
+   "why": "lezingen (food is het onderwerp)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "paradiso-2892760": {
+   "category": "music",
+   "why": "lo-fi pop",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "paradiso-2941890": {
+   "category": "club",
+   "why": "clubnacht (Jazzy = dj)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "paradiso-2892814": {
+   "category": "music",
+   "why": "concert om 19:30",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "club"
+   }
+  },
+  "paradiso-2953931": {
+   "category": "club",
+   "why": "UK garage/bass dj-avond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2943255": {
+   "category": "other",
+   "why": "taalles met zingen",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2951710": {
+   "category": "film",
+   "why": "filmvertoning + Q&A + dj",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "club"
+   }
+  },
+  "paradiso-2923753": {
+   "category": "theatre",
+   "why": "absurdistische avond met o.a. Marcel van Roosmalen",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2954260": {
+   "category": "talk",
+   "why": "jubileum-programma/gesprek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2913084": {
+   "category": "music",
+   "why": "punkconcert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "club"
+   }
+  },
+  "paradiso-2943141": {
+   "category": "theatre",
+   "why": "familievoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2932040": {
+   "category": "club",
+   "why": "dansfeest",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2950706": {
+   "category": "club",
+   "why": "oud & nieuw-feest",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "paradiso-2943090": {
+   "category": "club",
+   "why": "jaarlijks ballonnenfeest",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "concertgebouw-e5617d7be212": {
+   "category": "talk",
+   "why": "live podcast/talkshow",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "concertgebouw-41414670-silje-nergaard-202612032015": {
+   "category": "jazz",
+   "why": "jazzzangeres",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "concertgebouw-d880f35e3f40": {
+   "category": "jazz",
+   "why": "jazz",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "melkweg-28001": {
+   "category": "music",
+   "why": "elektronische muziek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "melkweg-27487": {
+   "category": "music",
+   "why": "soul/r&b",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "melkweg-28334": {
+   "category": "film",
+   "why": "filmvertoning",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "melkweg-28503": {
+   "category": "other",
+   "why": "muziekbingo",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "club"
+   }
+  },
+  "melkweg-28665": {
+   "category": "other",
+   "why": "line dance-avond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "club"
+   }
+  },
+  "ita-2103": {
+   "category": "theatre",
+   "why": "voorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "talk"
+   }
+  },
+  "amsterdamalternative-23664": {
+   "category": "other",
+   "why": "pubquiz",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "amsterdamalternative-23311": {
+   "category": "music",
+   "why": "concert (gitaar, piano)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-23315": {
+   "category": "music",
+   "why": "concert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-23318": {
+   "category": "music",
+   "why": "kerstconcert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22570": {
+   "category": "music",
+   "why": "kinderconcert (Dierenband)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22571": {
+   "category": "music",
+   "why": "kinderconcert (Dierenband)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22572": {
+   "category": "music",
+   "why": "kinderconcert (Dierenband)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22103": {
+   "category": "theatre",
+   "why": "kindervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22104": {
+   "category": "theatre",
+   "why": "kindervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22105": {
+   "category": "theatre",
+   "why": "kindervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-22106": {
+   "category": "theatre",
+   "why": "kindervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "amsterdamalternative-23672": {
+   "hide": true,
+   "why": "dubbel met De Appel (eigen bron)",
+   "by": "qa 2026-12-02",
+   "was": "Caregiving Rumbles: DAI Friends & Alumni Performance Night a"
+  },
+  "muziekgebouw-15931-202612131500": {
+   "hide": true,
+   "why": "vindt plaats in Plein Theater; staat daar al via Amsterdam Alternative",
+   "by": "qa 2026-12-02",
+   "was": "Nieuwe Noten in het Plein Theater"
+  },
+  "muziekgebouw-15828-202701101300": {
+   "category": "other",
+   "why": "workshop",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "muziekgebouw-15483-202612062015": {
+   "category": "film",
+   "why": "stomme film met live muziek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "bellevue-5989-202612042030": {
+   "category": "music",
+   "why": "strijkkwartet",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "bellevue-5912-202612092030": {
+   "category": "music",
+   "why": "celloconcert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "bellevue-5912-202612102030": {
+   "category": "music",
+   "why": "celloconcert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "mezrab-4917": {
+   "category": "talk",
+   "why": "vertelavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "comedycafe-10003563-1797710400-1797717600": {
+   "hide": true,
+   "why": "andere locatie (Southend Comedy Club)",
+   "by": "qa 2026-12-02",
+   "was": "Masters of Comedy bij Southend Comedy Club Amsterdam"
+  },
+  "nieuweanita-9693": {
+   "category": "music",
+   "why": "live bands",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "club"
+   }
+  },
+  "nieuweanita-9654": {
+   "category": "theatre",
+   "why": "storytelling-voorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "nieuweanita-9742": {
+   "category": "theatre",
+   "why": "voorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "nieuweanita-9686": {
+   "category": "theatre",
+   "why": "improvisatietheater",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "nieuweanita-9806": {
+   "category": "theatre",
+   "why": "improvisatietheater",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "nieuweanita-9788": {
+   "category": "club",
+   "why": "oud & nieuw-feest",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "bijlmerparktheater-1631-202612102000": {
+   "category": "theatre",
+   "why": "muziektheater (Orkater)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "bijlmerparktheater-1631-202612112000": {
+   "category": "theatre",
+   "why": "muziektheater (Orkater)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "bijlmerparktheater-1631-202612121500": {
+   "category": "theatre",
+   "why": "muziektheater (Orkater)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "tolhuistuin-48d52978825f": {
+   "category": "talk",
+   "why": "salon over machtsmisbruik",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "tolhuistuin-4e3a25273736": {
+   "category": "club",
+   "why": "vroege dansavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "tolhuistuin-2a6f30175351": {
+   "category": "club",
+   "why": "vroege dansavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "tolhuistuin-96909eeb51bb": {
+   "category": "club",
+   "why": "dansavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "splendor-111613707": {
+   "category": "talk",
+   "why": "lezing",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "richel-15389": {
+   "hide": true,
+   "why": "dubbel met 'Passe Partout Stadsdichtersgala: Voorronde + Finale'",
+   "by": "qa 2026-12-02",
+   "was": "Stadsdichtersgala: De voorronde"
+  },
+  "joesgarage-767a05565c45": {
+   "category": "other",
+   "why": "schoonmaakdag",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "film"
+   }
+  },
+  "joesgarage-c1533631e6be": {
+   "category": "music",
+   "why": "muziekoefenavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "joesgarage-dc1c18829ce5": {
+   "category": "music",
+   "why": "muziekoefenavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "joesgarage-0e16104a0b45": {
+   "category": "music",
+   "why": "muziekoefenavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "roodebioscoop-dda5fcff5f04": {
+   "category": "theatre",
+   "why": "kleinkunst",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "roodebioscoop-5fde48f9c281": {
+   "category": "talk",
+   "why": "gesprek over burgemeester Halsema",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "mozaiek-tm-11975-9c37ed1c": {
+   "category": "theatre",
+   "why": "voorstelling van GroundBreakers in de Theaterzaal",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "mozaiek-11928": {
+   "category": "music",
+   "why": "open mic muziek",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "mozaiek-12063": {
+   "category": "music",
+   "why": "Perzisch concert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "mozaiek-11962": {
+   "category": "music",
+   "why": "concert",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "mozaiek-12065": {
+   "category": "music",
+   "why": "concert (Marmoucha Orchestra)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "vrankrijk-6307037d1b9e": {
+   "category": "other",
+   "why": "geen voku deze week",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "vrankrijk-8c9390e7d337": {
+   "category": "other",
+   "why": "stripavond, geen voku",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "vrankrijk-92022a2ace08": {
+   "category": "music",
+   "why": "bands",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "pllek-26e2162ed334": {
+   "category": "club",
+   "why": "oud & nieuw-feest",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "other"
+   }
+  },
+  "cinetol-111721214": {
+   "category": "talk",
+   "why": "vertelavond",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "skatecafe-eb72cc21-3823-4b0f-bb78-44db2b98a876": {
+   "category": "club",
+   "why": "nieuwjaarsmarathon (dj's)",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "qfactory-b0959890-d0ba-4bd1-9587-81ac99bb3867": {
+   "category": "club",
+   "why": "oud & nieuw-feest",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "qfactory-e6397bb6-21db-4ee3-8496-1e83a121cce4": {
+   "category": "theatre",
+   "why": "dansvoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "plantagedok-12188-1796310000-1796338800": {
+   "category": "other",
+   "why": "kunstfestival",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "plantagedok-12192-1797530400-1797548400": {
+   "category": "film",
+   "why": "filmprogramma van Jeffrey Babcock",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "food"
+   }
+  },
+  "muziekgebouw-15826-202612131300": {
+   "category": "other",
+   "why": "workshop",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "muziekgebouw-15827-202612131500": {
+   "category": "other",
+   "why": "workshop",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "bijlmerparktheater-1704-202612210930": {
+   "category": "theatre",
+   "why": "peutervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "bijlmerparktheater-1704-202612211000": {
+   "category": "theatre",
+   "why": "peutervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  },
+  "bijlmerparktheater-1704-202612211130": {
+   "category": "theatre",
+   "why": "peutervoorstelling",
+   "by": "qa 2026-12-02",
+   "was": {
+    "category": "music"
+   }
+  }
+ }
+}

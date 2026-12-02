@@ -137,3 +137,19 @@ def test_notify_lists_sources_failing_twice():
         "lab111": {"name": "LAB111", "disabled": True, "error": "x", "fail_streak": 9},  # disabled: ignore
         "bimhuis": {"name": "Bimhuis", "error": None, "fail_streak": 0}}}
     assert [k for k, _ in notify.broken(st)] == ["melkweg"]
+
+
+def test_overrides_fix_fields_and_hide():
+    from datetime import datetime
+    from run import apply_overrides
+    from scrapers.base import TZ, Event
+    a = Event(id="x-1", title="Senser", venue="Bitterzoet", start=datetime(2026, 12, 5, 19, 30, tzinfo=TZ),
+              url="https://x", category="club")
+    b = Event(id="x-2", title="Regular screening", venue="Eye", start=datetime(2026, 12, 5, 20, 0, tzinfo=TZ),
+              url="https://x", category="film")
+    c = Event(id="x-3", title="?", venue="Zaal 100", start=datetime(2026, 12, 5, 20, 0, tzinfo=TZ),
+              url="https://x", category="jazz")
+    out = apply_overrides([a, b, c], {"x-1": {"category": "music", "why": "band"}, "x-2": {"hide": True},
+                                      "x-3": {"category": "nonsense"}})
+    assert [e.id for e in out] == ["x-1", "x-3"]   # hidden one gone; invalid override ignored, event kept
+    assert out[0].category == "music" and out[1].category == "jazz"

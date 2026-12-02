@@ -20,6 +20,8 @@ scrapers/            one module per venue (+ shared helpers starting with "_")
   _tribe.py          shared: WordPress 'The Events Calendar' iCal feeds (Comedy Café, Maloe Melo)
   _cards.py          generic HTML 'cards' parser (date/time/price/status from card text; Orgelpark, Pllek, …)
 recurring.json       hand-edited weekly items (food nights at places without an agenda, e.g. De Sering)
+overrides.json       per-event corrections (category/title/status/hide…) applied by run.py – see QA.md
+QA.md                daily quality-check procedure (scheduled Claude task)
 venues.json          map coordinates per venue name (venues / aliases / not_on_map) – see "Map view"
 instagram/           accounts.json (who to follow), fetch.py (official Graph API 'Business Discovery',
                      run by workflows/instagram.yml daily → branch instagram-inbox), PROCESS.md (daily cloud
@@ -173,6 +175,10 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
   `GH_TOKEN`) opens one issue labelled `bron-kapot` when a source failed ≥ 2 runs in a row, comments when
   a new one breaks, closes it when all work again. `python notify.py --dry-run` prints the text.
 - `MAY_BE_EMPTY = True` on a module: 0 events is not an error (small venues with empty agendas).
+- **Quality check** (QA.md): `overrides.json` corrections per event id are applied after every scrape
+  (`run.apply_overrides`; invalid ones are ignored, `hide` drops the event). Every event carries `added`
+  (first-seen date); the daily Claude task reviews events added since `_last_review`. Systematic errors are
+  fixed in scrapers/base rules instead. Venues marked "buiten Amsterdam" in venues.json are dropped.
 
 ## Quirks worth remembering
 

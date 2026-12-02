@@ -10,6 +10,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import json
 import logging
 import re
@@ -50,6 +51,39 @@ def _event_from_dict(d: dict) -> Event:
 
 
 AGGREGATORS = {"jazzin", "amsterdamalternative", "instagram"}   # lose against a venue's own scraper
+OVERRIDE_FIELDS = {"title", "subtitle", "category", "status", "kind", "price", "venue", "url"}
+
+
+def load_overrides() -> dict[str, dict]:
+    path = ROOT / "overrides.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8")).get("events", {})
+
+
+def apply_overrides(events: list[Event], overrides: dict[str, dict]) -> list[Event]:
+    """Hand/QA corrections per event id (overrides.json): fix fields or hide an event. Runs after the
+    scrapers on fresh and kept events alike, so a correction survives later runs."""
+    out, used = [], 0
+    for ev in events:
+        o = overrides.get(ev.id)
+        if not o:
+            out.append(ev)
+            continue
+        used += 1
+        if o.get("hide"):
+            continue
+        fixed = dataclasses.replace(ev, **{k: v for k, v in o.items() if k in OVERRIDE_FIELDS})
+        fixed.free = is_free(fixed) or ev.free
+        try:
+            fixed.validate()
+        except ValueError as exc:
+            log.warning("override for %s is invalid (%s) – ignored", ev.id, exc)
+            fixed = ev
+        out.append(fixed)
+    if used:
+        log.info("applied %d overrides (%d events hidden)", used, len(events) - len(out))
+    return out
 
 
 def _ascii(text: str) -> str:
@@ -158,6 +192,11 @@ def run_scraper(mod, client: Client, today: date, save: bool) -> list[Event]:
         if m:
             ev.title = (ev.title[:m.start()] + " " + ev.title[m.end():]).strip()
             ev.status = "cancelled"
+        m = re.search(r"\s*[\[(](uitverkocht|sold ?out)[\])]\s*", ev.title, re.I)
+        if m:
+            ev.title = (ev.title[:m.start()] + " " + ev.title[m.end():]).strip()
+            if ev.status == "normal":
+                ev.status = "sold_out"
         ev.free = ev.free or is_free(ev)
         try:
             ev.validate()
@@ -166,6 +205,15 @@ def run_scraper(mod, client: Client, today: date, save: bool) -> list[Event]:
             continue
         events.append(ev)
     return events
+
+
+def outside_amsterdam() -> set[str]:
+    """Venue names venues.json lists as 'buiten Amsterdam' (aggregators such as jazzin include Laren etc.)."""
+    path = ROOT / "venues.json"
+    if not path.exists():
+        return set()
+    nm = json.loads(path.read_text(encoding="utf-8")).get("not_on_map", {})
+    return {k.casefold() for k, why in nm.items() if str(why).lower().startswith("buiten amsterdam")}
 
 
 def unmapped_venues(events) -> list[str]:
@@ -263,6 +311,16 @@ def main(argv=None) -> int:
                 if in_window(ev, window_start, window_end):
                     all_events.append(ev)
 
+    all_events = apply_overrides(all_events, load_overrides())
+    outside = outside_amsterdam()
+    if outside:
+        before = len(all_events)
+        all_events = [e for e in all_events if e.venue.casefold() not in outside]
+        if before != len(all_events):
+            log.info("dropped %d events at venues outside Amsterdam", before - len(all_events))
+    first_seen = {d["id"]: d.get("added") for d in old_events}
+    for ev in all_events:
+        ev.added = first_seen.get(ev.id) or today.isoformat()
     events = sorted(dedupe(all_events), key=lambda e: (e.start, e.venue, e.title))
     DATA.mkdir(exist_ok=True)
     generated = now.isoformat(timespec="seconds")

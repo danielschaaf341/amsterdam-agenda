@@ -27,4 +27,12 @@ def parse(raw: str, today: date):
             halls[" ".join(t.get_text().split())] = lines[-1] if lines else ""
     for e in events:
         e.subtitle = halls.get(e.title) or e.subtitle
+        hall = (e.subtitle or "").lower()
+        if e.category == "other":   # the card text rarely says what it is; the hall does
+            if "comedytrain" in hall:
+                e.category = "theatre"
+            elif "gashouder" in hall or "pacific" in hall:
+                e.category = "music"
+            elif "westweelde" in hall or "de club" in hall:
+                e.category = "club"
     return events
