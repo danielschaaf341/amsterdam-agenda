@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T14:13:21+01:00",
+ "generated": "2026-12-02T14:27:38+01:00",
  "window_days": 42,
- "count": 1299,
+ "count": 1312,
  "events": [
   {
    "id": "eye-1633828",
@@ -191,16 +191,16 @@
    "source": "debalie"
   },
   {
-   "id": "richel-14141",
-   "title": "The Comedy Underground",
+   "id": "richel-13300",
+   "title": "The Secretary",
    "venue": "Theater De Richel",
    "start": "2026-12-02T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/the-comedy-underground-43/",
+   "url": "https://theaterderichel.nl/evenementen/the-secretary/",
    "category": "theatre",
    "status": "normal",
    "kind": "event",
    "all_day": true,
-   "subtitle": "Comedy, English",
+   "subtitle": "English, Theater, Verhuur",
    "source": "richel"
   },
   {
@@ -502,18 +502,6 @@
    "kind": "event",
    "subtitle": "Bureau Vergezicht / Theater Rotterdam · Theater",
    "source": "ita"
-  },
-  {
-   "id": "richel-13300",
-   "title": "The Secretary",
-   "venue": "Theater De Richel",
-   "start": "2026-12-02T19:30:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/the-secretary/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "English, Theater, Verhuur",
-   "source": "richel"
   },
   {
    "id": "paradiso-2852178",
@@ -821,7 +809,7 @@
    "url": "https://ita.nl/nl/voorstellingen/het-incident",
    "category": "theatre",
    "end": "2026-12-02T21:45:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/het-incident_pers_fee-golin-.jpg?guid=4ba916f4-9989-4882-bfbe-147e02bc3acf",
    "kind": "event",
    "subtitle": "ITA / June Yanez / Leila Sahir / Zephyr Brüggen · Theater",
@@ -2355,7 +2343,7 @@
    "url": "https://ita.nl/nl/voorstellingen/het-incident",
    "category": "theatre",
    "end": "2026-12-04T21:45:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/het-incident_pers_fee-golin-.jpg?guid=4ba916f4-9989-4882-bfbe-147e02bc3acf",
    "kind": "event",
    "subtitle": "ITA / June Yanez / Leila Sahir / Zephyr Brüggen · Theater",
@@ -2499,6 +2487,19 @@
    "image": "https://weticket.ams3.digitaloceanspaces.com/event/grote-namen-kleine-booth__by_skatecafe__cover_photo-01a1b129-a4bc-7313-84df-93ac2d2b3209.jpg",
    "kind": "event",
    "source": "skatecafe"
+  },
+  {
+   "id": "bitterzoet-5cdc079f-48eb-43b8-a795-0599f08c61fd",
+   "title": "Afterparty by DJ EJ",
+   "venue": "Bitterzoet",
+   "start": "2026-12-04T23:00:00+01:00",
+   "url": "https://bitterzoet.weticket.io/the-official-fork-knife-afterparty-by-dj-ej",
+   "category": "club",
+   "end": "2026-12-05T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/the-official-fork-knife-afterparty-by-dj-ej__by_bitterzoet__cover_photo-01a22ea0-1932-7b22-8fd4-4e50ce458b2c.jpeg",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "bourbonstreet-fedf1b70e784",
@@ -2901,6 +2902,19 @@
    "source": "jazzin"
   },
   {
+   "id": "bitterzoet-e1a74771-4bd3-4c21-95f5-f4bcacc4ec78",
+   "title": "Senser",
+   "venue": "Bitterzoet",
+   "start": "2026-12-05T19:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/senser",
+   "category": "music",
+   "end": "2026-12-05T22:30:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/c0553a1c-9dea-4298-818c-9e771269ebb71784836514-019f908b-e2d9-7094-b8ef-a0fba4676d35.jpg",
+   "kind": "event",
+   "source": "bitterzoet"
+  },
+  {
    "id": "frascati-3278-202612051930",
    "title": "Het hoofd van een druktemaker",
    "venue": "Frascati",
@@ -3284,6 +3298,19 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1441319/Aura_radion_5_12_26_1080x1440h-2-450d.png",
    "kind": "event",
    "source": "radion"
+  },
+  {
+   "id": "bitterzoet-14d6e6fc-47b1-4860-8966-14c7b79d7eb0",
+   "title": "Wasserette",
+   "venue": "Bitterzoet",
+   "start": "2026-12-05T23:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/wasserette-5",
+   "category": "club",
+   "end": "2026-12-06T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/9c2d6a9e-1e55-40b4-845e-cf774ab6bdaa1785152395-019fa35f-d730-7312-8bc5-d1b450d32229.jpeg",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "garagenoord-4465504f-b1ea-49b5-863e-9736feb91c97",
@@ -3824,6 +3851,19 @@
    "kind": "event",
    "subtitle": "Hamid Motebassem, Sonia Sadr & Ensemble · Theaterzaal",
    "source": "mozaiek"
+  },
+  {
+   "id": "amsterdamalternative-23704",
+   "title": "TEMPERATURA",
+   "venue": "Bajesdorp - GROND",
+   "start": "2026-12-06T19:30:00+01:00",
+   "url": "https://amsterdamalternative.nl/agenda/23704",
+   "category": "music",
+   "status": "normal",
+   "price": "€ 10",
+   "kind": "event",
+   "subtitle": "Fani Konstantinidou ⭐️ Jasna Veličković ⭐️ Iakovos Pavlopoulos ⭐️ Wytze Minne de Swart ⭐️ Ivo Bol ⭐️ Marc Nukoop",
+   "source": "amsterdamalternative"
   },
   {
    "id": "jazzin-2341945",
@@ -4821,7 +4861,7 @@
    "url": "https://depijp.rialtofilm.nl/nl/films/you-can-see-everything",
    "category": "film",
    "end": "2026-12-09T18:35:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://depijp.rialtofilm.nl/prod/media/you-can-see-everything-poster.jpg?guid=f55e2962-831e-4074-b1d6-aa730bed53b5",
    "kind": "event",
    "source": "rialto"
@@ -5604,7 +5644,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-10T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -6181,7 +6221,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-11T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -6757,6 +6797,19 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1441320/RADION-presents-dj-fuckoff-0d68.png",
    "kind": "event",
    "source": "radion"
+  },
+  {
+   "id": "bitterzoet-9cb41889-2d14-4d6f-837d-11180539d720",
+   "title": "BaddieNBonita",
+   "venue": "Bitterzoet",
+   "start": "2026-12-11T23:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/baddienbonita",
+   "category": "club",
+   "end": "2026-12-12T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/baddienbonita__by_bitterzoet__cover_photo-01a209b4-1d50-7585-a8e5-e2c5078a740d.png",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "garagenoord-e6f136bc-ab4c-481f-ad6a-b0428ea537b8",
@@ -7599,6 +7652,19 @@
    "kind": "event",
    "subtitle": "WestWeelde - De Club",
    "source": "westergas"
+  },
+  {
+   "id": "bitterzoet-6761a8cc-98e5-4ead-a2c2-6b30590bc17e",
+   "title": "Do You Remember",
+   "venue": "Bitterzoet",
+   "start": "2026-12-12T23:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/do-you-remember-5",
+   "category": "club",
+   "end": "2026-12-13T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/do-you-remember-4__by_bitterzoet__cover_photo-01a1cf5f-f0aa-7044-8bd3-79008f578fbe.png",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "garagenoord-69951786-7e0d-4a33-8ead-63164694264a",
@@ -8828,6 +8894,19 @@
    "kind": "event",
    "subtitle": "Celebrating spoken word, poetry, storytelling, op-eds, drama & music. · Expo",
    "source": "zwijger"
+  },
+  {
+   "id": "bitterzoet-9032a086-00b4-45e4-b985-6e9eb2d04515",
+   "title": "Jollygood Coffeeshop 1 Year Anniversary",
+   "venue": "Bitterzoet",
+   "start": "2026-12-15T19:00:00+01:00",
+   "url": "https://bitterzoet.weticket.io/jollygood-coffeeshop-1-year-anniversary",
+   "category": "music",
+   "end": "2026-12-16T01:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/jollygood-coffeeshop-1-year-anniversary__by_bitterzoet__cover_photo-01a2329b-a5c4-7a39-b0dc-7501a096ae0e.jpeg",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "amsterdamalternative-23672",
@@ -11640,6 +11719,19 @@
    "source": "radion"
   },
   {
+   "id": "bitterzoet-cc5ea77a-3848-4fc4-803b-db986cf61046",
+   "title": "Jealousy",
+   "venue": "Bitterzoet",
+   "start": "2026-12-19T23:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/jealousy-2",
+   "category": "club",
+   "end": "2026-12-20T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/jealousy-2__by_bitterzoet__cover_photo-01a20f4f-87d6-75f3-b246-b319070af061.jpg",
+   "kind": "event",
+   "source": "bitterzoet"
+  },
+  {
    "id": "garagenoord-e7d8e905-81bc-4a5e-980a-9dd818726c5d",
    "title": "Femme Bass Mafia w/silver pearl, Yushh, Soa420 b2b Dangermami",
    "venue": "Garage Noord",
@@ -12189,6 +12281,19 @@
    "kind": "event",
    "subtitle": "Dance, Hip-hop · Grote Zaal",
    "source": "qfactory"
+  },
+  {
+   "id": "bitterzoet-7470fe04-2701-4628-bbcd-ae23df43a8fc",
+   "title": "Buurthuis",
+   "venue": "Bitterzoet",
+   "start": "2026-12-20T19:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/buurthuis",
+   "category": "club",
+   "end": "2026-12-20T23:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/750bbe5d-0560-43d0-bf1c-54d63c6b79c31795731306-01a219ed-36de-7970-955c-5bfb4e46465e.jpg",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "comedycafe-10003721-1797795000-1797802200",
@@ -13493,6 +13598,19 @@
    "source": "jazzin"
   },
   {
+   "id": "bitterzoet-edd4c1cc-4cd9-4832-80fd-c03686babb4a",
+   "title": "FIDIGYALDEM",
+   "venue": "Bitterzoet",
+   "start": "2026-12-25T23:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/fidigyaldem-2",
+   "category": "club",
+   "end": "2026-12-26T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/fidigyaldem-2__by_bitterzoet__cover_photo-01a2192b-bd0b-73fb-970b-8a76d927aa8d.jpeg",
+   "kind": "event",
+   "source": "bitterzoet"
+  },
+  {
    "id": "garagenoord-70e86a96-6923-40f7-b840-9d4c9af14f8f",
    "title": "Yalda w/ Jooon",
    "venue": "Garage Noord",
@@ -14012,6 +14130,19 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin"
+  },
+  {
+   "id": "bitterzoet-27b3ca78-bc27-4292-b90c-6bd8db962cbc",
+   "title": "⚡ Nacht van de Powerballad XII – The Twelve Have Gathered ⚡",
+   "venue": "Bitterzoet",
+   "start": "2026-12-27T20:00:00+01:00",
+   "url": "https://bitterzoet.weticket.io/nacht-van-de-powerballad-xii-the-twelve-have-gathered",
+   "category": "music",
+   "end": "2026-12-28T03:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/5b6a0e20-181a-4201-8a39-9e8c84119f5e1792002703-01a13baf-3fb7-7112-b1ec-db6e47cd7350.jpg",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "joesgarage-e81c86ae9268",
@@ -16237,6 +16368,19 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1466199/2027-01-09-c1a1.jpg",
    "kind": "event",
    "source": "radion"
+  },
+  {
+   "id": "bitterzoet-80f01630-93db-43ce-bd9d-87d151f8a426",
+   "title": "Do You Remember",
+   "venue": "Bitterzoet",
+   "start": "2027-01-09T23:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/do-you-remember-6",
+   "category": "club",
+   "end": "2027-01-10T04:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/do-you-remember-4__by_bitterzoet__cover_photo-01a1cf5f-f0aa-7044-8bd3-79008f578fbe.png",
+   "kind": "event",
+   "source": "bitterzoet"
   },
   {
    "id": "concertgebouw-f162c2ccdfb5",
