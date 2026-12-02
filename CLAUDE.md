@@ -174,8 +174,10 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
   same-origin files, cached copy offline; map tiles/fonts are not cached by us). Footer shows install tips
   (+ an install button where the browser fires `beforeinstallprompt`). Bump `CACHE` in sw.js only when the
   cache layout changes – content updates arrive anyway (network-first).
-- **Share link**: every event has "Deel via WhatsApp" (`wa.me/?text=<event url>` – only the link, no
-  pre-written message; user wish Dec 2026). The Spotify/YouTube listen links were removed on request.
+- **Share button**: the standard share icon under each event's ☆ (list + map sheet; side by side in compact)
+  opens the phone's share sheet (`navigator.share({url})` – only the link, no pre-written message); without
+  Web Share (most desktops) it opens WhatsApp (`wa.me/?text=<url>`). User wish Dec 2026. The Spotify/YouTube
+  listen links were removed on request.
 - **Past events**: events that started > 2 h ago are hidden (`isOver` in app.js) unless their `end` is still
   ahead; series and all-day items stay for the whole day.
 - **Dedupe** (`run.py: dedupe`): exact duplicates, then cross-source merges: same venue (incl. venues.json

@@ -235,11 +235,13 @@
     const extra = [ev.kind === "series" && ev._endDay ? "t/m " + fmtShort.format(keyToDate(ev._endDay)) : "",
       ev.kind === "weekly" ? "vaste prik" : "", price].filter(Boolean).join(" · ");
     if (extra) meta.append(" · " + extra);
-    const links = document.createElement("div"); links.className = "ev-links";
-    addShareLink(links, ev);
-    body.append(title, meta, links);
+    body.append(title, meta);
+    const actions = document.createElement("div"); actions.className = "ev-actions";
     const star = document.createElement("button"); star.className = "star"; starButton(star, ev);
-    a.append(time, body, star);
+    const share = document.querySelector("#event-tpl").content.querySelector(".share").cloneNode(true);
+    shareButton(share, ev);
+    actions.append(star, share);
+    a.append(time, body, actions);
     return a;
   }
 

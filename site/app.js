@@ -133,7 +133,7 @@ function eventNode(ev) {
   node.querySelector(".ev-sub").textContent = [ev.subtitle, price].filter(Boolean).join(" · ");
   if (ev.status === "cancelled") node.classList.add("dim");
   starButton(node.querySelector(".star"), ev);
-  addShareLink(node.querySelector(".ev-links"), ev);
+  shareButton(node.querySelector(".share"), ev);
   const img = node.querySelector(".ev-img");
   if (state.design === "beeld") {
     if (ev.image) { img.src = ev.image; img.hidden = false; img.onerror = () => { img.hidden = true; node.classList.add("no-img"); }; }
@@ -142,18 +142,22 @@ function eventNode(ev) {
   return node;
 }
 
-// "Deel via WhatsApp": just the event link, no pre-written message
-function addShareLink(box, ev) {
-  if (!box) return;
-  box.replaceChildren();
-  box.hidden = !ev.url;
-  if (!ev.url) return;
-  const a = document.createElement("a");
-  a.href = "https://wa.me/?text=" + encodeURIComponent(ev.url);
-  a.target = "_blank"; a.rel = "noopener"; a.className = "share-wa";
-  a.textContent = "Deel via WhatsApp";
-  a.setAttribute("aria-label", `Deel “${ev.title}” via WhatsApp`);
-  box.append(a);
+// Share button under the star: the phone's own share sheet with just the event link;
+// browsers without one (most desktops) open WhatsApp with the link.
+function shareButton(btn, ev) {
+  if (!btn) return;
+  btn.hidden = !ev.url;
+  btn.dataset.url = ev.url || "";
+  btn.dataset.title = ev.title;
+  btn.setAttribute("aria-label", `Deel “${ev.title}”`);
+}
+async function shareEvent(btn) {
+  const url = btn.dataset.url;
+  if (navigator.share) {
+    try { await navigator.share({ url }); } catch (_) { /* cancelled */ }
+  } else {
+    window.open("https://wa.me/?text=" + encodeURIComponent(url), "_blank", "noopener");
+  }
 }
 
 function seriesCard(ev, text, label) {
@@ -699,6 +703,8 @@ function bind() {
     renderVenues(); render();
   });
   document.body.addEventListener("click", (e) => {
+    const share = e.target.closest(".share[data-url]");
+    if (share) { e.preventDefault(); e.stopPropagation(); shareEvent(share); return; }
     const star = e.target.closest(".star[data-id]");
     if (!star) return;
     e.preventDefault(); e.stopPropagation();
