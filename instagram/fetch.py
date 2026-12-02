@@ -33,10 +33,12 @@ MEDIA_FIELDS = "id,caption,media_type,media_url,thumbnail_url,permalink,timestam
 def discover(session, ig_user_id: str, token: str, username: str) -> list[dict]:
     for children in (True, False):  # nested children are not available on every API version
         media = MEDIA_FIELDS + (",children{media_type,media_url,thumbnail_url}" if children else "")
-        fields = f"business_discovery.username({username}){{username,media.limit(15){{{media}}}}}"
+        fields = f"business_discovery.username({username}){{username,name,media.limit(15){{{media}}}}}"
         r = session.get(GRAPH + ig_user_id, params={"fields": fields, "access_token": token}, timeout=30)
         if r.ok:
-            return r.json()["business_discovery"]["media"]["data"]
+            bd = r.json()["business_discovery"]
+            print(f"ok @{bd.get('username')} ({bd.get('name') or '-'})")
+            return (bd.get("media") or {}).get("data", [])
         err = r.json().get("error", {}) if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
         if children and "children" in str(err.get("message", "")):
             continue
@@ -59,22 +61,33 @@ def save_image(session, url: str, path: Path) -> None:
 
 def main(inbox: Path) -> int:
     token, ig_user_id = os.environ["IG_TOKEN"], os.environ["IG_USER_ID"]
-    accounts = [a for a in json.loads((HERE / "accounts.json").read_text())["accounts"] if a.get("username")]
+    # an account has a confirmed "username", or "candidates" to try in order (first existing one wins;
+    # the log prints "FOUND venue → @handle (account name)" so a human can confirm and pin it)
+    accounts = [a for a in json.loads((HERE / "accounts.json").read_text())["accounts"]
+                if a.get("username") or a.get("candidates")]
     seen_file = inbox / "seen.json"
     seen = set(json.loads(seen_file.read_text())) if seen_file.exists() else set()
     pending = inbox / "pending"
     pending.mkdir(parents=True, exist_ok=True)
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     session = requests.Session()
-    session.headers["User-Agent"] = "AmsterdamAgendaBot/1.0 (personal event calendar; weekly run)"
+    session.headers["User-Agent"] = "AmsterdamAgendaBot/1.0 (personal event calendar; daily run)"
     new, failed = 0, []
     for acc in accounts:
-        user = acc["username"].lstrip("@")
-        try:
-            posts = discover(session, ig_user_id, token, user)
-        except Exception as exc:  # one account failing must not stop the rest
-            print(f"FAILED {user}: {exc}")
-            failed.append(user)
+        tries = [acc["username"]] if acc.get("username") else list(acc.get("candidates") or [])
+        posts, user = None, None
+        for cand in tries:
+            cand = cand.lstrip("@")
+            try:
+                posts, user = discover(session, ig_user_id, token, cand), cand
+                if not acc.get("username"):
+                    print(f"FOUND {acc['venue']} → @{cand}")
+                break
+            except Exception as exc:  # one account failing must not stop the rest
+                print(f"FAILED {cand}: {exc}")
+                time.sleep(0.5)
+        if posts is None:
+            failed.append(acc.get("username") or acc["venue"])
             continue
         for post in posts:
             ts = datetime.strptime(post["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
