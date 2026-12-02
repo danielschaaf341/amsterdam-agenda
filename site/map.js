@@ -236,7 +236,7 @@
       ev.kind === "weekly" ? "vaste prik" : "", price].filter(Boolean).join(" · ");
     if (extra) meta.append(" · " + extra);
     const links = document.createElement("div"); links.className = "ev-links";
-    addListenLinks(links, ev);
+    addShareLink(links, ev);
     body.append(title, meta, links);
     const star = document.createElement("button"); star.className = "star"; starButton(star, ev);
     a.append(time, body, star);

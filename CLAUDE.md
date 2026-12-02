@@ -166,15 +166,16 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
   `status.json → unmapped_venues`; the site shows "Niet op de kaart: …"): look up the address, add it
   under `venues` (or `not_on_map`). `tests/test_venues_map.py` checks fixture venues + the Amsterdam bbox.
 
-## App, listen links, dedupe, notifications
+## App, share link, dedupe, notifications
 
 - **Installable app (PWA)**: `site/manifest.webmanifest`, `site/icons/`, `site/sw.js` (network-first for
   same-origin files, cached copy offline; map tiles/fonts are not cached by us). Footer shows install tips
   (+ an install button where the browser fires `beforeinstallprompt`). Bump `CACHE` in sw.js only when the
   cache layout changes – content updates arrive anyway (network-first).
-- **Listen links**: music/club/jazz events get "♪ Spotify · ▶ YouTube" search links; `artistQuery()` in
-  app.js takes the act from the title (after `w/`, `presents`, a series name before `:`; before `+`, `–`,
-  `leidt/speelt`, …). Generic titles (jam, open mic) get none.
+- **Share link**: every event has "Deel via WhatsApp" (`wa.me/?text=<event url>` – only the link, no
+  pre-written message; user wish Dec 2026). The Spotify/YouTube listen links were removed on request.
+- **Past events**: events that started > 2 h ago are hidden (`isOver` in app.js) unless their `end` is still
+  ahead; series and all-day items stay for the whole day.
 - **Dedupe** (`run.py: dedupe`): exact duplicates, then cross-source merges: same venue (incl. venues.json
   aliases), same day, ≤ 90 min apart, `similar_titles()`. The venue's own scraper beats `AGGREGATORS`
   (jazzin, amsterdamalternative, instagram); price/image/subtitle are filled in from the dropped copy.
@@ -199,7 +200,9 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
 - Rialto 'verwacht' programs are placeholders (00:00, location "Onbekend.") → not events.
 - jazzin's De Richel data was wrong (invented café nights, duplicate titles) → `richel.py` (WP REST
   `evenementen` + detail pages for time/price); De Richel is in `jazzin.OWN_SCRAPER_VENUES`.
-- Melkweg serves GitHub Actions an empty 200 page now and then → `melkweg.URLS` tries /en/ and no-www too.
+- Melkweg serves GitHub Actions an empty 200 page → `melkweg.URLS` tries /en/ and no-www too, then falls back
+  to `snapshots/melkweg.json` (≤ 3 days old), which the daily Claude task writes with
+  `python -m scrapers.melkweg --snapshot` (Melkweg doesn't block the cloud session).
 - Workflow guard: GitHub starts cron jobs hours late; scheduled runs proceed unless data/events.json was
   already generated today (Amsterdam). Quote step names that contain a colon (YAML!).
 - Radar descriptions: only clear phrases count as free ("donation", "free entry"); "collecting

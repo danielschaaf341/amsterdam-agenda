@@ -1,4 +1,5 @@
 """Venue-specific checks against the saved fixtures (recorded 2026-11-23)."""
+import pytest
 from datetime import date, datetime
 
 from conftest import FIXTURE_DATE, FIXTURES, load_fixture
@@ -487,3 +488,25 @@ def test_bitterzoet_weticket():
     senser = by_title(evs, "Senser")
     assert senser.category == "music" and senser.start == datetime(2026, 12, 5, 19, 30, tzinfo=TZ)
     assert all(e.venue == "Bitterzoet" for e in evs)
+
+
+def test_melkweg_snapshot_fallback(tmp_path, monkeypatch):
+    """When the live agenda is empty (GitHub Actions), a fresh snapshot is used; a stale one is not."""
+    import json as _json
+    from datetime import datetime as _dt, timedelta as _td
+    from scrapers import melkweg
+
+    class Empty:
+        def get_text(self, url):
+            return "<html></html>"
+
+    snap = tmp_path / "melkweg.json"
+    item = {"id": 1, "attributes": {"name": "Test Band", "startDate": "2026-12-10T20:00:00+01:00",
+                                    "profile": "concert", "url": "/nl/agenda/test-band"}}
+    monkeypatch.setattr(melkweg, "SNAPSHOT", snap)
+    snap.write_text(_json.dumps({"fetched": _dt.now().isoformat(), "events": [item]}))
+    evs = melkweg.parse(melkweg.fetch(Empty(), FIXTURE_DATE), FIXTURE_DATE)
+    assert [e.title for e in evs] == ["Test Band"] and evs[0].category == "music"
+    snap.write_text(_json.dumps({"fetched": (_dt.now() - _td(days=4)).isoformat(), "events": [item]}))
+    with pytest.raises(ValueError):
+        melkweg.fetch(Empty(), FIXTURE_DATE)

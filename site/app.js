@@ -70,7 +70,17 @@ function relLabel(k) {
 // ---------------------------------------------------------------- filtering
 function isFav(ev) { return state.favEvents.has(ev.id) || state.favVenues.has(ev.venue); }
 
+// Started more than 2 hours ago (and not still running per its end time) → no longer shown.
+const PAST_MS = 2 * 3600e3;
+function isOver(ev) {
+  if (ev.kind === "series" || ev.all_day) return false;
+  const now = Date.now();
+  if (ev._start >= now - PAST_MS) return false;
+  return !(ev.end && new Date(ev.end) > now);
+}
+
 function matches(ev, { ignoreQuick = false } = {}) {
+  if (isOver(ev)) return false;
   if (state.freeOnly && !ev.free) return false;
   if (state.clubMode === "off" && ev.category === "club") return false;
   if (state.clubMode === "only" && ev.category !== "club") return false;
@@ -121,9 +131,9 @@ function eventNode(ev) {
   st.className = "ev-status " + (ev.status || "");
   const price = ev.free && !/gratis|free|donat/i.test(ev.price || "") ? (ev.price ? `${ev.price} (gratis/donatie)` : "gratis") : ev.price;
   node.querySelector(".ev-sub").textContent = [ev.subtitle, price].filter(Boolean).join(" · ");
-  if (ev.status === "cancelled" || (!ev.all_day && ev._start < Date.now() - 3 * 3600e3)) node.classList.add("dim");
+  if (ev.status === "cancelled") node.classList.add("dim");
   starButton(node.querySelector(".star"), ev);
-  addListenLinks(node.querySelector(".ev-links"), ev);
+  addShareLink(node.querySelector(".ev-links"), ev);
   const img = node.querySelector(".ev-img");
   if (state.design === "beeld") {
     if (ev.image) { img.src = ev.image; img.hidden = false; img.onerror = () => { img.hidden = true; node.classList.add("no-img"); }; }
@@ -132,38 +142,18 @@ function eventNode(ev) {
   return node;
 }
 
-// "♪ Spotify · YouTube" for music: search for the artist (title up to ':', ' + ', ' w/ ', ' ft.', ' - ' …)
-const LISTEN_CATS = new Set(["music", "club", "jazz"]);
-const SERIES_WORDS = /\b(night|nights|nacht|thursdays?|fridays?|sundays?|mondays?|series|serie|presents|invites|sessions?|sessie|edition|editie|special|festival|lunchconcert|concert|blues in|jazz in|live at|showcase|release)\b/i;
-function artistQuery(ev) {
-  let t = ev.title.replace(/\s*[\[(].*?[\])]\s*/g, " ").replace(/^(uitverkocht|sold out|nieuw|extra show|verplaatst)\s*[:!-]\s*/i, "");
-  // 'Jazz Thursdays w/ Amsterdam Jazz Trio' → the act after w/; 'Blues In Oost : Julian Sas & …' → after ':'
-  const w = t.split(/\s+(?:w\/|with|met|ft\.?|feat\.?|featuring)\s+/i);
-  if (w.length > 1 && SERIES_WORDS.test(w[0])) t = w[1];
-  const pr = t.split(/\s+(?:presents|presenteert|invites|pres\.)\s+/i);   // 'Contrarium presents DVS1' → DVS1
-  if (pr.length > 1 && pr[1].trim()) t = pr[1];
-  const c = t.split(/\s*:\s+|\s+:\s*/);
-  if (c.length > 1 && SERIES_WORDS.test(c[0])) t = c[1];
-  t = t.split(/\s*(?::|\+|\||•|–|—| - | w\/ | with | ft\.? | feat\.? | featuring | presents | invites | & friends| live\b| tour\b)\s*/i)[0];
-  // 'Iván Fischer leidt Stravinsky…' → 'Iván Fischer'
-  t = t.split(/\s+(?:leidt|speelt|spelen|zingt|zingen|plays|play|performs|brengt|viert|celebrates)\s+/i)[0].trim();
-  if (/^((mon|tues|wednes|thurs|fri|satur|sun)day\s+)?(jam|jam ?sess?ion|jamsessie|open mic|open podium|lunchconcert|dj'?s?)$/i.test(t)) return "";
-  return t.length >= 2 && t.length <= 50 ? t : "";
-}
-function addListenLinks(box, ev) {
+// "Deel via WhatsApp": just the event link, no pre-written message
+function addShareLink(box, ev) {
   if (!box) return;
   box.replaceChildren();
-  const q = LISTEN_CATS.has(ev.category) && (!ev.kind || ev.kind === "event") ? artistQuery(ev) : "";
-  box.hidden = !q;
-  if (!q) return;
-  const mk = (label, href, cls) => {
-    const a = document.createElement("a");
-    a.href = href; a.target = "_blank"; a.rel = "noopener"; a.className = cls; a.textContent = label;
-    a.title = `Zoek “${q}”`;
-    return a;
-  };
-  box.append(mk("♪ Spotify", "https://open.spotify.com/search/" + encodeURIComponent(q), "listen spotify"),
-             mk("▶ YouTube", "https://www.youtube.com/results?search_query=" + encodeURIComponent(q), "listen yt"));
+  box.hidden = !ev.url;
+  if (!ev.url) return;
+  const a = document.createElement("a");
+  a.href = "https://wa.me/?text=" + encodeURIComponent(ev.url);
+  a.target = "_blank"; a.rel = "noopener"; a.className = "share-wa";
+  a.textContent = "Deel via WhatsApp";
+  a.setAttribute("aria-label", `Deel “${ev.title}” via WhatsApp`);
+  box.append(a);
 }
 
 function seriesCard(ev, text, label) {
@@ -293,7 +283,7 @@ function renderList() {
   const days = new Map();
   const saved = state.view === "saved";
   for (const ev of state.events) {
-    if (saved ? !state.favEvents.has(ev.id) : (ev.kind !== "event" && ev.kind !== undefined || !matches(ev))) continue;
+    if (saved ? !state.favEvents.has(ev.id) || isOver(ev) : (ev.kind !== "event" && ev.kind !== undefined || !matches(ev))) continue;
     if ((ev.kind === "series" ? (ev._endDay || ev._day) : ev._day) < todayKey()) continue;   // the list starts today
     if (!days.has(ev._day)) days.set(ev._day, []);
     days.get(ev._day).push(ev);

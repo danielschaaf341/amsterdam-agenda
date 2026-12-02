@@ -127,8 +127,7 @@ main { padding: 0 16px 24px; max-width: 900px; margin: 0 auto; }
 .ev-links[hidden] { display: none; }
 .ev-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
 .ev-links a:hover { color: var(--text); text-decoration: underline; }
-.ev-links a.spotify:hover { color: #1db954; }
-html[data-design="compact"] .ev-links { display: none; }
+.ev-links a.share-wa:hover { color: #1fa855; }
 .star {
   border: 0; background: none; font-size: 1.35rem; line-height: 1; width: 36px; height: 36px;
   color: var(--muted); border-radius: 50%;

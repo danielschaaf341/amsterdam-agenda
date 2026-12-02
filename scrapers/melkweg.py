@@ -3,7 +3,9 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+import sys
+from datetime import date, datetime, timedelta
+from pathlib import Path
 
 from .base import Event, clean, guess_category, make_id, parse_iso
 
@@ -22,7 +24,15 @@ PROFILE_CATEGORY = {
 URLS = (HOMEPAGE, "https://www.melkweg.nl/en/agenda/", "https://melkweg.nl/nl/agenda/")
 
 
-def fetch(client, today: date) -> str:
+# Fallback for GitHub Actions: the daily Claude task (which Melkweg does not block) saves a trimmed copy
+# of the agenda here with `python -m scrapers.melkweg --snapshot`; used when it is at most 3 days old.
+SNAPSHOT = Path(__file__).resolve().parent.parent / "snapshots" / "melkweg.json"
+SNAPSHOT_MAX_AGE = timedelta(days=3)
+KEEP = ("name", "startTime", "startDate", "endDate", "isPrivateEvent", "profile", "tags", "isCancelled",
+        "isMovedToNewDate", "isSoldOut", "isMultiDayEvent", "artists", "url")
+
+
+def _live(client) -> str:
     sizes = []
     for url in URLS:
         html = client.get_text(url)
@@ -30,6 +40,42 @@ def fetch(client, today: date) -> str:
             return html
         sizes.append(f"{url} → {len(html)} bytes")
     raise ValueError("no __NEXT_DATA__ on any Melkweg agenda URL: " + "; ".join(sizes))
+
+
+def _wrap(events: list[dict]) -> str:
+    data = {"props": {"pageProps": {"pageData": {"attributes": {"content": [
+        {"attributes": {"initialEvents": events}}]}}}}}
+    return '<script id="__NEXT_DATA__" type="application/json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
+
+def fetch(client, today: date) -> str:
+    try:
+        return _live(client)
+    except Exception as exc:
+        if SNAPSHOT.exists():
+            snap = json.loads(SNAPSHOT.read_text())
+            age = datetime.now() - datetime.fromisoformat(snap["fetched"])
+            if age <= SNAPSHOT_MAX_AGE and snap.get("events"):
+                return _wrap(snap["events"])
+        raise exc
+
+
+def snapshot(client, today: date) -> int:
+    """Save the upcoming agenda (trimmed to the fields parse() uses) to SNAPSHOT; returns the count."""
+    events = []
+    for item in _initial_events(_live(client)):
+        a = item["attributes"]
+        if (a.get("endDate") or a.get("startDate") or "")[:10] < today.isoformat():
+            continue
+        images = (a.get("media") or {}).get("featuredImage") or []
+        slim = {k: a[k] for k in KEEP if k in a}
+        if images:
+            slim["media"] = {"featuredImage": [{"filename": images[0]["filename"]}]}
+        events.append({"id": item["id"], "attributes": slim})
+    SNAPSHOT.parent.mkdir(exist_ok=True)
+    SNAPSHOT.write_text(json.dumps({"fetched": datetime.now().isoformat(timespec="seconds"), "events": events},
+                                   ensure_ascii=False, separators=(",", ":")) + "\n")
+    return len(events)
 
 
 def _initial_events(html: str) -> list[dict]:
@@ -87,3 +133,12 @@ def parse(raw: str, today: date) -> list[Event]:
             kind="series" if multi_day else "event",
         ))
     return out
+
+
+if __name__ == "__main__" and "--snapshot" in sys.argv:
+    from scrapers.http import Client  # noqa: E402
+    c = Client(use_cache=False)
+    try:
+        print(f"Melkweg snapshot: {snapshot(c, date.today())} events → {SNAPSHOT}")
+    finally:
+        c.close()
