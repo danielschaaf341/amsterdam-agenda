@@ -270,6 +270,7 @@ function renderList() {
   const days = new Map();
   for (const ev of state.events) {
     if (ev.kind !== "event" && ev.kind !== undefined || !matches(ev)) continue;
+    if (ev._day < todayKey()) continue;   // the list starts today (data can be from yesterday morning)
     if (!days.has(ev._day)) days.set(ev._day, []);
     days.get(ev._day).push(ev);
   }
@@ -386,7 +387,7 @@ function renderVenues() {
   }
   const hidden = names.filter((n) => state.hiddenVenues.has(n)).length;
   const btn = $("#venue-btn");
-  btn.textContent = hidden ? `Locaties (${names.length - hidden}/${names.length})` : "Locaties";
+  btn.textContent = hidden ? `${names.length - hidden} van ${names.length} plekken ›` : `Alle ${names.length} plekken ›`;
   btn.classList.toggle("active", hidden > 0);
 }
 
@@ -406,7 +407,7 @@ function renderCats() {
 }
 
 function render() {
-  document.querySelectorAll(".view-toggle button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === state.view)));
+  document.querySelectorAll(".tabbar button[data-view]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === state.view)));
   document.documentElement.dataset.view = state.view;
   document.querySelectorAll("#quick button").forEach((b) => b.classList.toggle("on", b.dataset.quick === activeQuick()));
   document.querySelectorAll(".club-mode button[data-club]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.club === state.clubMode)));
@@ -415,9 +416,53 @@ function render() {
   $("#week").hidden = state.view !== "week";
   $("#map-view").hidden = state.view !== "map";
   syncURL();
+  renderChrome();
   if (state.view === "map") { renderMapView(); return; }
   renderSeries();
   if (state.view === "list") renderList(); else renderWeek();
+}
+
+// ---------------------------------------------------------------- header title, tab bar, filter badge
+const PERIOD_TITLE = { all: "Agenda", today: "Vandaag", weekend: "Dit weekend", week: "Deze week", fav: "Bewaard" };
+function activeFilterCount() {
+  return state.cats.size + (state.clubMode !== "on" ? 1 : 0) + (state.freeOnly ? 1 : 0) + (state.hiddenVenues.size ? 1 : 0);
+}
+function visibleCount() {
+  return state.events.filter((ev) => (!ev.kind || ev.kind === "event") && matches(ev)).length;
+}
+function renderChrome() {
+  const h1 = state.view === "map" ? (state.quick === "fav" ? "Bewaard" : "Kaart")
+    : state.view === "week" ? (state.quick === "fav" ? "Bewaard · week" : "Week")
+    : PERIOD_TITLE[state.quick] || "Agenda";
+  $("#top-h1").textContent = h1;
+  $("#top-sub").textContent = fmtDay.format(keyToDate(todayKey()));
+  $("#fav-tab").setAttribute("aria-pressed", String(state.quick === "fav"));
+  const n = activeFilterCount();
+  const badge = $("#filter-badge");
+  badge.hidden = !n; badge.textContent = n;
+  // one quiet line under the title with the active filters, each removable
+  const box = $("#active-filters");
+  box.replaceChildren();
+  const pill = (label, onClear) => {
+    const b = document.createElement("button"); b.className = "af"; b.textContent = label + " ×";
+    b.addEventListener("click", () => { onClear(); render(); }); box.append(b);
+  };
+  for (const c of state.cats) pill(CATS[c] || c, () => { state.cats.delete(c); store.set("cats", [...state.cats]); renderCats(); });
+  if (state.clubMode !== "on") pill(state.clubMode === "only" ? "Alleen clubs" : "Zonder clubs", () => { state.clubMode = "on"; store.set("clubMode", "on"); });
+  if (state.freeOnly) pill("€0 gratis", () => { state.freeOnly = false; store.set("freeOnly", false); });
+  if (state.hiddenVenues.size) pill("Plekken", () => { state.hiddenVenues.clear(); store.set("hiddenVenues", []); renderVenues(); });
+  if (state.search) pill(`“${state.search}”`, () => { state.search = ""; $("#search").value = ""; });
+  box.hidden = !box.childElementCount;
+  const done = $("#fs-done");
+  if (state.view === "map") done.textContent = "Toon op de kaart";
+  else { const c = visibleCount(); done.textContent = `Toon ${c} event${c === 1 ? "" : "s"}`; }
+}
+
+function openSheet(open) {
+  $("#filter-sheet").hidden = !open;
+  $("#sheet-backdrop").hidden = !open;
+  $("#filter-tab").setAttribute("aria-expanded", String(open));
+  document.documentElement.classList.toggle("sheet-open", open);
 }
 
 // which period chip is lit: on the map the chips drive the map's day/range
@@ -507,10 +552,33 @@ function toggleFavEvent(id) {
 }
 
 function bind() {
-  document.querySelector(".view-toggle").addEventListener("click", (e) => {
-    const v = e.target.closest("button")?.dataset.view;
+  document.querySelector(".tabbar").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.id === "filter-tab") { openSheet($("#filter-sheet").hidden); return; }
+    if (b.id === "fav-tab") { state.quick = state.quick === "fav" ? "all" : "fav"; render(); window.scrollTo({ top: 0 }); return; }
+    const v = b.dataset.view;
     if (!v) return;
-    state.view = v; store.set("view", v); render();
+    if (v === state.view) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+    state.view = v; store.set("view", v); render(); window.scrollTo({ top: 0 });
+  });
+  $("#sheet-backdrop").addEventListener("click", () => openSheet(false));
+  $("#fs-done").addEventListener("click", () => { openSheet(false); window.scrollTo({ top: 0 }); });
+  $("#fs-reset").addEventListener("click", () => {
+    state.cats.clear(); state.clubMode = "on"; state.freeOnly = false; state.hiddenVenues.clear();
+    if (state.quick !== "fav") state.quick = "all";
+    state.mapRange = "day";
+    store.set("cats", []); store.set("clubMode", "on"); store.set("freeOnly", false); store.set("hiddenVenues", []);
+    renderCats(); renderVenues(); render();
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") openSheet(false); });
+  $("#search-btn").addEventListener("click", () => {
+    const row = $("#search-row"); row.hidden = !row.hidden;
+    $("#search-btn").setAttribute("aria-expanded", String(!row.hidden));
+    if (!row.hidden) $("#search").focus();
+  });
+  $("#search-close").addEventListener("click", () => {
+    $("#search-row").hidden = true; $("#search-btn").setAttribute("aria-expanded", "false"); $("#search").blur();
   });
   $("#quick").addEventListener("click", (e) => {
     const q = e.target.closest("button")?.dataset.quick;
@@ -526,11 +594,6 @@ function bind() {
     state.quick = state.quick === q ? "all" : q;
     if (state.view === "week") state.weekOffset = 0;
     render();
-  });
-  $("#design-btn").addEventListener("click", () => {
-    const panel = $("#design-panel");
-    panel.hidden = !panel.hidden;
-    $("#design-btn").setAttribute("aria-expanded", String(!panel.hidden));
   });
   document.querySelector(".design-pick").addEventListener("click", (e) => {
     const d = e.target.closest("button")?.dataset.design;

@@ -134,7 +134,11 @@ Validation (`Event.validate`) runs in run.py; invalid events are dropped with a 
 "Loopt nu" (kind=series) and "Vaste prik" (kind=weekly) are collapsed by default (state remembered). "Vaste prik" is a list grouped per weekday (Maandag…Zondag, items repeated on
 each day they run, sorted by time; open/closed remembered). Days/time are parsed from the subtitle
 "Elke wo, do 12:00 · …" – keep that format in scrapers and recurring.json.
-Design variants (standaard/poster/compact/beeld) via the "Aa" button in the header (`?design=`, remembered).
+**Layout (user choice Dec 2026, "option C")**: slim header (date + title that names the current view/period,
+🔍 opens the search row, removable pills for active filters), **bottom tab bar** Lijst · Week · Kaart · Bewaard (★
+filter) · Filters (badge = number of active filters; floating pill ≥ 900 px), and a **filter sheet** with Wanneer,
+Wat, Clubavonden, Prijs, Plekken, Weergave and a live "Toon N events" button. Design: **beeld** (default) or
+**compact** only (`?design=`, remembered). The list starts today (past days of yesterday's data are hidden).
 Quick periods, categories, venues (+ ★ favourites), search, a **"€0 Gratis" toggle** (combines with
 everything, remembered) and a **club switch** (Aan / Alleen / Uit,
 stored in localStorage). `guess_category` only says "club" for real club words (clubnacht, DJ, techno…),

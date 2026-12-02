@@ -22,48 +22,19 @@
 <body>
 <header class="top">
   <div class="top-row">
-    <h1>Amsterdam Agenda</h1>
-    <div class="top-actions">
-    <button id="design-btn" class="design-btn" aria-expanded="false" aria-controls="design-panel" title="Weergave kiezen" aria-label="Weergave kiezen">Aa</button>
-    <div class="view-toggle" role="tablist" aria-label="Lijst, week of kaart">
-      <button role="tab" data-view="list" aria-selected="true">Lijst</button>
-      <button role="tab" data-view="week" aria-selected="false">Week</button>
-      <button role="tab" data-view="map" aria-selected="false">Kaart</button>
+    <div class="top-title">
+      <small id="top-sub">Amsterdam Agenda</small>
+      <h1 id="top-h1">Agenda</h1>
     </div>
-    </div>
+    <button id="search-btn" class="icon-btn" aria-label="Zoeken" aria-expanded="false" aria-controls="search-row">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
   </div>
-  <div id="design-panel" class="design-pick" hidden role="radiogroup" aria-label="Weergave">
-    <span>Weergave:</span>
-    <button role="radio" data-design="beeld">Beeld</button>
-    <button role="radio" data-design="compact">Compact</button>
+  <div id="search-row" class="search-row" hidden>
+    <input id="search" type="search" placeholder="Zoek artiest, titel, plek…" autocomplete="off" enterkeyhint="search">
+    <button id="search-close" class="search-close" aria-label="Zoeken sluiten">Klaar</button>
   </div>
-  <div class="chips" id="quick" aria-label="Periode">
-    <button data-quick="all" class="on">Alles</button>
-    <button data-quick="today">Vandaag</button>
-    <button data-quick="weekend">Dit weekend</button>
-    <button data-quick="week">Deze week</button>
-    <button data-quick="fav">★ Favorieten</button>
-  </div>
-  <div class="chips" id="cats" aria-label="Categorie"></div>
-  <div class="club-mode" role="radiogroup" aria-label="Clubavonden">
-    <span>Clubs:</span>
-    <button role="radio" data-club="on">Aan</button>
-    <button role="radio" data-club="only">Alleen</button>
-    <button role="radio" data-club="off">Uit</button>
-    <button id="free-btn" class="free-btn" aria-pressed="false" title="Alleen gratis of op donatie">€0 Gratis</button>
-  </div>
-  <div class="filter-row">
-    <input id="search" type="search" placeholder="Zoek artiest, titel…" autocomplete="off" enterkeyhint="search">
-    <button id="venue-btn" class="venue-btn" aria-expanded="false" aria-controls="venue-panel">Locaties</button>
-  </div>
-  <div id="venue-panel" class="venue-panel" hidden>
-    <div class="venue-actions">
-      <button data-venues="all">Alles</button>
-      <button data-venues="none">Niets</button>
-      <button data-venues="fav">Alleen ★</button>
-    </div>
-    <ul id="venue-list"></ul>
-  </div>
+  <div id="active-filters" class="active-filters" hidden></div>
 </header>
 
 <main>
@@ -113,6 +84,56 @@
     </aside>
   </section>
 </main>
+
+
+<nav class="tabbar" aria-label="Weergave">
+  <button data-view="list" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Lijst</span></button>
+  <button data-view="week" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Week</span></button>
+  <button data-view="map" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Kaart</span></button>
+  <button id="fav-tab" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/></svg><span>Bewaard</span></button>
+  <button id="filter-tab" aria-expanded="false" aria-controls="filter-sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Filters</span><b id="filter-badge" class="badge" hidden></b></button>
+</nav>
+
+<div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+<section id="filter-sheet" class="filter-sheet" hidden aria-label="Filters">
+  <div class="fs-grab" aria-hidden="true"></div>
+  <div class="fs-head"><h2>Filters</h2><button id="fs-reset" class="fs-link">Wis alles</button></div>
+  <div class="fs-body">
+    <h3>Wanneer</h3>
+    <div class="chips wrap" id="quick" aria-label="Periode">
+      <button data-quick="all" class="on">Alles</button>
+      <button data-quick="today">Vandaag</button>
+      <button data-quick="weekend">Dit weekend</button>
+      <button data-quick="week">Deze week</button>
+    </div>
+    <h3>Wat</h3>
+    <div class="chips wrap" id="cats" aria-label="Categorie"></div>
+    <h3>Clubavonden</h3>
+    <div class="club-mode" role="radiogroup" aria-label="Clubavonden">
+      <button role="radio" data-club="on">Aan</button>
+      <button role="radio" data-club="only">Alleen</button>
+      <button role="radio" data-club="off">Uit</button>
+    </div>
+    <h3>Prijs</h3>
+    <div class="club-mode"><button id="free-btn" class="free-btn" aria-pressed="false" title="Alleen gratis of op donatie">€0 Alleen gratis</button></div>
+    <h3>Plekken</h3>
+    <button id="venue-btn" class="venue-btn" aria-expanded="false" aria-controls="venue-panel">Alle plekken</button>
+    <div id="venue-panel" class="venue-panel" hidden>
+      <div class="venue-actions">
+        <button data-venues="all">Alles</button>
+        <button data-venues="none">Niets</button>
+        <button data-venues="fav">Alleen ★</button>
+      </div>
+      <ul id="venue-list"></ul>
+    </div>
+    <h3>Weergave</h3>
+    <div id="design-panel" class="design-pick" role="radiogroup" aria-label="Weergave">
+      <button role="radio" data-design="beeld">Beeld</button>
+      <button role="radio" data-design="compact">Compact</button>
+    </div>
+  </div>
+  <button id="fs-done" class="fs-done">Toon events</button>
+</section>
 
 <footer class="foot">
   <p><a id="ics-link" href="events.ics">📅 Abonneer in je agenda (iCal)</a></p>
