@@ -168,6 +168,8 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
 
 ## App, share link, dedupe, notifications
 
+- **Not indexed** (user wish Dec 2026): `<meta name="robots" content="noindex, nofollow">` in index.html
+  (a robots.txt would not work: Pages serves the site under /amsterdam-agenda/, not the domain root).
 - **Installable app (PWA)**: `site/manifest.webmanifest`, `site/icons/`, `site/sw.js` (network-first for
   same-origin files, cached copy offline; map tiles/fonts are not cached by us). Footer shows install tips
   (+ an install button where the browser fires `beforeinstallprompt`). Bump `CACHE` in sw.js only when the
