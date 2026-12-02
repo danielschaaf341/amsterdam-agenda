@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:14:08+01:00",
+ "generated": "2026-12-02T23:27:50+01:00",
  "window_days": 42,
  "count": 1321,
  "events": [
@@ -15789,20 +15789,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "concertgebouw-73277d9e4200",
-   "title": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam Academie (6+)",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-30T12:30:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-academie-6",
-   "category": "music",
-   "status": "normal",
-   "price": "gratis",
-   "kind": "event",
-   "free": true,
-   "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
    "id": "westergas-0ace604868d0",
    "title": "De Kersthaas (4+)",
    "venue": "Westergas",
@@ -16013,18 +15999,6 @@
    "image": "https://img.dekleinekomedie.nl/udyUTZE3xWnqPHfWiUbGihxFsLoPFUAYW1uHoOmqWD0/c:5435:3071:nowe:0:2097/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI5N19vcmlnLmpwZw",
    "kind": "event",
    "source": "kleinekomedie",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "concertgebouw-2ca745526aa7",
-   "title": "Nieuwjaarsconcert 2027 De Generale - Nederlands Blazers Ensemble",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-31T15:00:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/46294330-nieuwjaarsconcert-2027-de-generale---nederlands-blazers-ensemble",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "concertgebouw",
    "added": "2026-12-02"
   },
   {
