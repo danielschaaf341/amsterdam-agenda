@@ -271,7 +271,7 @@ def main(argv=None) -> int:
          "events": [e.to_dict() for e in events]}, ensure_ascii=False, indent=1), encoding="utf-8")
     unmapped = unmapped_venues(events)
     if unmapped:
-        log.warning("venues without coordinates (add to venues.json): %s", ", ".join(unmapped))
+        log.warning("venues without coordinates (add to venues.json): %s", " | ".join(unmapped))
     status_path.write_text(json.dumps({"generated": generated, "venues": status, "unmapped_venues": unmapped},
                                       ensure_ascii=False, indent=1),
                            encoding="utf-8")

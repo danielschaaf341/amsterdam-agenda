@@ -777,7 +777,7 @@
   "Elsa's Cafe": "Elsa's Café",
   "Het Badhuistheater": "Mike's Badhuistheater",
   "De Boule de Boule": "De Boule De Boule",
-  "Tolhuis": "Tolhuistuin"
+  "Tolhuis, t.o. pont van Amsterdam Noord": "Tolhuistuin"
  },
  "not_on_map": {
   "ADM Noord – 't Groene Veld": "adres onbekend",
@@ -793,7 +793,6 @@
   "WG-terrein": "adres onbekend",
   "Woonruimte Coöperatief": "adres onbekend",
   "Contra Amsterdam": "adres onbekend (zelfde als Contra)",
-  "SpareKey": "adres onbekend",
-  "t.o. pont van Amsterdam Noord": "vage plek ('tegenover de pont'); geen adres"
+  "SpareKey": "adres onbekend"
  }
 }
