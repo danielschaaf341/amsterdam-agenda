@@ -3,13 +3,9 @@
  "accounts": [
   {
    "venue": "De Sering",
-   "username": null,
+   "username": "de_sering",
    "why": "site behind Cloudflare; only the community kitchen is in recurring.json",
-   "candidates": [
-    "desering",
-    "de_sering",
-    "deseringamsterdam"
-   ]
+   "source": "Graph API (name confirmed)"
   },
   {
    "venue": "Café 40",
@@ -31,13 +27,9 @@
   },
   {
    "venue": "Spui25",
-   "username": null,
+   "username": "spui25",
    "why": "site behind Cloudflare",
-   "candidates": [
-    "spui25",
-    "spui_25",
-    "spui25amsterdam"
-   ]
+   "source": "Graph API (name confirmed)"
   },
   {
    "venue": "LAB111",
@@ -47,13 +39,9 @@
   },
   {
    "venue": "Kriterion",
-   "username": null,
+   "username": "kriterionamsterdam",
    "why": "site behind Cloudflare; only Sneak Preview + late-night come in via Filmvandaag",
-   "candidates": [
-    "kriterion",
-    "kriterionamsterdam",
-    "filmtheaterkriterion"
-   ]
+   "source": "Graph API (name confirmed)"
   },
   {
    "venue": "Bitterzoet",

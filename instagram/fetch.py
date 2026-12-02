@@ -72,7 +72,7 @@ def main(inbox: Path) -> int:
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     session = requests.Session()
     session.headers["User-Agent"] = "AmsterdamAgendaBot/1.0 (personal event calendar; daily run)"
-    new, failed = 0, []
+    new, failed, rate_limited = 0, [], False
     for acc in accounts:
         tries = [acc["username"]] if acc.get("username") else list(acc.get("candidates") or [])
         posts, user = None, None
@@ -85,7 +85,14 @@ def main(inbox: Path) -> int:
                 break
             except Exception as exc:  # one account failing must not stop the rest
                 print(f"FAILED {cand}: {exc}")
+                if "(#4)" in str(exc) or "(#17)" in str(exc) or "(#32)" in str(exc):
+                    rate_limited = True   # Meta's hourly app limit: stop, the next run continues
+                    break
                 time.sleep(0.5)
+        if rate_limited:
+            print("STOP: Meta request limit reached; the remaining accounts are fetched next run")
+            failed.append(acc.get("username") or acc["venue"])
+            break
         if posts is None:
             failed.append(acc.get("username") or acc["venue"])
             continue
