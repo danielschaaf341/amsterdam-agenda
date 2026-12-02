@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T20:00:50+01:00",
+ "generated": "2026-12-02T20:14:37+01:00",
  "window_days": 42,
- "count": 1329,
+ "count": 1326,
  "events": [
   {
    "id": "eye-1633828",
@@ -243,19 +243,6 @@
    "kind": "weekly",
    "free": true,
    "subtitle": "Elke wo 15:00",
-   "source": "joesgarage",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "joesgarage-69ab2f6138a2",
-   "title": "Arab Spring class",
-   "venue": "Joe's Garage",
-   "start": "2026-12-02T16:00:00+01:00",
-   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-02/arab-spring-class",
-   "category": "other",
-   "end": "2026-12-02T18:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
    "source": "joesgarage",
    "added": "2026-12-02"
   },
@@ -654,21 +641,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "kleinekomedie-3434-202612022015",
-   "title": "Bob Koomen",
-   "venue": "De Kleine Komedie",
-   "start": "2026-12-02T20:15:00+01:00",
-   "url": "https://www.dekleinekomedie.nl/agenda/bob-koomen-xn98",
-   "category": "theatre",
-   "status": "normal",
-   "price": "€ 11,25–€ 26,00",
-   "image": "https://img.dekleinekomedie.nl/nOF8MSana9HmsqyJx4vr-IPGksaDUdibeDUUAbZgIVQ/c:9083:5135:nowe:0:745/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIyOF9vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Peer - première",
-   "source": "kleinekomedie",
-   "added": "2026-12-02"
-  },
-  {
    "id": "concertgebouw-526c04dcf8e6",
    "title": "Cellist Isaac Lottman speelt Ravel en Poulenc",
    "venue": "Het Concertgebouw",
@@ -690,21 +662,6 @@
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "muziekgebouw-15459-202612022015",
-   "title": "Monteverdi’s madrigalen",
-   "venue": "Muziekgebouw aan 't IJ",
-   "start": "2026-12-02T20:15:00+01:00",
-   "url": "https://www.muziekgebouw.nl/nl/agenda/monteverdi-s-madrigalen-tmz7",
-   "category": "music",
-   "status": "normal",
-   "price": "€ 12,50–€ 49,00",
-   "image": "https://img.muziekgebouw.nl/_qPtRzgOcOCeek5I6PaEtQdVW0er1_p-c79jA9UED7k/c:3402:1922:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDYyMl9vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Concerto Italiano + college Saskia Törnqvist",
-   "source": "muziekgebouw",
    "added": "2026-12-02"
   },
   {
@@ -12869,7 +12826,7 @@
    "start": "2026-12-20T11:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/37899487-kerst-met-the-choir-of-st-johns-college-cambridge",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
