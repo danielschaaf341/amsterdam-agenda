@@ -2,7 +2,7 @@
 
 Personal site that collects events from favourite Amsterdam venues into one calendar.
 Python scrapers → `data/events.json` (+ `status.json`, `events.ics`) → static Dutch site in `site/`
-→ GitHub Pages, refreshed weekly by `.github/workflows/update.yml` (Monday 06:00 Europe/Amsterdam).
+→ GitHub Pages, refreshed **daily** by `.github/workflows/update.yml` (~06:00 Europe/Amsterdam; user wish Dec 2026).
 
 ## Layout
 
@@ -83,12 +83,13 @@ Validation (`Event.validate`) runs in run.py; invalid events are dropped with a 
   never scraping services, fake logins or browser tricks. For small clubs, look for a ticket shop with a feed first:
   `<name>.weticket.io` exposes `api.weticket.io/storefront/organizations/<uuid>/events.xml`;
   `<name>.stager.co/shop/<name>` has schema.org Event JSON-LD; WordPress "The Events Calendar" sites
-  have `?post_type=tribe_events&ical=1`. Ticketswap is resale – not used as a source.
+  have `?post_type=tribe_events&ical=1`. Ticketswap is resale and answers bots with 403 (checked Dec 2026) – not used.
 - **Never bypass bot protection** (Cloudflare Turnstile, "One moment, please…" pages, stealth tricks,
   UA spoofing to dodge blocks). The client raises `BlockedError` on such pages. A plain headless
   browser that passes a JS check (BunnyCDN `/csq/`) is fine. If a site blocks us: set `ENABLED = False`
   + `DISABLED_REASON`, document it in RECON.md and tell the user (Kriterion → Filmvandaag; LAB111 off).
-- Be polite: use `Client` (identifying UA, delay, cache); keep request counts low; weekly run.
+- Be polite: use `Client` (identifying UA, delay, cache); keep request counts low (~230 per daily run,
+  a handful per site). The Instagram browser task stays weekly.
 - One scraper failing must never break the run – just raise; run.py logs it into status.json and keeps
   that source's events from the previous run (footer shows "(oud)"). Empty responses are retried twice (10 s, 30 s); the workflow rebases + retries its data push so the fallback data is never lost.
 
@@ -184,7 +185,7 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
 - jazzin's De Richel data was wrong (invented café nights, duplicate titles) → `richel.py` (WP REST
   `evenementen` + detail pages for time/price); De Richel is in `jazzin.OWN_SCRAPER_VENUES`.
 - Melkweg serves GitHub Actions an empty 200 page now and then → `melkweg.URLS` tries /en/ and no-www too.
-- Workflow guard: GitHub starts Monday's cron hours late; scheduled runs proceed unless data/events.json was
+- Workflow guard: GitHub starts cron jobs hours late; scheduled runs proceed unless data/events.json was
   already generated today (Amsterdam). Quote step names that contain a colon (YAML!).
 - Radar descriptions: only clear phrases count as free ("donation", "free entry"); "collecting
   DONATIONS for …" (plural, a donation drive) does not.

@@ -21,7 +21,7 @@ log = logging.getLogger("http")
 
 USER_AGENT = os.environ.get(
     "AGENDA_USER_AGENT",
-    "AmsterdamAgendaBot/1.0 (personal event calendar; polite: 1 req/1.5s, weekly run)",
+    "AmsterdamAgendaBot/1.0 (personal event calendar; polite: 1 req/1.5s per site, daily run)",
 )
 # Browser-like UA for Playwright pages, still carrying our bot identifier.
 BROWSER_UA = (

@@ -2,11 +2,11 @@ name: Update agenda
 
 on:
   schedule:
-    # Monday ~06:00 Europe/Amsterdam (04:00 UTC in summer, 05:00 in winter); the guard step makes sure
-    # only the first run that actually starts on a Monday refreshes the data. 07:00 UTC is a fallback.
-    - cron: "0 4 * * 1"
-    - cron: "0 5 * * 1"
-    - cron: "0 7 * * 1"
+    # Every day ~06:00 Europe/Amsterdam (04:00 UTC in summer, 05:00 in winter); the guard step makes sure
+    # only the first run that actually starts on a day refreshes the data. 07:00 UTC is a fallback.
+    - cron: "0 4 * * *"
+    - cron: "0 5 * * *"
+    - cron: "0 7 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -34,7 +34,7 @@ jobs:
       # instead of "only at 06:00" the guard asks: has the data already been refreshed today (Amsterdam)?
       - uses: actions/checkout@v4
 
-      - name: "Guard (scheduled runs: once per Monday)"
+      - name: "Guard (scheduled runs: once per day)"
         id: guard
         run: |
           today=$(TZ=Europe/Amsterdam date +%Y-%m-%d)

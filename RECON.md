@@ -92,6 +92,7 @@ Recon date: 2026-11-23. Build status updated after phase 2–4 (see "Status" col
 | De Nieuwe Liefde | – | WordPress, only ~2 upcoming events | ⏸ not worth a scraper (Dec 2026) |
 | Taste Before You Waste | – | Wix site, no agenda feed | ⛔ |
 | I amsterdam (agenda) | – | Next.js payload with Amsterdam Marketing events per venue page; robots.txt allows venue pages. Tried for Bitterzoet: only 5 concerts (same as Paradiso) → not used | ⏸ |
+| Ticketswap (Bitterzoet location page) | – | 403 for automated requests (deliberate block) | ⛔ not used |
 | Stager shops of Bitterzoet, Kriterion, Doka, De Duivel, Toomler, … | – | shop slug unknown (`/shop/<name>` and `/shop/default` empty) | ⛔ |
 | Instagram accounts (`instagram/accounts.json`) | `instagram` | official Graph API Business Discovery (user's token, GitHub secrets IG_TOKEN/IG_USER_ID) → inbox branch → weekly Claude task reads posters → `instagram/events.json` | ⏳ waiting for token |
 
