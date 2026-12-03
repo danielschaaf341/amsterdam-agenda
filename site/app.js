@@ -307,7 +307,16 @@ function renderList() {
     n.className = "n"; n.textContent = evs.length;
     h.append(label, n);
     sec.append(h);
-    for (const ev of evs) sec.append(eventNode(ev));
+    let untimedShown = false;
+    for (const ev of evs) {
+      if (ev.all_day && !untimedShown && evs.some((e) => !e.all_day)) {
+        const sub = document.createElement("h3");
+        sub.className = "untimed"; sub.textContent = "Tijd nog onbekend";
+        sec.append(sub);
+        untimedShown = true;
+      }
+      sec.append(eventNode(ev));
+    }
     frag.append(sec);
     count += evs.length;
   }
@@ -754,7 +763,8 @@ async function load() {
     // fixed weekly items (Zaal 100 restaurant, Community Kitchen, voku's…) become one event per day they run,
     // so they show up in the day lists, the week, the map and under "Eten" (user wish Dec 2026)
     state.events = loaded.filter((ev) => ev.kind !== "weekly").concat(loaded.filter((ev) => ev.kind === "weekly").flatMap(expandWeekly))
-      .sort((a, b) => a._start - b._start);
+      // per day: timed events first, events without a known time at the end of that day
+      .sort((a, b) => a._day.localeCompare(b._day) || (a.all_day ? 1 : 0) - (b.all_day ? 1 : 0) || a._start - b._start);
     if (stRes.ok) renderStatus(await stRes.json(), data.generated);
   } catch (err) {
     $("#list").innerHTML = '<p class="empty">Kon de agenda niet laden.</p>';

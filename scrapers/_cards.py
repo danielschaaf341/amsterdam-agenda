@@ -9,7 +9,8 @@ fetch_cards() keeps only the card HTML (small fixtures); parse_cards() is pure.
 from __future__ import annotations
 
 import re
-from datetime import date, datetime, time
+from datetime import date, datetime, time, timedelta
+import html as _html
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -176,3 +177,42 @@ def parse_cards(raw: str, today: date, source: str, venue: str, *, title_sel: st
             price=price,
         ))
     return out
+
+
+# ---------------------------------------------------------------- times from detail pages
+def fetch_detail_times(client, events: list[Event], pattern: str | tuple, today: date, limit: int = 20) -> dict:
+    """For date-only events in the next 6 weeks, look on the event page for a time with a venue-specific
+    `pattern` (group 1 = start 'HH:MM', optional group 2 = end). Returns {url: [start, end|None]}; only the
+    matched strings are kept (small fixtures). Pages without a clear match are left alone – never guess."""
+    out: dict = {}
+    horizon = today + timedelta(weeks=6)
+    for e in events:
+        if not e.all_day or not e.url or e.url in out or len(out) >= limit or e.start.date() > horizon:
+            continue
+        try:
+            page = client.get_text(e.url)
+        except Exception:
+            out[e.url] = None
+            continue
+        text = _html.unescape(re.sub(r"<script.*?</script>|<style.*?</style>", " ", page, flags=re.S))
+        text = " ".join(re.sub(r"<[^>]+>", " ", text).split())
+        m = next((m for p in ((pattern,) if isinstance(pattern, str) else pattern)
+                  if (m := re.search(p, text, re.I))), None)
+        out[e.url] = [m.group(1), m.group(2) if m.lastindex and m.lastindex >= 2 else None] if m else None
+    return out
+
+
+def apply_detail_times(events: list[Event], times: dict) -> list[Event]:
+    for e in events:
+        hit = times.get(e.url) if e.all_day else None
+        if not hit:
+            continue
+        h, mi = map(int, hit[0].replace(".", ":").split(":"))
+        d = e.start.date()
+        e.start = local(datetime.combine(d, time(h, mi)))
+        e.all_day = False
+        if hit[1]:
+            eh, em = map(int, hit[1].replace(".", ":").split(":"))
+            end = local(datetime.combine(d, time(eh, em)))
+            e.end = end if end > e.start else end + timedelta(days=1)   # 23:00 – 05:00
+    return events

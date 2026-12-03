@@ -105,6 +105,8 @@ main { padding: 0 16px 24px; max-width: 900px; margin: 0 auto; }
   font-size: .95rem; margin: 0; padding: 14px 0 6px; display: flex; gap: 8px; align-items: baseline;
 }
 .day h2 .rel { color: var(--accent); }
+.day h3.untimed { grid-column: 1 / -1; margin: 10px 0 2px; font-size: .74rem; font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .06em; }
 .day h2 .n { color: var(--muted); font-weight: 400; font-size: .8rem; margin-left: auto; }
 
 .ev {
@@ -263,6 +265,8 @@ html[data-design="poster"] .day h2 {
   padding: 22px 0 8px; border-bottom: 3px solid var(--text); letter-spacing: -.02em;
 }
 html[data-design="poster"] .day h2 .rel { color: var(--accent); }
+.day h3.untimed { grid-column: 1 / -1; margin: 10px 0 2px; font-size: .74rem; font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .06em; }
 html[data-design="poster"] .ev {
   background: none; border-radius: 0; border-left: 0; border-bottom: 1px solid var(--line);
   grid-template-columns: 64px 1fr 36px; padding: 12px 0; margin: 0;
@@ -276,6 +280,8 @@ html[data-design="poster"] .series-card, html[data-design="poster"] .weekly { bo
 html[data-design="compact"] body { font-size: 15px; }
 html[data-design="compact"] .day h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; padding: 12px 0 4px; color: var(--muted); border-bottom: 1px solid var(--line); }
 html[data-design="compact"] .day h2 .rel { color: var(--accent); }
+.day h3.untimed { grid-column: 1 / -1; margin: 10px 0 2px; font-size: .74rem; font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .06em; }
 html[data-design="compact"] .ev {
   grid-template-columns: 44px 1fr 30px; background: none; border-radius: 0; border-left: 0;
   border-bottom: 1px solid var(--line); padding: 6px 0; margin: 0; align-items: center;

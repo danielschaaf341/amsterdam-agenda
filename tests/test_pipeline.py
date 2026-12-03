@@ -177,3 +177,44 @@ def test_jazzin_bare_number_price_gets_euro_sign():
     assert prices["jazzin-701294"] == "€ 25"          # fixture price is the bare number '25'
     assert prices["jazzin-2094537"] == "€ 17,50"      # '17.50'
     assert not any(p and p[0].isdigit() and p.replace(",", "").replace(".", "").isdigit() for p in prices.values())
+
+
+def test_detail_page_times_fill_date_only_cards():
+    """_cards.fetch_detail_times/apply_detail_times: a time on the event page replaces the 'no time' dash."""
+    from datetime import date as _d
+    from scrapers import _cards
+    from scrapers.base import Event, local
+    from datetime import datetime as _dt
+
+    def ev(url):
+        return Event(id="x-" + url, title="t", venue="Westergas", start=local(_dt(2026, 12, 5)), url=url,
+                     category="club", all_day=True)
+
+    pages = {"https://a": "<p>Tijd: 23:00 - 05:00</p>", "https://b": "<p>Open dagelijks</p>",
+             "https://c": "<b>19:00</b> Deuren open 20:00 Act 22:25 Verwacht einde"}
+
+    class FakeClient:
+        def get_text(self, url):
+            return pages[url]
+
+    from scrapers.westergas import DETAIL_TIME
+    events = [ev("https://a"), ev("https://b"), ev("https://c")]
+    times = _cards.fetch_detail_times(FakeClient(), events, DETAIL_TIME, _d(2026, 12, 3))
+    assert times == {"https://a": ["23:00", "05:00"], "https://b": None, "https://c": ["19:00", "22:25"]}
+    a, b, c = _cards.apply_detail_times(events, times)
+    assert (a.start.hour, a.end.day, a.end.hour, a.all_day) == (23, 6, 5, False)   # over midnight
+    assert b.all_day and b.start.hour == 0                                            # no guess
+    assert (c.start.hour, c.end.hour) == (19, 22)
+
+
+def test_lofi_times_from_weeztix_shop():
+    from datetime import date as _d
+    from scrapers import lofi
+    raw = {"events": [{"name": "Night", "startDate": "2026-12-04", "offers": {"url": "https://weeztix.shop/abc"}},
+                      {"name": "Other", "startDate": "2026-12-05", "offers": {"url": "https://weeztix.shop/zzz"}}],
+           "shops": {"https://weeztix.shop/abc": [{"name": "Night", "start": "2026-12-04T22:00:00+01:00",
+                                                     "end": "2026-12-05T06:00:00+01:00"}],
+                     "https://weeztix.shop/zzz": []}}
+    night, other = lofi.parse(raw, _d(2026, 12, 3))
+    assert (night.start.hour, night.end.hour, night.all_day) == (22, 6, False)
+    assert other.all_day

@@ -109,6 +109,20 @@ class Client:
         self._store(key, text)
         return text
 
+    def redirect_target(self, url: str, timeout=30) -> str:
+        """Where a short link (e.g. weeztix.shop/<code>) redirects to, without following it (cached)."""
+        key = json.dumps(["REDIRECT", url])
+        cached = self._cached(key)
+        if cached is not None:
+            return cached
+        self._wait(url)
+        log.info("HEAD-ish %s", url)
+        resp = self.session.get(url, allow_redirects=False, timeout=timeout)
+        self.requests_made += 1
+        target = resp.headers.get("location") or url
+        self._store(key, target)
+        return target
+
     def get_text(self, url: str, **kw) -> str:
         return self.request("GET", url, **kw)
 

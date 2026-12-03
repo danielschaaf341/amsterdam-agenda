@@ -18,7 +18,9 @@ scrapers/            one module per venue (+ shared helpers starting with "_")
                      links for '<org>.stager.co/shop/<shop>' first: full agenda with exact times
   _nuxt.py           evaluates Nuxt `window.__NUXT__` payloads with node (Rialto, ITA)
   _tribe.py          shared: WordPress 'The Events Calendar' iCal feeds (Comedy Café, Maloe Melo)
-  _cards.py          generic HTML 'cards' parser (date/time/price/status from card text; Orgelpark, Pllek, …)
+  _cards.py          generic HTML 'cards' parser (date/time/price/status from card text; Orgelpark, Pllek, …);
+                     fetch_detail_times/apply_detail_times: time from the event page for date-only cards
+                     (venue-specific regex, e.g. Westergas 'Tijd: 23:00 - 05:00', Mediamatic '3 Dec 2026 19:00 -21:00')
 recurring.json       hand-edited weekly items (food nights at places without an agenda, e.g. De Sering)
 overrides.json       per-event corrections (category/title/status/hide…) applied by run.py – see QA.md
 QA.md                daily quality-check procedure (scheduled Claude task)
@@ -143,6 +145,9 @@ only starred events from today on, filters don't apply; floating pill ≥ 900 px
 down to close on phones) with Wanneer, Wat, Clubavonden, Prijs, Plekken, Weergave and a live "Toon N events"
 button. All filter choices incl. Wanneer are remembered (localStorage). Design: **beeld** (default) or
 **compact** only (`?design=`, remembered). The list starts today (past days of yesterday's data are hidden).
+Per day, timed events come first; date-only events (all_day) follow under a small "Tijd nog onbekend" heading
+(user wish Dec 2026: they cluttered the top of each day). Better still: get the time from the source – many
+venue pages show it (see `_cards.fetch_detail_times`, Lofi via its Weeztix shop JSON).
 Quick periods, categories, venues (+ ★ favourites), search, a **"€0 Gratis" toggle** (combines with
 everything, remembered) and a **club switch** (Aan / Alleen / Uit,
 stored in localStorage). `guess_category` only says "club" for real club words (clubnacht, DJ, techno…),
@@ -209,5 +214,9 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
   `python -m scrapers.melkweg --snapshot` (Melkweg doesn't block the cloud session).
 - Workflow guard: GitHub starts cron jobs hours late; scheduled runs proceed unless data/events.json was
   already generated today (Amsterdam). Quote step names that contain a colon (YAML!).
+- Lofi's JSON-LD has dates only; times come from its Weeztix shop: `weeztix.shop/<code>` 302 →
+  `shop.weeztix.com/<uuid>` → public JSON `shop.api.openticket.tech/<uuid>/data` (`Client.redirect_target`).
+- Boom Chicago sells via FareHarbor (JS widget, no open feed) → its dated specials stay date-only.
+- '23:59' starts (Nachbar, Paradiso, Melkweg club nights) are the venues' own notation for "from midnight".
 - Radar descriptions: only clear phrases count as free ("donation", "free entry"); "collecting
   DONATIONS for …" (plural, a donation drive) does not.
