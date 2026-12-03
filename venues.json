@@ -361,7 +361,7 @@
   "Kriterion": {
    "lat": 52.362493,
    "lng": 4.910665,
-   "address": "Roetersstraat 170, 1018 WE, Weesp",
+   "address": "Roetersstraat 170, 1018 WE, Amsterdam",
    "source": "osm:adres"
   },
   "LAB111": {
@@ -782,6 +782,31 @@
    "lng": 4.891332,
    "address": "Zonneplein 30, 1033 EK, Amsterdam",
    "source": "osm:naam"
+  },
+  "Spui25": {
+   "lat": 52.3685931,
+   "lng": 4.8896879,
+   "address": "Spui 25, 1012 WX, Amsterdam",
+   "source": "osm:adres"
+  },
+  "Zuiderkerk": {
+   "lat": 52.3701627,
+   "lng": 4.8996992,
+   "address": "Zuiderkerkhof 72, 1011 HJ, Amsterdam",
+   "source": "osm:adres"
+  },
+  "Taste Before You Waste": {
+   "lat": 52.3632809,
+   "lng": 4.9296659,
+   "address": "Eerste Van Swindenstraat 511, Amsterdam",
+   "source": "osm:adres",
+   "note": "donderdagdiner; woensdag is in Plantage Dok"
+  },
+  "GROND": {
+   "lat": 52.3358778,
+   "lng": 4.9266131,
+   "address": "Bijdorpstraat 1, 1096 AP, Amsterdam (Bajesdorp)",
+   "source": "osm:adres"
   }
  },
  "aliases": {
@@ -789,11 +814,11 @@
   "Elsa's Cafe": "Elsa's Café",
   "Het Badhuistheater": "Mike's Badhuistheater",
   "De Boule de Boule": "De Boule De Boule",
-  "Tolhuis, t.o. pont van Amsterdam Noord": "Tolhuistuin"
+  "Tolhuis, t.o. pont van Amsterdam Noord": "Tolhuistuin",
+  "Bajesdorp - GROND": "GROND"
  },
  "not_on_map": {
   "ADM Noord – 't Groene Veld": "adres onbekend",
-  "Bajesdorp - GROND": "adres onbekend",
   "Contra": "adres onbekend",
   "Cultureel Café Bacchus": "buiten Amsterdam (Aalsmeer, Gerberastraat 4)",
   "Friekens Brouwerij": "adres onbekend",
@@ -805,6 +830,7 @@
   "WG-terrein": "adres onbekend",
   "Woonruimte Coöperatief": "adres onbekend",
   "Contra Amsterdam": "adres onbekend (zelfde als Contra)",
-  "SpareKey": "adres onbekend"
+  "SpareKey": "adres onbekend",
+  "Plan B (Amsterdam-Noord)": "adres onbekend (projectruimte in Amsterdam-Noord; OSM vindt alleen een andere Plan B aan de Overtoom)"
  }
 }

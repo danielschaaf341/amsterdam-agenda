@@ -153,3 +153,27 @@ def test_overrides_fix_fields_and_hide():
                                       "x-3": {"category": "nonsense"}})
     assert [e.id for e in out] == ["x-1", "x-3"]   # hidden one gone; invalid override ignored, event kept
     assert out[0].category == "music" and out[1].category == "jazz"
+
+
+def test_koepel_daily_previews_become_one_series():
+    """Filmhallen/The Movies: a 'preview' shown every day (Dune in its release week) → one series."""
+    from scrapers import _koepel
+    times = [{"program_start": f"202612{d:02d}2100", "program_end": f"202612{d:02d}2345", "tags": ["Preview"],
+              "provider_id": f"p{d}"} for d in range(17, 24)]
+    feed = {"dune": {"title": "Dune: Part Three", "tags": {}, "times": times},
+            "nt": {"title": "NT Live: Hamlet", "tags": {}, "times": [
+                {"program_start": "202612101930", "tags": ["Live"], "provider_id": "x1"}]}}
+    evs = _koepel.parse_feed(feed, "filmhallen", "Filmhallen", "https://example.org")
+    dune = [e for e in evs if e.title.startswith("Dune")]
+    assert len(dune) == 1 and dune[0].kind == "series"
+    assert dune[0].start.day == 17 and dune[0].end.day == 23
+    assert [e.kind for e in evs if e.title.startswith("NT Live")] == ["event"]
+
+
+def test_jazzin_bare_number_price_gets_euro_sign():
+    from conftest import FIXTURE_DATE, load_fixture
+    from scrapers import jazzin
+    prices = {e.id: e.price for e in jazzin.parse(load_fixture("jazzin"), FIXTURE_DATE)}
+    assert prices["jazzin-701294"] == "€ 25"          # fixture price is the bare number '25'
+    assert prices["jazzin-2094537"] == "€ 17,50"      # '17.50'
+    assert not any(p and p[0].isdigit() and p.replace(",", "").replace(".", "").isdigit() for p in prices.values())

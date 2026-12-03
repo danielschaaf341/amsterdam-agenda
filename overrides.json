@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-02",
+ "_last_review": "2026-12-03",
  "events": {
   "jazzin-2337745": {
    "category": "music",
@@ -794,6 +794,34 @@
    "by": "qa 2026-12-02",
    "was": {
     "category": "music"
+   }
+  },
+  "boomchicago-fb4f1b7e1303": {
+   "title": "Sweet Home Amsterdama (laatste voorstelling)",
+   "why": "ticketshop-ruis in titel ('Closing December 18 • … • Our Brand New Comedy Show!')",
+   "by": "qa 2026-12-03",
+   "was": {
+    "title": "Closing December 18 • Sweet Home Amsterdama • Our Brand New Comedy Show!"
+   }
+  },
+  "frascati-3315-202612041100": {
+   "category": "other",
+   "why": "ochtend-hangout voor culturele werkers, geen voorstelling",
+   "by": "qa 2026-12-03",
+   "was": {
+    "category": "theatre"
+   }
+  },
+  "w139-44442-1797102000-1797109200": {
+   "venue": "Plan B (Amsterdam-Noord)",
+   "category": "music",
+   "subtitle": "Josefina Gilardi · performance met live-elektronica (W139 x Plan B)",
+   "why": "W139-pagina: performance bij Plan B in Amsterdam-Noord, niet in W139; live-elektronica/zang",
+   "by": "qa 2026-12-03",
+   "was": {
+    "venue": "W139",
+    "category": "other",
+    "subtitle": null
    }
   }
  }

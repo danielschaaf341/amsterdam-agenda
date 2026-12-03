@@ -83,6 +83,8 @@ def parse(raw: str, today: date) -> list[Event]:
                 continue
             title = slug[:1].upper() + slug[1:]
         price = clean(str(o.get("price") or "")) or None
+        if price and re.fullmatch(r"\d+(?:[.,]\d{1,2})?", price) and price not in ("0",):
+            price = f"€ {price.replace('.', ',')}"   # jazzin sometimes gives a bare number ('10')
         out.append(Event(
             id=make_id(NAME, o["id"]),
             title=title,

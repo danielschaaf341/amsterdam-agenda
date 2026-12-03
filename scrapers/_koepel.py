@@ -14,7 +14,7 @@ import re
 from collections import defaultdict
 from datetime import datetime
 
-from .base import Event, clean, local, make_id
+from .base import collapse_recurring, Event, clean, local, make_id
 
 # film-level tags that make every screening of that film a special event
 # (NB: 'Première' and '+Extra' just label new releases → every screening; not events)
@@ -77,6 +77,8 @@ def parse_feed(feed: dict, source: str, venue: str, homepage: str) -> list[Event
                 status=status,
                 image=poster,
             ))
+    # a 'preview' or special shown (almost) daily, e.g. Dune previews in the release week → one series
+    out = collapse_recurring(out, source)
     for tag, shows in themes.items():
         shows.sort()
         films = sorted({t for _, t in shows})
