@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T04:47:24+01:00",
+ "generated": "2026-12-03T16:37:58+01:00",
  "window_days": 42,
- "count": 1316,
+ "count": 1317,
  "events": [
   {
    "id": "eye-1633828",
@@ -148,46 +148,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "mediamatic-5a2da76db3a7",
-   "title": "The chair, the wig and the sheep: The portable…",
-   "venue": "Mediamatic",
-   "start": "2026-11-27T00:00:00+01:00",
-   "url": "https://www.mediamatic.net/en/page/393899/the-chair-the-wig-and-the-sheep-the-portable-universe",
-   "category": "other",
-   "end": "2026-12-10T23:00:00+01:00",
-   "status": "normal",
-   "kind": "series",
-   "all_day": true,
-   "source": "mediamatic",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "mediamatic-dfa00efac85c",
-   "title": "Water Cartography",
-   "venue": "Mediamatic",
-   "start": "2026-12-03T00:00:00+01:00",
-   "url": "https://www.mediamatic.net/en/page/393907/water-cartography",
-   "category": "other",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "mediamatic",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "mediamatic-03243725dfb6",
-   "title": "Waterzooi-maal",
-   "venue": "Mediamatic",
-   "start": "2026-12-03T00:00:00+01:00",
-   "url": "https://www.mediamatic.net/en/page/393951/waterzooi-maal",
-   "category": "food",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "mediamatic",
-   "added": "2026-12-02"
-  },
-  {
    "id": "richel-12299",
    "title": "Margreet Dolman brengt Warmte in de donkerste dagen van het jaar & Dominee Gremdaat wijst de Weg naar een evenwichtig 2027",
    "venue": "Theater De Richel",
@@ -200,34 +160,6 @@
    "all_day": true,
    "subtitle": "Kleinkunst",
    "source": "richel",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "westergas-57e8ba7e6391",
-   "title": "Kingfishr",
-   "venue": "Westergas",
-   "start": "2026-12-03T00:00:00+01:00",
-   "url": "https://gashouder.nl/programma/kingfishr",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Gashouder",
-   "source": "westergas",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "ketelhuis-amelie-film-soep-202612031045",
-   "title": "Amelie",
-   "venue": "Het Ketelhuis",
-   "start": "2026-12-03T10:45:00+01:00",
-   "url": "https://www.ketelhuis.nl/films/amelie-film-soep/",
-   "category": "film",
-   "status": "normal",
-   "image": "https://www.ketelhuis.nl/wp-content/uploads/2026/10/Am-lie-25th-anniversary_st_1_jpg_sd-high.jpg",
-   "kind": "event",
-   "subtitle": "Film & Soep",
-   "source": "ketelhuis",
    "added": "2026-12-02"
   },
   {
@@ -400,6 +332,32 @@
    "added": "2026-12-02"
   },
   {
+   "id": "mediamatic-dfa00efac85c",
+   "title": "Water Cartography",
+   "venue": "Mediamatic",
+   "start": "2026-12-03T19:00:00+01:00",
+   "url": "https://www.mediamatic.net/en/page/393907/water-cartography",
+   "category": "other",
+   "end": "2026-12-03T21:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "mediamatic",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "mediamatic-03243725dfb6",
+   "title": "Waterzooi-maal",
+   "venue": "Mediamatic",
+   "start": "2026-12-03T19:00:00+01:00",
+   "url": "https://www.mediamatic.net/en/page/393951/waterzooi-maal",
+   "category": "food",
+   "end": "2026-12-03T21:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "mediamatic",
+   "added": "2026-12-02"
+  },
+  {
    "id": "melkweg-28023",
    "title": "Miss Bashful",
    "venue": "Melkweg",
@@ -413,7 +371,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341982",
+   "id": "jazzin-2348995",
    "title": "Seppo Kitachev",
    "venue": "Pompstation",
    "start": "2026-12-03T19:00:00+01:00",
@@ -422,7 +380,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "skatecafe-bcd60f78-32af-4945-83f7-f5cab57784af",
@@ -449,6 +407,20 @@
    "status": "normal",
    "kind": "event",
    "source": "vrankrijk",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "westergas-57e8ba7e6391",
+   "title": "Kingfishr",
+   "venue": "Westergas",
+   "start": "2026-12-03T19:00:00+01:00",
+   "url": "https://gashouder.nl/programma/kingfishr",
+   "category": "music",
+   "end": "2026-12-03T22:25:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Gashouder",
+   "source": "westergas",
    "added": "2026-12-02"
   },
   {
@@ -648,7 +620,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341942",
+   "id": "jazzin-2348954",
    "title": "Joan Fort & Oscar Ployart's Electric Quartet",
    "venue": "Contra",
    "start": "2026-12-03T20:00:00+01:00",
@@ -657,7 +629,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-121503",
@@ -898,21 +870,21 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337748",
+   "id": "jazzin-2344749",
    "title": "Batuque Na Cozinha",
    "venue": "Zaal 100",
    "start": "2026-12-03T20:00:00+01:00",
    "url": "https://zaal100.nl/event/03-12-2026-batuque-na-cozinha/",
-   "category": "music",
+   "category": "jazz",
    "status": "normal",
    "price": "donatie",
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2337747",
+   "id": "jazzin-2344748",
    "title": "Oktopedians",
    "venue": "Zaal 100",
    "start": "2026-12-03T20:00:00+01:00",
@@ -923,7 +895,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "instagram-18137119243687207",
@@ -985,7 +957,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/last-show-cxbz",
    "category": "music",
    "status": "normal",
-   "price": "€ 36,00–€ 45,00",
    "image": "https://img.muziekgebouw.nl/InTsPzMaKupiqX0V9deoTk8_F0SRs8aPfbPZx65vnpU/c:2048:1157:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjM5Ml9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Muziek",
@@ -1063,20 +1034,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "comedycafe-10003722-1796329800-1796337000",
-   "title": "Comedy Night in English",
-   "venue": "Comedy Café",
-   "start": "2026-12-03T20:30:00+01:00",
-   "url": "https://www.comedycafe.nl/agenda/comedy-night-in-english-11/",
-   "category": "theatre",
-   "end": "2026-12-03T22:30:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "comedycafe",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "jazzin-2337731",
+   "id": "jazzin-2344734",
    "title": "Thijmen Schoute Trio (Swing-Jazz / Latin)",
    "venue": "De Roode Remise",
    "start": "2026-12-03T20:30:00+01:00",
@@ -1087,7 +1045,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "cavia-piripkura-202612032030",
@@ -1109,7 +1067,8 @@
    "start": "2026-12-03T20:30:00+01:00",
    "url": "https://www.frascatitheater.nl/nl/agenda/i-like-art-and-art-likes-me-q79p",
    "category": "theatre",
-   "status": "sold_out",
+   "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/QMNAsN-uO5wo1DGuZh7SHxMPBsgNKdrs6eqmPQ2C5FI/c:3500:1979:nowe:0:350/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTI0M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Zuidelijk Toneel / Silke van Kamp",
@@ -1245,19 +1204,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "lofi-fa24fa1c77be",
-   "title": "Amsterdub Weekend",
-   "venue": "Lofi",
-   "start": "2026-12-04T00:00:00+01:00",
-   "url": "https://weeztix.shop/5cs87we3",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
-   "added": "2026-12-02"
-  },
-  {
    "id": "frascati-3315-202612041100",
    "title": "Day Time Hang out for cultural workers",
    "venue": "Frascati",
@@ -1341,7 +1287,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341972",
+   "id": "jazzin-2348984",
    "title": "Jochem Braat",
    "venue": "Café Parisius",
    "start": "2026-12-04T17:30:00+01:00",
@@ -1350,7 +1296,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-123838",
@@ -1423,7 +1369,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341943",
+   "id": "jazzin-2348955",
    "title": "Friday Night Live ft. Linus Eppinger & Mystery Guest",
    "venue": "Contra",
    "start": "2026-12-04T19:00:00+01:00",
@@ -1432,7 +1378,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-28537",
@@ -1517,7 +1463,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341983",
+   "id": "jazzin-2348996",
    "title": "Joshua Souza",
    "venue": "Pompstation",
    "start": "2026-12-04T19:00:00+01:00",
@@ -1526,7 +1472,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "vrankrijk-da5863685176",
@@ -1641,7 +1587,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337441",
+   "id": "jazzin-2344441",
    "title": "Hidden Jazz Club",
    "venue": "De Duif",
    "start": "2026-12-04T20:00:00+01:00",
@@ -1650,7 +1596,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nieuweanita-9693",
@@ -1765,7 +1711,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341992",
+   "id": "jazzin-2349005",
    "title": "A switi firi fu Kresneti • By John Oldenstam • ft. Louis Windzak & Olivia Sahadewsingh • Sold Out!",
    "venue": "ZOJazz Stage",
    "start": "2026-12-04T20:00:00+01:00",
@@ -1774,7 +1720,7 @@
    "status": "sold_out",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3435-202612042015",
@@ -1943,7 +1889,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337706",
+   "id": "jazzin-2344704",
    "title": "Sinterklaas Special",
    "venue": "Kompaszaal",
    "start": "2026-12-04T21:00:00+01:00",
@@ -1952,7 +1898,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "instagram-17980885653174355",
@@ -1992,6 +1938,19 @@
    "status": "normal",
    "kind": "event",
    "source": "akhnaton",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "lofi-fa24fa1c77be",
+   "title": "Amsterdub Weekend",
+   "venue": "Lofi",
+   "start": "2026-12-04T22:00:00+01:00",
+   "url": "https://weeztix.shop/5cs87we3",
+   "category": "club",
+   "end": "2026-12-05T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -2236,21 +2195,6 @@
    "added": "2026-12-03"
   },
   {
-   "id": "westergas-b585ccb93809",
-   "title": "RUM PUNCH × CARIBANG",
-   "venue": "Westergas",
-   "start": "2026-12-05T00:00:00+01:00",
-   "url": "https://www.westweelde.nl/events/rum-punch-caribang-2026-12-05",
-   "category": "club",
-   "end": "2026-12-06T23:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "WestWeelde - De Club",
-   "source": "westergas",
-   "added": "2026-12-02"
-  },
-  {
    "id": "pllek-a8df2a457d61",
    "title": "Ademworkshop Amsterdam",
    "venue": "Pllek",
@@ -2334,7 +2278,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337749",
+   "id": "jazzin-2344750",
    "title": "Confluence",
    "venue": "Zaal 100",
    "start": "2026-12-05T14:00:00+01:00",
@@ -2344,7 +2288,7 @@
    "price": "€10",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "concertgebouw-0633fa76e0d6",
@@ -2460,7 +2404,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341973",
+   "id": "jazzin-2348985",
    "title": "Leo Bouwmeester",
    "venue": "Café Parisius",
    "start": "2026-12-05T19:00:00+01:00",
@@ -2469,7 +2413,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-27509",
@@ -2499,7 +2443,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341984",
+   "id": "jazzin-2348997",
    "title": "Eddy Nielsen",
    "venue": "Pompstation",
    "start": "2026-12-05T19:00:00+01:00",
@@ -2508,7 +2452,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "bitterzoet-e1a74771-4bd3-4c21-95f5-f4bcacc4ec78",
@@ -2583,7 +2527,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341944",
+   "id": "jazzin-2348956",
    "title": "Groove sessions with Diana Sidibè",
    "venue": "Contra",
    "start": "2026-12-05T20:00:00+01:00",
@@ -2592,7 +2536,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nieuweanita-9736",
@@ -2720,7 +2664,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341993",
+   "id": "jazzin-2349006",
    "title": "Lucas Santana invites Femke Smit and Mike del Ferro • Brazilian Music Night",
    "venue": "ZOJazz Stage",
    "start": "2026-12-05T20:00:00+01:00",
@@ -2729,7 +2673,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3436-202612052015",
@@ -2738,8 +2682,8 @@
    "start": "2026-12-05T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/de-theatertroep-1jsk",
    "category": "theatre",
-   "status": "normal",
-   "price": "€ 14,00–€ 28,00",
+   "status": "sold_out",
+   "price": "€ 11,75–€ 26,00",
    "image": "https://img.dekleinekomedie.nl/DcIi3c32lVXe4qrlWazC6-H5edL0NKcRuQr4avQSEs4/c:4000:2257:nowe:0:199/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzMl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Fuck pakjesavond",
@@ -2754,7 +2698,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/erkan-ogur-ismail-hakki-demircioglu-6h8v",
    "category": "music",
    "status": "normal",
-   "price": "€ 31,00–€ 39,00",
    "image": "https://img.muziekgebouw.nl/arTx0vIdTWCYQkSc96Nv7ODsUpi8ZvGdknfJfUkEw_8/c:1600:904:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzUwOV9vcmlnLmpwZWc",
    "kind": "event",
    "source": "muziekgebouw",
@@ -2963,6 +2906,20 @@
    "status": "normal",
    "kind": "event",
    "source": "instagram",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "westergas-b585ccb93809",
+   "title": "RUM PUNCH × CARIBANG",
+   "venue": "Westergas",
+   "start": "2026-12-05T23:00:00+01:00",
+   "url": "https://www.westweelde.nl/events/rum-punch-caribang-2026-12-05",
+   "category": "club",
+   "end": "2026-12-06T05:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "WestWeelde - De Club",
+   "source": "westergas",
    "added": "2026-12-02"
   },
   {
@@ -3345,7 +3302,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341994",
+   "id": "jazzin-2349007",
    "title": "OSCAM Kinderdag Festival • Merdeka!",
    "venue": "ZOJazz Stage",
    "start": "2026-12-06T15:00:00+01:00",
@@ -3354,20 +3311,20 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2337750",
+   "id": "jazzin-2344751",
    "title": "Westside Blues",
    "venue": "Zaal 100",
    "start": "2026-12-06T15:00:00+01:00",
    "url": "https://zaal100.nl/event/06-12-2026-abc/",
-   "category": "music",
+   "category": "jazz",
    "status": "normal",
    "price": "€10",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "jazzin-2294955",
@@ -3382,6 +3339,18 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-2348993",
+   "title": "Omer Govreen",
+   "venue": "Cafe Conrad",
+   "start": "2026-12-06T16:00:00+01:00",
+   "url": "https://jazzcollectief.nl/evenementen/omer-govreen-2026-12-06-n5f0yf",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-122879-202612061600",
@@ -3439,7 +3408,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337668",
+   "id": "jazzin-2344666",
    "title": "Jazz op zondag feat. Sophie Hassfurther",
    "venue": "Café de Engelbewaarder",
    "start": "2026-12-06T16:30:00+01:00",
@@ -3450,7 +3419,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "cinetol-111660383",
@@ -3565,7 +3534,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341945",
+   "id": "jazzin-2348957",
    "title": "Dinner concert with Pedro Mendes",
    "venue": "Contra",
    "start": "2026-12-06T19:30:00+01:00",
@@ -3574,7 +3543,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-27905",
@@ -3624,7 +3593,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/marcel-van-roosmalen-hkm3",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 14,00–€ 29,00",
+   "price": "€ 12,25–€ 29,00",
    "image": "https://img.dekleinekomedie.nl/U2azszBvmelKIVrdaTTO9643bnFMHQh1xb5bGWAV_Ns/c:3507:1982:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzU1N19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Ik mag niet klagen - reprise",
@@ -3650,7 +3619,7 @@
    "start": "2026-12-06T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45884312-salvador-sobral",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -3663,7 +3632,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/faust-1926-rbpc",
    "category": "film",
    "status": "normal",
-   "price": "€ 31,00–€ 39,00",
    "image": "https://img.muziekgebouw.nl/NU0YzIN8jHp5PjmjQqVEGYdT1RmgypWuncYCOCMT7Hs/c:8000:4521:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzUyNV9vcmlnLkpQRw",
    "kind": "event",
    "subtitle": "Olga Pashchenko + Jed Wentz",
@@ -3796,7 +3764,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337751",
+   "id": "jazzin-2344752",
    "title": "Lutsa Horvath + Catself",
    "venue": "Zaal 100",
    "start": "2026-12-07T18:00:00+01:00",
@@ -3806,7 +3774,7 @@
    "price": "€15",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "recurring-318833ace260",
@@ -3836,7 +3804,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341981",
+   "id": "jazzin-2348994",
    "title": "Mark Beebe",
    "venue": "IJver",
    "start": "2026-12-07T19:00:00+01:00",
@@ -3845,7 +3813,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-27546",
@@ -4010,7 +3978,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 14,00–€ 31,00",
+   "price": "€ 13,25–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Over de liefde - reprise",
@@ -4131,7 +4099,7 @@
    "start": "2026-12-08T09:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44728368-babyconcert-0-t-m-18-maanden",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -4143,7 +4111,7 @@
    "start": "2026-12-08T10:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44728369-babyconcert-0-t-m-18-maanden",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -4202,7 +4170,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2336872",
+   "id": "jazzin-2343981",
    "title": "CvA Big Band o.l.v. Ilja Reijngoud met Ella Zirina",
    "venue": "Amsterdam Blue Dock, CvA",
    "start": "2026-12-08T19:00:00+01:00",
@@ -4211,7 +4179,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-27487",
@@ -4282,16 +4250,16 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337707",
+   "id": "jazzin-2344705",
    "title": "Gel Presenteert: Bonus Tracks les en vrijdansen",
    "venue": "Kompaszaal",
    "start": "2026-12-08T19:30:00+01:00",
    "url": "https://www.kompaszaal.nl/agenda/",
-   "category": "other",
+   "category": "jazz",
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "paradiso-2892760",
@@ -4329,7 +4297,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-08T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -4419,17 +4387,17 @@
    "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2340034",
+   "id": "jazzin-2347049",
    "title": "Van Huilenbroecks Pretpaleis met HENNY VONK",
    "venue": "Torpedo Theater",
    "start": "2026-12-08T20:00:00+01:00",
    "url": "https://www.torpedotheater.nl/voorstellingen/info/3872/van-huilenbroecks-pretpaleis",
-   "category": "theatre",
+   "category": "jazz",
    "status": "normal",
    "price": "€14",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3437-202612082015",
@@ -4439,7 +4407,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 14,00–€ 31,00",
+   "price": "€ 13,25–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Over de liefde - reprise",
@@ -4518,7 +4486,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337752",
+   "id": "jazzin-2344753",
    "title": "Jazzcafé!",
    "venue": "Zaal 100",
    "start": "2026-12-08T21:00:00+01:00",
@@ -4528,7 +4496,7 @@
    "price": "€5",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "jazzin-2335599",
@@ -4757,7 +4725,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337753",
+   "id": "jazzin-2344754",
    "title": "Restaurant: Yayang",
    "venue": "Zaal 100",
    "start": "2026-12-09T18:00:00+01:00",
@@ -5162,7 +5130,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337754",
+   "id": "jazzin-2344755",
    "title": "Sunday Q & Anne Marijke",
    "venue": "Zaal 100",
    "start": "2026-12-09T20:00:00+01:00",
@@ -5173,7 +5141,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3437-202612092015",
@@ -5183,7 +5151,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/aaf-brandt-corstius-lies-visschedijk-nrc4",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 14,00–€ 31,00",
+   "price": "€ 13,25–€ 31,00",
    "image": "https://img.dekleinekomedie.nl/9Zp12pKKHML5otGYNuwvoIbvt5yI4anSmyWguS0KaME/c:3508:1985:nowe:0:252/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzNl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Over de liefde - reprise",
@@ -5284,7 +5252,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2330770",
+   "id": "jazzin-2344719",
    "title": "Jazz | Timothy Banchet, Marjorie Barnes, Cas Jiskoot, Yoran Vroom",
    "venue": "Sociëteit de Kring",
    "start": "2026-12-09T21:00:00+01:00",
@@ -5293,7 +5261,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "richel-14143",
@@ -5759,6 +5727,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-2343454",
+   "title": "Jazz Thursdays w/ Jula Kalshoven & Goldmund",
+   "venue": "Volkshotel",
+   "start": "2026-12-10T20:00:00+01:00",
+   "url": "https://www.volkshotel.nl/en/agenda/jazz-thursdays/jazz-thursdays-w-jula-kalshoven-goldmund/",
+   "category": "jazz",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "jazzin",
+   "added": "2026-12-03"
+  },
+  {
    "id": "westergas-59de6d827789",
    "title": "Open Podium",
    "venue": "Westergas",
@@ -5772,7 +5754,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337756",
+   "id": "jazzin-2344757",
    "title": "Oktopedians",
    "venue": "Zaal 100",
    "start": "2026-12-10T20:00:00+01:00",
@@ -5783,7 +5765,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3438-202612102015",
@@ -5793,7 +5775,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/glodi-lugungu-51t4",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 14,00–€ 26,50",
+   "price": "€ 11,00–€ 26,50",
    "image": "https://img.dekleinekomedie.nl/wibaRGaoK3xv19rA2jPvugK_h270WaPlugCJ8sqqQro/c:9884:5587/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzN19vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "In de hemel ken ik jullie niet - première",
@@ -5808,7 +5790,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/haas-ausschweifen-89k8",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 43,00",
    "image": "https://img.muziekgebouw.nl/9Zo_pbglzbyqvsN3n9jabBW1zH87wkwrEeeO5biPbzI/c:1920:1085:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjA4NF9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Ensemble Proton Bern",
@@ -5843,7 +5824,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337703",
+   "id": "jazzin-2344701",
    "title": "Liva Dumpe solo - JazzFest jubileum buurtconcert in de Elthetokerk",
    "venue": "Elthethokerk",
    "start": "2026-12-10T20:30:00+01:00",
@@ -5853,7 +5834,7 @@
    "price": "€5 (pay what you want)",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "cavia-sprouts-film-festival-202612102030",
@@ -5992,7 +5973,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/rondleiding-nwvk",
    "category": "music",
    "status": "normal",
-   "price": "€ 10,00–€ 12,50",
    "image": "https://img.muziekgebouw.nl/ntpWJDqpkRibCXS78UunXWVsM-q_x1Yq-rG5ahpx2AA/c:2000:1130:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzkzNV9vcmlnLmpwZw",
    "kind": "event",
    "free": true,
@@ -6008,7 +5988,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/sean-morgan-rooney-mlgr",
    "category": "music",
    "status": "normal",
-   "price": "€ 6,50",
    "image": "https://img.muziekgebouw.nl/gEYr8zZJPyEWyRwBCPMVhytWdoLLBS6Ws8lDDbJnaIA/c:5079:2870:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjQ4OF9vcmlnLmpwZWc",
    "kind": "event",
    "subtitle": "Lunchconcert i.s.m. het Muziekinstrumentenfonds",
@@ -6016,7 +5995,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341974",
+   "id": "jazzin-2348986",
    "title": "Nick van den Bos",
    "venue": "Café Parisius",
    "start": "2026-12-11T17:30:00+01:00",
@@ -6025,7 +6004,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-123903",
@@ -6082,6 +6061,19 @@
    "subtitle": "Elke vr, za 18:00 · Café Gilde",
    "source": "ot301",
    "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-2344758",
+   "title": "Turkish Stand-Up Comedy & Dinner",
+   "venue": "Zaal 100",
+   "start": "2026-12-11T18:00:00+01:00",
+   "url": "https://zaal100.nl/event/11-12-2026-sisis-comedynight/",
+   "category": "jazz",
+   "status": "normal",
+   "price": "€12",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-03"
   },
   {
    "id": "ot301-23322",
@@ -6239,7 +6231,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337757",
+   "id": "jazzin-2344759",
    "title": "Reven + BOB Billy",
    "venue": "Zaal 100",
    "start": "2026-12-11T19:30:00+01:00",
@@ -6249,7 +6241,7 @@
    "price": "€5",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "bijlmerparktheater-1631-202612112000",
@@ -6281,7 +6273,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341946",
+   "id": "jazzin-2348958",
    "title": "Friday Night Live ft. Isaac Turner",
    "venue": "Contra",
    "start": "2026-12-11T20:00:00+01:00",
@@ -6290,7 +6282,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-122430",
@@ -6405,7 +6397,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341995",
+   "id": "jazzin-2349008",
    "title": "Symfonia Zuidoost • By Dywel Braaf ft. Azubike Onwuka • 1st Edition",
    "venue": "ZOJazz Stage",
    "start": "2026-12-11T20:00:00+01:00",
@@ -6414,7 +6406,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3438-202612112015",
@@ -6424,7 +6416,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/glodi-lugungu-51t4",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 14,00–€ 26,50",
+   "price": "€ 11,00–€ 26,50",
    "image": "https://img.dekleinekomedie.nl/wibaRGaoK3xv19rA2jPvugK_h270WaPlugCJ8sqqQro/c:9884:5587/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzN19vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "In de hemel ken ik jullie niet - première",
@@ -6662,7 +6654,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337708",
+   "id": "jazzin-2344706",
    "title": "Swinging Christmas",
    "venue": "Kompaszaal",
    "start": "2026-12-11T21:00:00+01:00",
@@ -6671,7 +6663,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "qfactory-ebb2abf4-8422-4a0c-8bf1-52c45f0d49d8",
@@ -6920,48 +6912,10 @@
    "url": "https://www.deappel.nl/nl/archive/events/1355-subversive-film-an-exercise-in-assembling",
    "category": "film",
    "status": "normal",
+   "price": "gratis",
    "kind": "event",
    "all_day": true,
    "source": "deappel",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "lofi-Herrensauna20261212",
-   "title": "Herrensauna",
-   "venue": "Lofi",
-   "start": "2026-12-12T00:00:00+01:00",
-   "url": "https://weeztix.shop/u2u7fj66",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "lofi-3dcd20d7d875",
-   "title": "Sven Väth [3hr set], Luna Ludmila [live], Kyra Khaldi",
-   "venue": "Lofi",
-   "start": "2026-12-12T00:00:00+01:00",
-   "url": "https://weeztix.shop/ygx3ed3c",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "mediamatic-71804425aedf",
-   "title": "Kinky Masterclass 23: Confidence & Discipline…",
-   "venue": "Mediamatic",
-   "start": "2026-12-12T00:00:00+01:00",
-   "url": "https://www.mediamatic.net/en/page/393962/kinky-masterclass-23-confidence-discipline-through-kink",
-   "category": "other",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "mediamatic",
    "added": "2026-12-02"
   },
   {
@@ -6992,6 +6946,18 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-2343982",
+   "title": "Klassiek en 12 Hours of Music",
+   "venue": "CvA",
+   "start": "2026-12-12T10:00:00+01:00",
+   "url": "https://www.conservatoriumvanamsterdam.nl/agenda/2026/12/12/jazz-12-hours-of-jazz/",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-03"
+  },
+  {
    "id": "pllek-b568545c090e",
    "title": "Plek van Liefde | Special Partner Edition",
    "venue": "Pllek",
@@ -7001,18 +6967,6 @@
    "status": "normal",
    "kind": "event",
    "source": "pllek",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "jazzin-2336873",
-   "title": "Klassiek en 12 Hours of Music",
-   "venue": "CvA",
-   "start": "2026-12-12T11:00:00+01:00",
-   "url": "https://www.conservatoriumvanamsterdam.nl/agenda/2026/12/12/jazz-12-hours-of-jazz/",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "jazzin",
    "added": "2026-12-02"
   },
   {
@@ -7100,7 +7054,33 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2339432",
+   "id": "lofi-3dcd20d7d875",
+   "title": "Sven Väth [3hr set], Luna Ludmila [live], Kyra Khaldi",
+   "venue": "Lofi",
+   "start": "2026-12-12T15:00:00+01:00",
+   "url": "https://weeztix.shop/ygx3ed3c",
+   "category": "club",
+   "end": "2026-12-12T22:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "mediamatic-71804425aedf",
+   "title": "Kinky Masterclass 23: Confidence & Discipline…",
+   "venue": "Mediamatic",
+   "start": "2026-12-12T15:00:00+01:00",
+   "url": "https://www.mediamatic.net/en/page/393962/kinky-masterclass-23-confidence-discipline-through-kink",
+   "category": "other",
+   "end": "2026-12-12T16:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "mediamatic",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-2346467",
    "title": "Trio Robert Vermeulen",
    "venue": "Theater Mascini",
    "start": "2026-12-12T15:30:00+01:00",
@@ -7109,7 +7089,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "westergas-fd690087f411",
@@ -7192,7 +7172,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341975",
+   "id": "jazzin-2348987",
    "title": "Berend van den Berg",
    "venue": "Café Parisius",
    "start": "2026-12-12T19:00:00+01:00",
@@ -7201,7 +7181,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-27703",
@@ -7260,7 +7240,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341985",
+   "id": "jazzin-2348998",
    "title": "Grégoire Kieffer",
    "venue": "Pompstation",
    "start": "2026-12-12T19:00:00+01:00",
@@ -7269,7 +7249,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "vrankrijk-92022a2ace08",
@@ -7409,7 +7389,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341947",
+   "id": "jazzin-2348959",
    "title": "Groove sessions with Quincy George",
    "venue": "Contra",
    "start": "2026-12-12T20:00:00+01:00",
@@ -7418,7 +7398,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-123770",
@@ -7506,7 +7486,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341996",
+   "id": "jazzin-2349009",
    "title": "Roda de Samba • By Saravá Samba Project • 2nd Edition",
    "venue": "ZOJazz Stage",
    "start": "2026-12-12T20:00:00+01:00",
@@ -7515,7 +7495,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3438-202612122015",
@@ -7525,7 +7505,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/glodi-lugungu-51t4",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 14,00–€ 26,50",
+   "price": "€ 11,00–€ 26,50",
    "image": "https://img.dekleinekomedie.nl/wibaRGaoK3xv19rA2jPvugK_h270WaPlugCJ8sqqQro/c:9884:5587/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzIzN19vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "In de hemel ken ik jullie niet - première",
@@ -7552,7 +7532,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/der-messias-tm4r",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 59,00",
    "image": "https://img.muziekgebouw.nl/Qvn0aBrOtUdxXoqLnaf04uts9MR2Dxj4DSVCY7tJzx0/c:8256:4666:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDIwN19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Orkest van de Achttiende Eeuw + NDR Vokalensemble",
@@ -7762,6 +7741,19 @@
    "image": "https://weticket.ams3.digitaloceanspaces.com/event/draft-kurashi-winterfest__by_skatecafe__cover_photo-01a1cec6-a58b-7237-9566-c1bd5a1f9b2e.jpg",
    "kind": "event",
    "source": "skatecafe",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "lofi-Herrensauna20261212",
+   "title": "Herrensauna",
+   "venue": "Lofi",
+   "start": "2026-12-12T23:00:00+01:00",
+   "url": "https://weeztix.shop/u2u7fj66",
+   "category": "club",
+   "end": "2026-12-13T08:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -8038,7 +8030,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/soundlab-workshop-16n9",
    "category": "other",
    "status": "normal",
-   "price": "€ 10,00–€ 13,50",
    "image": "https://img.muziekgebouw.nl/aYPOUN2AvFLBpET_yANL4Hxbe7LHwBVCEJJ3IEi0xwA/c:1350:763:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTU1M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Voor kinderen (7+) met volwassenen",
@@ -8073,7 +8064,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341948",
+   "id": "jazzin-2348960",
    "title": "Red Noise",
    "venue": "Contra",
    "start": "2026-12-13T14:00:00+01:00",
@@ -8082,7 +8073,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "joesgarage-414b1eb18a7e",
@@ -8164,7 +8155,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337709",
+   "id": "jazzin-2344707",
    "title": "Gel Sunday Extra",
    "venue": "Kompaszaal",
    "start": "2026-12-13T14:30:00+01:00",
@@ -8173,7 +8164,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nieuweanita-9787",
@@ -8252,7 +8243,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/soundlab-workshop-nw6x",
    "category": "other",
    "status": "normal",
-   "price": "€ 13,50",
    "image": "https://img.muziekgebouw.nl/7jvbpRVoYvDFLDHxe0NAPYt6AHuZz5VoQ1lOd7l0FJg/c:5551:3138:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTQ4MV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Voor volwassenen",
@@ -8321,7 +8311,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337758",
+   "id": "jazzin-2344760",
    "title": "Kristalhelder",
    "venue": "Zaal 100",
    "start": "2026-12-13T15:00:00+01:00",
@@ -8331,7 +8321,7 @@
    "price": "€7.5",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "ot301-23560",
@@ -8403,6 +8393,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-2349747",
+   "title": "FORTNIGHT swing BigBand JAZZY JINGLE BELLS",
+   "venue": "Jazzcafé NieuweMeer AALSMEER",
+   "start": "2026-12-13T16:00:00+01:00",
+   "url": "https://kunstencultuuraalsmeer.nl/event/jazz-cafe-nieuwemeer-jingle-bells-fortnight-bigband/",
+   "category": "jazz",
+   "end": "2026-12-13T23:59:00+01:00",
+   "status": "normal",
+   "price": "€ 10",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-03"
+  },
+  {
    "id": "amsterdamalternative-23314",
    "title": "Samba Roots",
    "venue": "Teatro Munganga",
@@ -8443,7 +8447,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337669",
+   "id": "jazzin-2344667",
    "title": "Jazz op zondag feat. Claudio jr de Rosa",
    "venue": "Café de Engelbewaarder",
    "start": "2026-12-13T16:30:00+01:00",
@@ -8454,7 +8458,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "jazzin-2191171",
@@ -8472,7 +8476,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341979",
+   "id": "jazzin-2348991",
    "title": "Soldiers of Love",
    "venue": "De KHL",
    "start": "2026-12-13T17:00:00+01:00",
@@ -8481,19 +8485,19 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "orgelpark-0fb1f207cc91",
+   "id": "orgelpark-cf6155c7c4f0",
    "title": "Nieuw Vocaal Amsterdam zingt Britten",
    "venue": "Orgelpark",
    "start": "2026-12-13T17:00:00+01:00",
-   "url": "https://www.orgelpark.nl/agenda/nieuw-vocaal-amsterdam-zingt-britten-2",
+   "url": "https://www.orgelpark.nl/agenda/nieuw-vocaal-amsterdam-zingt-britten-uitverkocht-2",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "orgelpark",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nieuweanita-9686",
@@ -8535,7 +8539,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341949",
+   "id": "jazzin-2348961",
    "title": "Dinner concert with Evan van der Feen",
    "venue": "Contra",
    "start": "2026-12-13T19:30:00+01:00",
@@ -8544,7 +8548,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-28067",
@@ -8654,6 +8658,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-2344761",
+   "title": "TryTone presenteert: Tone Series",
+   "venue": "Zaal 100",
+   "start": "2026-12-13T20:00:00+01:00",
+   "url": "https://zaal100.nl/event/22-11-2026-trytone-2/",
+   "category": "jazz",
+   "status": "normal",
+   "price": "€8",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-03"
+  },
+  {
    "id": "kleinekomedie-3439-202612132015",
    "title": "Debby Petter & Emma Finkers",
    "venue": "De Kleine Komedie",
@@ -8688,7 +8705,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/sjostakovitsj-mjaskovski-en-oestvolskaja-cx38",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 43,00",
    "image": "https://img.muziekgebouw.nl/-opIskyIqGn85aRdv8Trx-waXx8F46ZOwxkERaZAChU/c:2560:1446:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTc0Ml9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Alexander Rudin + Alexander Melnikov",
@@ -8736,7 +8752,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337732",
+   "id": "jazzin-2344735",
    "title": "Inês Martínez Ferreira & David Urban (Vocal Jazz)",
    "venue": "De Roode Remise",
    "start": "2026-12-13T20:30:00+01:00",
@@ -8747,7 +8763,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "cavia-calendar-202612132030",
@@ -8831,7 +8847,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337759",
+   "id": "jazzin-2344762",
    "title": "Arte Feticeira",
    "venue": "Zaal 100",
    "start": "2026-12-14T18:00:00+01:00",
@@ -8841,7 +8857,7 @@
    "price": "€15",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "roodebioscoop-5fde48f9c281",
@@ -9001,7 +9017,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/lecons-de-tenebres-van-couperin-tm48",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 39,00",
    "image": "https://img.muziekgebouw.nl/jAs5DhI8TuN8bazGVjtUto1hnAExQQmb0mDYq-e3W8c/c:1600:904:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDI3Nl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Le Caravansérail + Bertrand Cuiller + college Saskia Törnqvist",
@@ -9052,7 +9067,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2336875",
+   "id": "jazzin-2343984",
    "title": "Monday Jam Session",
    "venue": "A Beautiful Mess",
    "start": "2026-12-14T21:00:00+01:00",
@@ -9061,7 +9076,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-28832",
@@ -9239,7 +9254,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-15T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -9484,7 +9499,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337760",
+   "id": "jazzin-2344763",
    "title": "Jazzcafé!",
    "venue": "Zaal 100",
    "start": "2026-12-15T21:00:00+01:00",
@@ -9494,7 +9509,7 @@
    "price": "€5",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "jazzin-2342716",
@@ -9579,7 +9594,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/rondleiding-nwvm",
    "category": "music",
    "status": "normal",
-   "price": "€ 10,00–€ 12,50",
    "image": "https://img.muziekgebouw.nl/zPqMFTXQmitj9K7YLsf3px6ZpXCII-XDZuHpNd6BBKg/c:2000:1130:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzkzOV9vcmlnLmpwZw",
    "kind": "event",
    "free": true,
@@ -9609,7 +9623,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/score-collective-qvm5",
    "category": "music",
    "status": "normal",
-   "price": "€ 6,50",
    "image": "https://img.muziekgebouw.nl/sFIy_qgu7DE7pmOHSwezMBRgYK0rzX5AuLAECKT60hw/c:2048:1157:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTY3N19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Lunchconcert i.s.m. Conservatorium van Amsterdam",
@@ -9658,7 +9671,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337761",
+   "id": "jazzin-2344764",
    "title": "Restaurant: Yayang",
    "venue": "Zaal 100",
    "start": "2026-12-16T18:00:00+01:00",
@@ -9685,7 +9698,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2336876",
+   "id": "jazzin-2343985",
    "title": "Vocal Night",
    "venue": "Amsterdam Blue Dock, CvA",
    "start": "2026-12-16T19:00:00+01:00",
@@ -9694,7 +9707,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-28334",
@@ -9828,7 +9841,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-16T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -10092,8 +10105,8 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2330771",
-   "title": "Jazz | Benjamin Herman",
+   "id": "jazzin-2344720",
+   "title": "Jazz | Benjamin Herman, Miguel Rodriguez, Thomas Pol & Alexia Harpa",
    "venue": "Sociëteit de Kring",
    "start": "2026-12-16T21:00:00+01:00",
    "url": "https://kring.nl/programma/openbaar/jazz-benjamin-herman-16-dec/",
@@ -10101,7 +10114,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "ketelhuis-camembert-film-soep-202612171045",
@@ -10214,16 +10227,16 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337710",
+   "id": "jazzin-2344708",
    "title": "Simple Music Ensemble. Harry Potter",
    "venue": "Kompaszaal",
    "start": "2026-12-17T19:00:00+01:00",
    "url": "https://www.kompaszaal.nl/agenda/",
-   "category": "music",
+   "category": "jazz",
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-28501",
@@ -10289,7 +10302,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-17T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -10339,7 +10352,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341950",
+   "id": "jazzin-2348962",
    "title": "Contra residency with Avishai Darash",
    "venue": "Contra",
    "start": "2026-12-17T20:00:00+01:00",
@@ -10348,7 +10361,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "debalie-123440-202612172000",
@@ -10478,7 +10491,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341997",
+   "id": "jazzin-2349010",
    "title": "Rembrandt Quartet featuring Jesse Schilderink",
    "venue": "ZOJazz Stage",
    "start": "2026-12-17T20:00:00+01:00",
@@ -10487,10 +10500,10 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2337763",
+   "id": "jazzin-2344766",
    "title": "Oktopedians",
    "venue": "Zaal 100",
    "start": "2026-12-17T20:00:00+01:00",
@@ -10501,7 +10514,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "concertgebouw-088cf3058639",
@@ -10590,7 +10603,7 @@
    "url": "https://depijp.rialtofilm.nl/nl/films/you-can-see-everything",
    "category": "film",
    "end": "2026-12-17T23:35:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://depijp.rialtofilm.nl/prod/media/you-can-see-everything-poster.jpg?guid=f55e2962-831e-4074-b1d6-aa730bed53b5",
    "kind": "event",
    "source": "rialto",
@@ -10612,18 +10625,18 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337764",
+   "id": "jazzin-2344767",
    "title": "Café Vol Dichters",
    "venue": "Zaal 100",
    "start": "2026-12-17T20:30:00+01:00",
    "url": "https://zaal100.nl/event/17-12-2026-cafe-vol-dichters/",
-   "category": "talk",
+   "category": "jazz",
    "status": "normal",
    "price": "gratis",
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nachbar-111699209",
@@ -10682,20 +10695,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "lofi-9ba85a3725a9",
-   "title": "Antal & HUNEE [all night long]",
-   "venue": "Lofi",
-   "start": "2026-12-18T00:00:00+01:00",
-   "url": "https://weeztix.shop/cre775nu",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "jazzin-2336877",
+   "id": "jazzin-2343986",
    "title": "Vrijdag Jazz",
    "venue": "Openbare Bibliotheek Amsterdam",
    "start": "2026-12-18T16:30:00+01:00",
@@ -10704,7 +10704,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "jazzin-2191172",
@@ -10722,7 +10722,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341976",
+   "id": "jazzin-2348988",
    "title": "Nick van den Bos",
    "venue": "Café Parisius",
    "start": "2026-12-18T17:30:00+01:00",
@@ -10731,7 +10731,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "richel-13201",
@@ -10747,30 +10747,30 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337765",
+   "id": "jazzin-2344768",
    "title": "KlimaatFest'26",
    "venue": "Zaal 100",
    "start": "2026-12-18T17:30:00+01:00",
    "url": "https://zaal100.nl/event/18-dec-2026-klimaatfest/",
-   "category": "other",
+   "category": "jazz",
    "status": "normal",
    "price": "donatie",
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2337711",
+   "id": "jazzin-2344709",
    "title": "Neighbourhood Christmas Dinner + Free Dance Class + Live Music Party",
    "venue": "Kompaszaal",
    "start": "2026-12-18T18:00:00+01:00",
    "url": "https://www.kompaszaal.nl/agenda/",
-   "category": "food",
+   "category": "jazz",
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-28723",
@@ -10887,7 +10887,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341951",
+   "id": "jazzin-2348963",
    "title": "Friday Night Live ft. Andrea Glockner",
    "venue": "Contra",
    "start": "2026-12-18T20:00:00+01:00",
@@ -10896,7 +10896,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nieuweanita-9740",
@@ -10955,7 +10955,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2336978",
+   "id": "jazzin-2344086",
    "title": "Jazz at the Pianola, New Market-4",
    "venue": "Pianola Museum",
    "start": "2026-12-18T20:00:00+01:00",
@@ -10965,7 +10965,7 @@
    "price": "€22.5",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "ita-1120",
@@ -10996,7 +10996,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341998",
+   "id": "jazzin-2349011",
    "title": "Licks & Brains • Funky Xmas • Featuring Mrs. Hips",
    "venue": "ZOJazz Stage",
    "start": "2026-12-18T20:00:00+01:00",
@@ -11005,7 +11005,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3442-202612182015",
@@ -11054,7 +11054,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/magnificat-163z",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 63,00",
    "image": "https://img.muziekgebouw.nl/gb8FOIrq5Nf7G9fGrC6POh5LguREJIVhgvDHu7hKPIQ/c:8069:4560:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDI5Nl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nederlandse Bachvereniging",
@@ -11178,7 +11177,7 @@
    "category": "theatre",
    "end": "2026-12-18T23:23:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/kamer-speelt-tove.jpg?guid=b607407b-f4c1-4ffd-844b-de09dcca4750",
+   "image": "https://media.ita.nl/media/the-bookshop-de-kamer-speelt-tove.png?guid=c1a214e9-85e1-4526-a952-058042c21bab",
    "kind": "event",
    "subtitle": "Our Room · Perspectief",
    "source": "ita",
@@ -11321,6 +11320,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "lofi-9ba85a3725a9",
+   "title": "Antal & HUNEE [all night long]",
+   "venue": "Lofi",
+   "start": "2026-12-18T23:00:00+01:00",
+   "url": "https://weeztix.shop/cre775nu",
+   "category": "club",
+   "end": "2026-12-19T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
+   "added": "2026-12-02"
+  },
+  {
    "id": "radion-111707701",
    "title": "PAX-ROMANA: Saturnalia III",
    "venue": "Radion",
@@ -11437,19 +11449,6 @@
    "added": "2026-12-03"
   },
   {
-   "id": "lofi-Winterbloesem20261219",
-   "title": "Winterbloesem",
-   "venue": "Lofi",
-   "start": "2026-12-19T00:00:00+01:00",
-   "url": "https://weeztix.shop/tt9czr8m",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
-   "added": "2026-12-02"
-  },
-  {
    "id": "concertgebouw-e527276decbd",
    "title": "Concertgebouworkest Kinderconcert: Kleine Sheku en het dierenorkest (4+)",
    "venue": "Het Concertgebouw",
@@ -11510,7 +11509,7 @@
    "category": "club",
    "end": "2026-12-19T23:00:00+01:00",
    "status": "normal",
-   "price": "€29,50",
+   "price": "€32,50",
    "kind": "event",
    "subtitle": "House",
    "source": "thuishaven",
@@ -11632,7 +11631,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337766",
+   "id": "jazzin-2344769",
    "title": "DJAM combo optredens & jamsessie",
    "venue": "Zaal 100",
    "start": "2026-12-19T15:00:00+01:00",
@@ -11643,10 +11642,10 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2339433",
+   "id": "jazzin-2346468",
    "title": "Clous van Mechelen & Olga de Meij",
    "venue": "Theater Mascini",
    "start": "2026-12-19T15:30:00+01:00",
@@ -11655,7 +11654,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "concertgebouw-393584d30ae7",
@@ -11713,7 +11712,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341977",
+   "id": "jazzin-2348989",
    "title": "Leo Bouwmeester",
    "venue": "Café Parisius",
    "start": "2026-12-19T17:30:00+01:00",
@@ -11722,7 +11721,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "comedycafe-10003393-1797703200-1797710400",
@@ -11808,7 +11807,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341986",
+   "id": "jazzin-2348999",
    "title": "Theo Naishtat",
    "venue": "Pompstation",
    "start": "2026-12-19T19:00:00+01:00",
@@ -11817,7 +11816,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "tolhuistuin-10efeff82f97",
@@ -11863,17 +11862,17 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337767",
+   "id": "jazzin-2344770",
    "title": "Chili Con Chaos + Grandpa Death Experience + De Harbingers",
    "venue": "Zaal 100",
    "start": "2026-12-19T19:30:00+01:00",
    "url": "https://zaal100.nl/event/19-12-2026-grandpa/",
-   "category": "music",
+   "category": "jazz",
    "status": "normal",
    "price": "€3",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "cinetol-111716921",
@@ -11906,7 +11905,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341952",
+   "id": "jazzin-2348964",
    "title": "Color in the Yard Christmas special",
    "venue": "Contra",
    "start": "2026-12-19T20:00:00+01:00",
@@ -11915,7 +11914,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "nieuweanita-9702",
@@ -12091,7 +12090,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/feliz-navidad-jf63",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 45,00",
    "image": "https://img.muziekgebouw.nl/Hu0PWINB3bht-Na74yRsiKqcCcc4QMzE0HgrvQt3IPs/c:5417:3064:nowe:54:1183/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDMzOV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Cantoría",
@@ -12156,7 +12154,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2339434",
+   "id": "jazzin-2346469",
    "title": "Thaïsa Olivia Quartet",
    "venue": "Theater Mascini",
    "start": "2026-12-19T20:30:00+01:00",
@@ -12166,7 +12164,7 @@
    "price": "€19.5",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "comedycafe-10003405-1797714000-1797721200",
@@ -12193,6 +12191,19 @@
    "kind": "event",
    "subtitle": "Tamen (IE/AU), Son of Sesh, Rikipicchi b2b dj Lis, Kizzero b2b Gimmeamfbreakbeat, Déandrah (VJ) · Studios",
    "source": "ot301",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "lofi-Winterbloesem20261219",
+   "title": "Winterbloesem",
+   "venue": "Lofi",
+   "start": "2026-12-19T22:00:00+01:00",
+   "url": "https://weeztix.shop/tt9czr8m",
+   "category": "club",
+   "end": "2026-12-20T05:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -12391,17 +12402,17 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337712",
+   "id": "jazzin-2344710",
    "title": "Christmas Special! Lindy Hop Crash Course",
    "venue": "Kompaszaal",
    "start": "2026-12-20T11:00:00+01:00",
    "url": "https://www.kompaszaal.nl/agenda/",
-   "category": "other",
+   "category": "jazz",
    "status": "normal",
    "price": "€55",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "amsterdamalternative-23318",
@@ -12468,7 +12479,7 @@
    "category": "club",
    "end": "2026-12-20T23:00:00+01:00",
    "status": "normal",
-   "price": "€32,50",
+   "price": "€35,50",
    "kind": "event",
    "source": "thuishaven",
    "added": "2026-12-02"
@@ -12503,7 +12514,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337768",
+   "id": "jazzin-2344771",
    "title": "Cotton Club Big Band: afscheid Simon Lutz",
    "venue": "Zaal 100",
    "start": "2026-12-20T14:00:00+01:00",
@@ -12513,7 +12524,7 @@
    "price": "€10",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "concertgebouw-b399c407acb1",
@@ -12794,7 +12805,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337670",
+   "id": "jazzin-2344668",
    "title": "Jazz op zondag feat. Bart Wirtz",
    "venue": "Café de Engelbewaarder",
    "start": "2026-12-20T16:30:00+01:00",
@@ -12805,7 +12816,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "jazzin-2297241",
@@ -12822,7 +12833,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341953",
+   "id": "jazzin-2348965",
    "title": "Le Trou 4 year anniversary",
    "venue": "Contra",
    "start": "2026-12-20T17:00:00+01:00",
@@ -12831,7 +12842,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "melkweg-27389",
@@ -12845,20 +12856,6 @@
    "kind": "event",
    "subtitle": "support: Dear Omen",
    "source": "melkweg",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "qfactory-e6397bb6-21db-4ee3-8496-1e83a121cce4",
-   "title": "The Quick Style in Amsterdam!",
-   "venue": "Q-Factory",
-   "start": "2026-12-20T19:00:00+01:00",
-   "url": "https://q-factory.com/nl/events/the-quick-style-in-amsterdam-",
-   "category": "theatre",
-   "status": "normal",
-   "image": "https://a.storyblok.com/f/287632/2300x1552/bcd540e768/quckstyle.jpeg",
-   "kind": "event",
-   "subtitle": "Dance, Hip-hop · Grote Zaal",
-   "source": "qfactory",
    "added": "2026-12-02"
   },
   {
@@ -12983,7 +12980,21 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341999",
+   "id": "qfactory-e6397bb6-21db-4ee3-8496-1e83a121cce4",
+   "title": "The Quick Style in Amsterdam!",
+   "venue": "Q-Factory",
+   "start": "2026-12-20T20:00:00+01:00",
+   "url": "https://q-factory.com/nl/events/the-quick-style-in-amsterdam-",
+   "category": "theatre",
+   "status": "normal",
+   "image": "https://a.storyblok.com/f/287632/2300x1552/bcd540e768/quckstyle.jpeg",
+   "kind": "event",
+   "subtitle": "Dance, Hip-hop · Grote Zaal",
+   "source": "qfactory",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-2349012",
    "title": "The Joe Cuba Legacy Septet • Salsa Night",
    "venue": "ZOJazz Stage",
    "start": "2026-12-20T20:00:00+01:00",
@@ -12992,7 +13003,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "kleinekomedie-3443-202612202015",
@@ -13030,7 +13041,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/our-love-began-here-and-here-it-will-end-16cy",
    "category": "music",
    "status": "normal",
-   "price": "€ 15,00–€ 19,00",
    "image": "https://img.muziekgebouw.nl/OCXbhJuY3ofvKX-6y4efWeGW0tlAfHXrIE4tMOhm0DA/c:7008:3961:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjI4MF9vcmlnLkpQRw",
    "kind": "event",
    "subtitle": "Dimitra Sofroniou",
@@ -13919,7 +13929,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337442",
+   "id": "jazzin-2344442",
    "title": "Hidden Jazz Club",
    "venue": "De Duif",
    "start": "2026-12-23T20:00:00+01:00",
@@ -13928,7 +13938,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "roodebioscoop-c17b542c18a0",
@@ -13966,6 +13976,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/ayoub-lp48",
    "category": "theatre",
    "status": "sold_out",
+   "price": "€ 20,00",
    "image": "https://img.dekleinekomedie.nl/iKpiNfYgyKCF3LNdn1ARhVXuKFsfxXobZJ0jSno2lMk/c:3967:2242:nowe:0:1935/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI5NF9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "En verbied vogels om te fluiten",
@@ -13985,7 +13996,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2330772",
+   "id": "jazzin-2344721",
    "title": "Jazz | Timothy Banchet",
    "venue": "Sociëteit de Kring",
    "start": "2026-12-23T21:00:00+01:00",
@@ -13994,7 +14005,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "westergas-427920c09203",
@@ -14053,7 +14064,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341954",
+   "id": "jazzin-2348966",
    "title": "Christmas Dinner Show with Oscar Ployart trio",
    "venue": "Contra",
    "start": "2026-12-24T18:00:00+01:00",
@@ -14062,10 +14073,10 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2342000",
+   "id": "jazzin-2349013",
    "title": "Beats, Books & Bites • By Georgy Morhea • A Classic Christmas • 2nd Edition",
    "venue": "ZOJazz Stage",
    "start": "2026-12-24T18:00:00+01:00",
@@ -14074,10 +14085,10 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2341987",
+   "id": "jazzin-2349000",
    "title": "Ola Rud",
    "venue": "Pompstation",
    "start": "2026-12-24T19:00:00+01:00",
@@ -14086,7 +14097,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "vrankrijk-8249fcc6c9a0",
@@ -14255,7 +14266,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341955",
+   "id": "jazzin-2348967",
    "title": "Christmas Dinner Show with Laura Dooge: A Very Dooge Christmas",
    "venue": "Contra",
    "start": "2026-12-25T19:00:00+01:00",
@@ -14264,7 +14275,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "mezrab-4884",
@@ -14352,7 +14363,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337697",
+   "id": "jazzin-2344695",
    "title": "Kerstconcert 26 dec Lidy Blijdorp en Simon Adda Reys",
    "venue": "Salon de IJzerstaven",
    "start": "2026-12-26T14:00:00+01:00",
@@ -14361,7 +14372,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "splendor-111716347",
@@ -14421,7 +14432,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337733",
+   "id": "jazzin-2344736",
    "title": "Het Roode Kerstdiner met live muziek van The Jazz Cat Duo",
    "venue": "De Roode Remise",
    "start": "2026-12-26T17:30:00+01:00",
@@ -14432,7 +14443,7 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "comedycafe-10003394-1798308000-1798315200",
@@ -14448,7 +14459,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341978",
+   "id": "jazzin-2348990",
    "title": "Berend van den Berg",
    "venue": "Café Parisius",
    "start": "2026-12-26T19:00:00+01:00",
@@ -14457,10 +14468,10 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2341956",
+   "id": "jazzin-2348968",
    "title": "Christmas Dinner Show: Koen Verlaan sings Frank Sinatra",
    "venue": "Contra",
    "start": "2026-12-26T19:00:00+01:00",
@@ -14469,10 +14480,10 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2341988",
+   "id": "jazzin-2349001",
    "title": "Anton Jämtander",
    "venue": "Pompstation",
    "start": "2026-12-26T19:00:00+01:00",
@@ -14481,7 +14492,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "concertgebouw-dd165905ac16",
@@ -14595,19 +14606,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "lofi-bd2904d95450",
-   "title": "FSTM with Moodymann",
-   "venue": "Lofi",
-   "start": "2026-12-27T00:00:00+01:00",
-   "url": "https://weeztix.shop/gkys9jf2",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
-   "added": "2026-12-02"
-  },
-  {
    "id": "pllek-51d867aba5ba",
    "title": "Yogales Amsterdam met uitzicht | Vinyasa Flow",
    "venue": "Pllek",
@@ -14665,7 +14663,7 @@
    "category": "club",
    "end": "2026-12-27T23:00:00+01:00",
    "status": "normal",
-   "price": "€24,50",
+   "price": "€29,50",
    "kind": "event",
    "subtitle": "House",
    "source": "thuishaven",
@@ -14732,7 +14730,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/icarus-8-d4k7",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 29,00",
    "image": "https://img.muziekgebouw.nl/jALgfe9tHPrdzASBJQkHMkdFm8pxv0mnXh7qfKAKMdA/c:5615:3174:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTM4OV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Cappella Amsterdam + Nieuw Amsterdams Klarinet Kwartet",
@@ -14769,7 +14766,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341957",
+   "id": "jazzin-2348969",
    "title": "Christmas afterparty with Golden boy Graves",
    "venue": "Contra",
    "start": "2026-12-27T16:00:00+01:00",
@@ -14778,7 +14775,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "concertgebouw-95937318e76d",
@@ -14835,7 +14832,7 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337671",
+   "id": "jazzin-2344669",
    "title": "Jazz op zondag feat. Una Bergin",
    "venue": "Café de Engelbewaarder",
    "start": "2026-12-27T16:30:00+01:00",
@@ -14846,10 +14843,10 @@
    "kind": "event",
    "free": true,
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
-   "id": "jazzin-2341980",
+   "id": "jazzin-2348992",
    "title": "Janne Schra – Work out",
    "venue": "De KHL",
    "start": "2026-12-27T17:00:00+01:00",
@@ -14858,7 +14855,7 @@
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "comedycafe-10003611-1798394400-1798401600",
@@ -14874,16 +14871,16 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337713",
+   "id": "jazzin-2344711",
    "title": "Simple Music Ensemble. Festive Magic",
    "venue": "Kompaszaal",
    "start": "2026-12-27T18:00:00+01:00",
    "url": "https://www.kompaszaal.nl/agenda/",
-   "category": "music",
+   "category": "jazz",
    "status": "normal",
    "kind": "event",
    "source": "jazzin",
-   "added": "2026-12-02"
+   "added": "2026-12-03"
   },
   {
    "id": "bitterzoet-27b3ca78-bc27-4292-b90c-6bd8db962cbc",
@@ -14977,6 +14974,19 @@
    "status": "normal",
    "kind": "event",
    "source": "comedycafe",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "lofi-bd2904d95450",
+   "title": "FSTM with Moodymann",
+   "venue": "Lofi",
+   "start": "2026-12-27T22:00:00+01:00",
+   "url": "https://weeztix.shop/gkys9jf2",
+   "category": "club",
+   "end": "2026-12-28T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -15264,6 +15274,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "comedycafe-10003613-1798567200-1798574400",
+   "title": "BETWIXMAS COMEDY WEEK: Cocktails & Comedy",
+   "venue": "Comedy Café",
+   "start": "2026-12-29T18:00:00+01:00",
+   "url": "https://www.comedycafe.nl/agenda/cocktails-comedy-26/",
+   "category": "theatre",
+   "end": "2026-12-29T20:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "comedycafe",
+   "added": "2026-12-03"
+  },
+  {
    "id": "mezrab-5027",
    "title": "Welcome to the Playground",
    "venue": "Mezrab",
@@ -15391,21 +15414,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "westergas-37f2cbb6eed8",
-   "title": "Summer Breeze Latin Night – The last dance of 2026",
-   "venue": "Westergas",
-   "start": "2026-12-30T00:00:00+01:00",
-   "url": "https://www.westweelde.nl/events/summer-breeze-latin-night-at-westweelde-the-last-dance-of-2026-2026-12-30",
-   "category": "club",
-   "end": "2026-12-31T23:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "WestWeelde - De Club",
-   "source": "westergas",
-   "added": "2026-12-02"
-  },
-  {
    "id": "ketelhuis-tin-castle-film-soep-202612301045",
    "title": "Tin Castle",
    "venue": "Het Ketelhuis",
@@ -15481,7 +15489,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-161l",
    "category": "music",
    "status": "normal",
-   "price": "€ 20,00–€ 25,00",
    "image": "https://img.muziekgebouw.nl/TgbfC4I2RcichR_y15pmyKla1YDgOfSMF66iSpu7Cww/c:1386:783:nowe:0:24/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjU1Nl9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -15544,6 +15551,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "westergas-37f2cbb6eed8",
+   "title": "Summer Breeze Latin Night – The last dance of 2026",
+   "venue": "Westergas",
+   "start": "2026-12-30T20:00:00+01:00",
+   "url": "https://www.westweelde.nl/events/summer-breeze-latin-night-at-westweelde-the-last-dance-of-2026-2026-12-30",
+   "category": "club",
+   "end": "2026-12-31T04:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "WestWeelde - De Club",
+   "source": "westergas",
+   "added": "2026-12-02"
+  },
+  {
    "id": "muziekgebouw-15796-202612302015",
    "title": "Maar wat er ook gebeurt er klinkt muziek",
    "venue": "Muziekgebouw aan 't IJ",
@@ -15598,19 +15619,6 @@
    "kind": "event",
    "free": true,
    "source": "studiok",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "lofi-0d872a1dc8d2",
-   "title": "Palet × Lofi • New Year’s Eve",
-   "venue": "Lofi",
-   "start": "2026-12-31T00:00:00+01:00",
-   "url": "https://weeztix.shop/8qdcmxz9",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -15686,18 +15694,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2341958",
-   "title": "New Year's special: live jazz dinner & drinks + DJ's",
-   "venue": "Contra",
-   "start": "2026-12-31T18:00:00+01:00",
-   "url": "https://contra.weticket.io/new-year-s-special-live-jazz-dinner-drinks-dj-s",
-   "category": "jazz",
-   "status": "normal",
-   "kind": "event",
-   "source": "jazzin",
-   "added": "2026-12-03"
-  },
-  {
    "id": "pllek-26e2162ed334",
    "title": "OUD & NIEUW 2026",
    "venue": "Pllek",
@@ -15710,36 +15706,12 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2337714",
-   "title": "New Years Groovers",
-   "venue": "Kompaszaal",
-   "start": "2026-12-31T19:00:00+01:00",
-   "url": "https://www.kompaszaal.nl/agenda/",
-   "category": "jazz",
-   "status": "normal",
-   "kind": "event",
-   "source": "jazzin",
-   "added": "2026-12-03"
-  },
-  {
-   "id": "jazzin-2341989",
-   "title": "Abhinav Khokhar",
-   "venue": "Pompstation",
-   "start": "2026-12-31T19:00:00+01:00",
-   "url": "https://pompstation.nu/agenda",
-   "category": "jazz",
-   "status": "normal",
-   "kind": "event",
-   "source": "jazzin",
-   "added": "2026-12-03"
-  },
-  {
    "id": "studiok-02cbc8987f49",
-   "title": "FEEST K+PEREN NYE: (DE DRUPPEL) DIE DE EMMER DOET OVERLOPEN",
+   "title": "DINER+FEEST K+PEREN NYE: DE DRUPPEL (DIE DE EMMER DOET OVERLOPEN)",
    "venue": "Studio/K",
    "start": "2026-12-31T19:00:00+01:00",
-   "url": "https://studio-k.nu/studiok-events/feest-kperen-nye-de-druppel-die-de-emmer-doet-overlopen/",
-   "category": "club",
+   "url": "https://studio-k.nu/studiok-events/dinertheaterfeest-kperen-nye-de-druppel-die-de-emmer-doet-overlopen/",
+   "category": "food",
    "status": "normal",
    "kind": "event",
    "source": "studiok",
@@ -15759,20 +15731,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "jazzin-2297243",
-   "title": "Jazz Jam Session",
-   "venue": "Café de Pianist",
-   "start": "2026-12-31T20:30:00+01:00",
-   "url": "https://www.cafedepianist.nl/agenda-live-muziek/",
-   "category": "jazz",
-   "status": "normal",
-   "price": "gratis",
-   "kind": "event",
-   "free": true,
-   "source": "jazzin",
-   "added": "2026-12-03"
-  },
-  {
    "id": "nieuweanita-9788",
    "title": "De beurskrach van 2027",
    "venue": "De Nieuwe Anita",
@@ -15784,6 +15742,19 @@
    "kind": "event",
    "subtitle": "OUD & Nieuwe Anita",
    "source": "nieuweanita",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "lofi-0d872a1dc8d2",
+   "title": "Palet × Lofi • New Year’s Eve",
+   "venue": "Lofi",
+   "start": "2026-12-31T21:00:00+01:00",
+   "url": "https://weeztix.shop/8qdcmxz9",
+   "category": "club",
+   "end": "2027-01-01T06:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -15828,6 +15799,20 @@
    "subtitle": "Line-up TBA",
    "source": "melkweg",
    "added": "2026-12-02"
+  },
+  {
+   "id": "paradiso-2960363",
+   "title": "WaveCave",
+   "venue": "Paradiso",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://www.paradiso.nl/programma/wavecave/2960363",
+   "category": "music",
+   "status": "normal",
+   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/facebook-wavecave.jpg",
+   "kind": "event",
+   "subtitle": "Meedeinen op jaren 80 wave in de Kelder",
+   "source": "paradiso",
+   "added": "2026-12-03"
   },
   {
    "id": "paradiso-2932040",
@@ -15887,6 +15872,18 @@
    "added": "2026-12-02"
   },
   {
+   "id": "studiok-f68853f79921",
+   "title": "FEEST K+PEREN NYE: DE DRUPPEL (DIE DE EMMER DOET OVERLOPEN)",
+   "venue": "Studio/K",
+   "start": "2026-12-31T23:00:00+01:00",
+   "url": "https://studio-k.nu/studiok-events/feest-kperen-nye-de-druppel-die-de-emmer-doet-overlopen/",
+   "category": "club",
+   "status": "normal",
+   "kind": "event",
+   "source": "studiok",
+   "added": "2026-12-03"
+  },
+  {
    "id": "nachbar-111698197",
    "title": "NYE w/ Vuur + Carlos Valdez",
    "venue": "Nachbar",
@@ -15899,19 +15896,6 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/2701/ticketShopLogo/blue-1d99.png",
    "kind": "event",
    "source": "nachbar",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "lofi-c37a15742685",
-   "title": "Ratherlost – New Year’s Day",
-   "venue": "Lofi",
-   "start": "2027-01-01T00:00:00+01:00",
-   "url": "https://weeztix.shop/zatnq2yb",
-   "category": "club",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -15965,6 +15949,19 @@
    "price": "€37,50",
    "kind": "event",
    "source": "thuishaven",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "lofi-c37a15742685",
+   "title": "Ratherlost – New Year’s Day",
+   "venue": "Lofi",
+   "start": "2027-01-01T15:00:00+01:00",
+   "url": "https://weeztix.shop/zatnq2yb",
+   "category": "club",
+   "end": "2027-01-02T10:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "lofi",
    "added": "2026-12-02"
   },
   {
@@ -16072,7 +16069,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-qvqj",
    "category": "music",
    "status": "normal",
-   "price": "€ 20,00–€ 25,00",
    "image": "https://img.muziekgebouw.nl/VVb_M5_AUbWmEwI5tuGv_7bl8Ub2mXporVDlzzTVuEI/c:1386:783:nowe:0:38/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjU1NF9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -16084,7 +16080,7 @@
    "title": "Indiestad Nieuwjaarsborrel - Elephant, Eskalatie, The Bird Experience, Insane Revenue Service e.a.",
    "venue": "Paradiso",
    "start": "2027-01-02T18:00:00+01:00",
-   "url": "https://www.paradiso.nl/programma/indiestad-nieuwjaarsborrel/2954246",
+   "url": "https://www.paradiso.nl/programma/indiestad-nieuwjaarsborrel-elephant-eskalatie-the-bird-experience-insane-revenue-service-e-a/2954246",
    "category": "music",
    "status": "normal",
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/RaviSmits_07142.jpg",
@@ -16213,7 +16209,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/fest-6-ltcj",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 23,00",
    "image": "https://img.muziekgebouw.nl/A_kcArLl0W5xNbDmcwqQmi9mHuDYPVG6bn60ZGcOLxU/c:4122:2332:nowe:378:666/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjM5NV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Zonzo Compagnie",
@@ -16656,7 +16651,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/opening-installatie-aiskju-b-ltlw",
    "category": "music",
    "status": "normal",
-   "price": "€ 8,00–€ 10,00",
    "image": "https://img.muziekgebouw.nl/xEXVE9Zc0q_UH_o3417JMpjMeda6-PTxipHW13J0Vs0/c:3823:2161/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjU0OF9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Tim Otto Roth + Daan van Eijk",
@@ -16665,7 +16659,7 @@
   },
   {
    "id": "paradiso-2959307",
-   "title": "Opening 50 Jaar Punk in Paradiso - Glen Matlock",
+   "title": "Glen Matlock - Opening 50 Jaar Punk in Paradiso",
    "venue": "Paradiso",
    "start": "2027-01-06T20:00:00+01:00",
    "url": "https://www.paradiso.nl/programma/opening-50-jaar-punk-in-paradiso/2959307",
@@ -17124,7 +17118,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/robert-henke-presents-first-light-qvf7",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 29,00",
    "image": "https://img.muziekgebouw.nl/ms1l9bN9ebRfAr1Ys7TWgMzyg5yRdzaUET26teenMbg/c:2289:1294/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjMxOV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "FIBER X The Rest is Noise 2027",
@@ -17283,7 +17276,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/pan-2027-7dxp",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 35,00",
    "image": "https://img.muziekgebouw.nl/zv1aYijMafOfwJkULYmkieIQ2NIAejQmpjZBwjJBiLg/c:6047:3418:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDM5MV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Calefax + special guests",
@@ -17557,7 +17549,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/soundlab-workshop-5pxx",
    "category": "other",
    "status": "normal",
-   "price": "€ 10,00–€ 13,50",
    "image": "https://img.muziekgebouw.nl/0Z8Hk5mT9podxA9p2h6dB4XbQLXjB4Fo1kit7Z6TyDo/c:1350:763:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTU4NV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Voor kinderen (7+) met volwassenen",
@@ -17721,7 +17712,6 @@
    "url": "https://www.muziekgebouw.nl/nl/agenda/fatma-said-en-het-duitse-lied-xgj7",
    "category": "music",
    "status": "normal",
-   "price": "€ 12,50–€ 55,00",
    "image": "https://img.muziekgebouw.nl/LO9niWUuLbXdAHcmzvali4nfh7MqatEoCdJXpus6scc/c:4000:2260:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzcwNF9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Fatma Said + Malcolm Martineau",
