@@ -45,13 +45,9 @@
   },
   {
    "venue": "Bitterzoet",
-   "username": null,
+   "username": "bitterzoet",
    "why": "site refuses requests; club nights are missing",
-   "candidates": [
-    "bitterzoet",
-    "bitterzoetamsterdam",
-    "bitterzoet_amsterdam"
-   ]
+   "source": "Graph API 2026-12-04 (posts confirm the venue)"
   },
   {
    "venue": "Cinecenter",
@@ -183,14 +179,9 @@
   },
   {
    "venue": "De Balie",
-   "username": null,
+   "username": "de_balie",
    "why": "agenda items often without time",
-   "candidates": [
-    "debalie",
-    "de_balie",
-    "debalieamsterdam",
-    "debalie_amsterdam"
-   ]
+   "source": "Graph API 2026-12-04 (posts confirm the venue)"
   },
   {
    "venue": "Westergas",
@@ -300,10 +291,10 @@
    "username": null,
    "why": "site unreachable; jazz every night",
    "candidates": [
-    "cafealto",
     "cafe_alto",
     "cafealtoamsterdam"
-   ]
+   ],
+   "note": "@cafealto is a Brazilian café (Serra dos Pinheiros), not ours"
   },
   {
    "venue": "Waterhole",
@@ -326,13 +317,9 @@
   },
   {
    "venue": "Doka",
-   "username": null,
+   "username": "doka_amsterdam",
    "why": "club; no agenda source",
-   "candidates": [
-    "doka.amsterdam",
-    "dokaamsterdam",
-    "doka_amsterdam"
-   ]
+   "source": "Graph API 2026-12-04 (posts confirm the venue)"
   }
  ]
 }

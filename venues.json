@@ -807,6 +807,18 @@
    "lng": 4.9266131,
    "address": "Bijdorpstraat 1, 1096 AP, Amsterdam (Bajesdorp)",
    "source": "osm:adres"
+  },
+  "Doka": {
+   "lat": 52.353683,
+   "lng": 4.9119461,
+   "address": "Wibautstraat 150, 1091 GR, Amsterdam",
+   "source": "osm:adres"
+  },
+  "Cinecenter": {
+   "lat": 52.3650011,
+   "lng": 4.8816806,
+   "address": "Lijnbaansgracht 236, 1017 PH, Amsterdam",
+   "source": "osm:adres"
   }
  },
  "aliases": {
@@ -831,6 +843,8 @@
   "Woonruimte Coöperatief": "adres onbekend",
   "Contra Amsterdam": "adres onbekend (zelfde als Contra)",
   "SpareKey": "adres onbekend",
-  "Plan B (Amsterdam-Noord)": "adres onbekend (projectruimte in Amsterdam-Noord; OSM vindt alleen een andere Plan B aan de Overtoom)"
+  "Plan B (Amsterdam-Noord)": "adres onbekend (projectruimte in Amsterdam-Noord; OSM vindt alleen een andere Plan B aan de Overtoom)",
+  "Cafe Conrad": "adres onzeker (Jazz Collectief-pagina noemt Zocherstraat 10, maar niet duidelijk of dat het café is)",
+  "Jazzcafé NieuweMeer AALSMEER": "buiten Amsterdam (Aalsmeer)"
  }
 }

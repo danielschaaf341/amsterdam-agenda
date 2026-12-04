@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-03",
+ "_last_review": "2026-12-04",
  "events": {
   "jazzin-2337745": {
    "category": "music",
@@ -822,6 +822,62 @@
     "venue": "W139",
     "category": "other",
     "subtitle": null
+   }
+  },
+  "jazzin-2344758": {
+   "category": "theatre",
+   "why": "Turkse stand-up comedy met diner, geen jazz",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2344767": {
+   "category": "talk",
+   "why": "poëzieavond (dichters)",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2344705": {
+   "category": "other",
+   "why": "dansles + vrij dansen",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2344710": {
+   "category": "other",
+   "why": "Lindy Hop-cursus",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2344768": {
+   "category": "other",
+   "why": "klimaatfestival, geen jazzconcert",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2343982": {
+   "category": "music",
+   "why": "klassiek / 12 uur muziek (CvA)",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-2344709": {
+   "category": "food",
+   "why": "buurtkerstdiner met dansles",
+   "by": "qa 2026-12-04",
+   "was": {
+    "category": "jazz"
    }
   }
  }
