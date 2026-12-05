@@ -55,6 +55,19 @@ def extract_events(html: str) -> list[dict]:
     return out
 
 
+DANCE_CLASS = re.compile(r"\b(classes|crash course|dansles|les en vrijdansen|dance class)\b", re.I)
+
+
+def _category(title: str) -> str:
+    # Zaal 100 lists its restaurant nights here ('Restaurant: Yayang' on Wednesdays) → food
+    if re.match(r"\s*(restaurant|eetcaf[eé]|volkskeuken|voku)\b", title, re.I):
+        return "food"
+    # Kompaszaal lists swing dance lessons ('Kick-Off Weekly Classes', 'Lindy Hop Crash Course')
+    if DANCE_CLASS.search(title) and not re.search(r"\b(concert|live)\b", title, re.I):
+        return "other"
+    return "jazz"
+
+
 def parse(raw: str, today: date) -> list[Event]:
     out = []
     for o in extract_events(raw):
@@ -95,7 +108,7 @@ def parse(raw: str, today: date) -> list[Event]:
             all_day=t is None,
             url=o.get("site") or HOMEPAGE,
             # Zaal 100 lists its restaurant nights here ('Restaurant: Yayang' on Wednesdays) → food
-            category="food" if re.match(r"\s*(restaurant|eetcaf[eé]|volkskeuken|voku)\b", title, re.I) else "jazz",
+            category=_category(title),
             status="cancelled" if re.search(r"cancel|afgelast", title, re.I)
             else "sold_out" if re.search(r"sold ?out|uitverkocht", title, re.I) else "normal",
             price="gratis" if price and price.lower() in ("free", "gratis", "€0", "0") else price,

@@ -218,3 +218,14 @@ def test_lofi_times_from_weeztix_shop():
     night, other = lofi.parse(raw, _d(2026, 12, 3))
     assert (night.start.hour, night.end.hour, night.all_day) == (22, 6, False)
     assert other.all_day
+
+
+def test_ot301_free_price_text_and_jazzin_dance_classes():
+    from scrapers import jazzin, ot301
+    assert ot301._price("Free") == "gratis"
+    assert ot301._price("12.50") == "€ 12.50"
+    assert ot301._price("pay what you can") == "pay what you can"
+    assert jazzin._category("Kick-Off Weekly Classes Jan-March") == "other"
+    assert jazzin._category("Christmas Special! Lindy Hop Crash Course") == "other"
+    assert jazzin._category("Restaurant: Yayang") == "food"
+    assert jazzin._category("Jazz op zondag feat. Bart Wirtz") == "jazz"

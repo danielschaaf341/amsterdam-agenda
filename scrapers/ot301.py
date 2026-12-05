@@ -5,6 +5,7 @@ items repeating ≥4× (Lunch at Café Gilde) are folded into one kind="weekly" 
 """
 from __future__ import annotations
 
+import re
 from datetime import date, datetime
 
 from .base import Event, TZ, clean, collapse_recurring, guess_category, make_id
@@ -34,6 +35,15 @@ def fetch(client, today: date) -> list[dict]:
     return items
 
 
+def _price(price: str) -> str | None:
+    """'0' / 'Free' / 'gratis' → 'gratis'; a bare amount → '€ N'; other text as is."""
+    if not price:
+        return None
+    if price in ("0", "0.00") or price.lower() in ("free", "gratis", "free entry"):
+        return "gratis"
+    return f"€ {price}" if re.fullmatch(r"\d+(?:[.,]\d+)?", price) else price
+
+
 def parse(raw: list[dict], today: date) -> list[Event]:
     return collapse_recurring(parse_items(raw, VENUE, NAME), NAME)
 
@@ -61,6 +71,6 @@ def parse_items(raw: list[dict], venue: str | None, source: str = NAME) -> list[
             url=f"https://www.ot301.nl/agenda/{x['id']}" if source == NAME
             else f"https://amsterdamalternative.nl/agenda/{x['id']}",
             category=TYPE_CATEGORY.get(kind) or guess_category(f"{title} {kind}"),
-            price=("gratis" if price in ("0", "0.00") else f"€ {price}") if price else None,
+            price=_price(price),
         ))
     return out
