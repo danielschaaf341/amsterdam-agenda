@@ -200,6 +200,8 @@ Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insen
 
 ## Quirks worth remembering
 
+- jazzin renumbered all its events on 2026-12-05 → jazzin ids are a hash of venue + start + title
+  (not the native id), so overrides keep working; exact repeats in its feed are dropped.
 - De Balie `vo.date_time_raw` says `+00:00` but is local time → `parse_iso(…, assume_local=True)`.
 - Melkweg `isPublished: false` means "ticket sale closed" (sold out/cancelled), not hidden.
 - Paradiso GraphQL: `site=paradisoNederlands`, paginate with `searchAfter` = last `sort`;

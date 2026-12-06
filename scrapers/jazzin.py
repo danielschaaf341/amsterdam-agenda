@@ -70,6 +70,7 @@ def _category(title: str) -> str:
 
 def parse(raw: str, today: date) -> list[Event]:
     out = []
+    seen: set[str] = set()
     for o in extract_events(raw):
         venue = clean(o.get("venue")) or VENUE
         if venue.casefold() in OWN_SCRAPER_VENUES:
@@ -98,8 +99,14 @@ def parse(raw: str, today: date) -> list[Event]:
         price = clean(str(o.get("price") or "")) or None
         if price and re.fullmatch(r"\d+(?:[.,]\d{1,2})?", price) and price not in ("0",):
             price = f"€ {price.replace('.', ',')}"   # jazzin sometimes gives a bare number ('10')
+        eid = make_id(NAME, venue, start.isoformat(), title)
+        if eid in seen:          # jazzin sometimes lists the same gig twice
+            continue
+        seen.add(eid)
         out.append(Event(
-            id=make_id(NAME, o["id"]),
+            # jazzin renumbers its events now and then (all ids changed on 2026-12-05), which
+            # orphaned overrides → id from venue + start + title instead of the native id
+            id=eid,
             title=title,
             subtitle=None,  # address omitted: the venue name is enough on a phone
             venue=venue,

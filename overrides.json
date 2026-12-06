@@ -1,128 +1,144 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-05",
+ "_last_review": "2026-12-06",
  "events": {
-  "jazzin-2337745": {
+  "jazzin-9a73f684b603": {
    "category": "music",
    "why": "open podium voor kamermuziek (klassiek)",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2337745"
   },
-  "jazzin-2337748": {
+  "jazzin-f4fa364f6620": {
    "category": "music",
    "why": "Braziliaanse muziek",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2337748"
   },
-  "jazzin-2337750": {
+  "jazzin-d543c5f2f6f6": {
    "category": "music",
    "why": "blues",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2337750"
   },
-  "jazzin-2337707": {
+  "jazzin-24425cf0b1c8": {
    "category": "other",
-   "why": "dansles",
-   "by": "qa 2026-12-02",
+   "why": "dansles + vrij dansen",
+   "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2344705"
   },
-  "jazzin-2340034": {
+  "jazzin-69e094fd93aa": {
    "category": "theatre",
    "why": "theatershow in Torpedo Theater",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2340034"
   },
-  "jazzin-2336873": {
+  "jazzin-df729adffa3e": {
    "category": "music",
    "why": "klassiek",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2336873"
   },
-  "jazzin-2337710": {
+  "jazzin-96dc0efa51c4": {
    "category": "music",
    "why": "filmmuziek-ensemble",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2337710"
   },
-  "jazzin-2337764": {
+  "jazzin-a3e71e7cef74": {
    "category": "talk",
-   "why": "poëzieavond",
-   "by": "qa 2026-12-02",
+   "why": "poëzieavond (dichters)",
+   "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2344767"
   },
-  "jazzin-2337765": {
+  "jazzin-4b7855adcb7a": {
    "category": "other",
-   "why": "klimaatfestival",
-   "by": "qa 2026-12-02",
+   "why": "klimaatfestival, geen jazzconcert",
+   "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2344768"
   },
-  "jazzin-2337711": {
+  "jazzin-fb179f875585": {
    "category": "food",
-   "why": "diner + dansles + live muziek",
-   "by": "qa 2026-12-02",
+   "why": "buurtkerstdiner met dansles",
+   "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2344709"
   },
-  "jazzin-2337767": {
+  "jazzin-620fb7963643": {
    "category": "music",
    "why": "rock/punk-bands",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2337767"
   },
-  "jazzin-2337712": {
+  "jazzin-20388cd63621": {
    "category": "other",
-   "why": "dansles",
-   "by": "qa 2026-12-02",
+   "why": "Lindy Hop-cursus",
+   "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2344710"
   },
-  "jazzin-2337713": {
+  "jazzin-81907094c953": {
    "category": "music",
    "why": "filmmuziek-ensemble",
    "by": "qa 2026-12-02",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2337713"
   },
-  "jazzin-2336349": {
+  "jazzin-46c56f7e5cac": {
    "hide": true,
    "why": "dubbel: zelfde avond als 'Jazz Thursdays w/ Amsterdam Jazz Trio + Jula Kalshoven & Goldmund'",
    "by": "qa 2026-12-02",
-   "was": "Jazz Thursdays w/ Jula Kalshoven & Goldmund"
+   "was": "Jazz Thursdays w/ Jula Kalshoven & Goldmund",
+   "old_id": "jazzin-2336349"
   },
-  "jazzin-2225367": {
+  "jazzin-f1cbc082a2c3": {
    "hide": true,
    "why": "dubbel: zelfde show als 'Christmas Dinner Show with Laura Dooge' (Contra)",
    "by": "qa 2026-12-02",
-   "was": "\"A Very Dooge Christmas\" CHRISTMAS DINNER SHOW with quartet"
+   "was": "\"A Very Dooge Christmas\" CHRISTMAS DINNER SHOW with quartet",
+   "old_id": "jazzin-2225367"
   },
-  "jazzin-1572557": {
+  "jazzin-11809cd28296": {
    "hide": true,
    "why": "dubbel: zelfde avond als 'Jazz Night W/ The Trace' (Oedipus)",
    "by": "qa 2026-12-02",
-   "was": "The Naishtat - The Trace"
+   "was": "The Naishtat - The Trace",
+   "old_id": "jazzin-1572557"
   },
   "paradiso-2947758": {
    "category": "other",
@@ -824,74 +840,51 @@
     "subtitle": null
    }
   },
-  "jazzin-2344758": {
+  "jazzin-82fd0e3c1e5b": {
    "category": "theatre",
    "why": "Turkse stand-up comedy met diner, geen jazz",
    "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2344758"
   },
-  "jazzin-2344767": {
-   "category": "talk",
-   "why": "poëzieavond (dichters)",
-   "by": "qa 2026-12-04",
-   "was": {
-    "category": "jazz"
-   }
-  },
-  "jazzin-2344705": {
-   "category": "other",
-   "why": "dansles + vrij dansen",
-   "by": "qa 2026-12-04",
-   "was": {
-    "category": "jazz"
-   }
-  },
-  "jazzin-2344710": {
-   "category": "other",
-   "why": "Lindy Hop-cursus",
-   "by": "qa 2026-12-04",
-   "was": {
-    "category": "jazz"
-   }
-  },
-  "jazzin-2344768": {
-   "category": "other",
-   "why": "klimaatfestival, geen jazzconcert",
-   "by": "qa 2026-12-04",
-   "was": {
-    "category": "jazz"
-   }
-  },
-  "jazzin-2343982": {
+  "jazzin-bea20e0e92a0": {
    "category": "music",
    "why": "klassiek / 12 uur muziek (CvA)",
    "by": "qa 2026-12-04",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2343982"
   },
-  "jazzin-2344709": {
-   "category": "food",
-   "why": "buurtkerstdiner met dansles",
-   "by": "qa 2026-12-04",
-   "was": {
-    "category": "jazz"
-   }
-  },
-  "jazzin-2297244": {
+  "jazzin-290734a74f3c": {
    "category": "club",
    "why": "DJ-discoavond op oudejaarsavond",
    "by": "qa 2026-12-05",
    "was": {
     "category": "jazz"
-   }
+   },
+   "old_id": "jazzin-2297244"
   },
-  "jazzin-2344713": {
+  "jazzin-b3c6f0faa99e": {
    "category": "other",
    "why": "dansdag met diner en feest (Kompaszaal)",
    "by": "qa 2026-12-05",
+   "was": {
+    "category": "jazz"
+   },
+   "old_id": "jazzin-2344713"
+  },
+  "mezrab-5123": {
+   "hide": true,
+   "why": "Mezrab te gast in de Verkadefabriek ('s-Hertogenbosch), buiten Amsterdam",
+   "by": "qa 2026-12-06"
+  },
+  "jazzin-aeb182258a20": {
+   "category": "other",
+   "why": "finissage van een expositie (Zaal 100)",
+   "by": "qa 2026-12-06",
    "was": {
     "category": "jazz"
    }

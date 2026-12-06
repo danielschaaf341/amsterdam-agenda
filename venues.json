@@ -444,12 +444,6 @@
    "address": "Van Ostadestraat 55, 1072 SN, Amsterdam",
    "source": "osm:naam"
   },
-  "Muziekgebouw": {
-   "lat": 52.378271,
-   "lng": 4.913108,
-   "address": "Piet Heinkade 1, 1019 BR, Amsterdam",
-   "source": "osm:adres"
-  },
   "Muziekgebouw aan 't IJ": {
    "lat": 52.378271,
    "lng": 4.913108,
@@ -827,7 +821,8 @@
   "Het Badhuistheater": "Mike's Badhuistheater",
   "De Boule de Boule": "De Boule De Boule",
   "Tolhuis, t.o. pont van Amsterdam Noord": "Tolhuistuin",
-  "Bajesdorp - GROND": "GROND"
+  "Bajesdorp - GROND": "GROND",
+  "Muziekgebouw": "Muziekgebouw aan 't IJ"
  },
  "not_on_map": {
   "ADM Noord – 't Groene Veld": "adres onbekend",
@@ -845,6 +840,7 @@
   "SpareKey": "adres onbekend",
   "Plan B (Amsterdam-Noord)": "adres onbekend (projectruimte in Amsterdam-Noord; OSM vindt alleen een andere Plan B aan de Overtoom)",
   "Cafe Conrad": "adres onzeker (Jazz Collectief-pagina noemt Zocherstraat 10, maar niet duidelijk of dat het café is)",
-  "Jazzcafé NieuweMeer AALSMEER": "buiten Amsterdam (Aalsmeer)"
+  "Jazzcafé NieuweMeer AALSMEER": "buiten Amsterdam (Aalsmeer)",
+  "The Swap Shop": "adres onbekend (Amsterdam Alternative-pagina noemt geen adres)"
  }
 }

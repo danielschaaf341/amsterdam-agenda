@@ -58,7 +58,7 @@ def parse_items(raw: list[dict], venue: str | None, source: str = NAME) -> list[
         kind = ((x.get("type") or {}).get("label") or "").lower()
         if kind in SKIP_TYPES:
             continue
-        title = clean(x.get("title"))
+        title = clean(x.get("title")).rstrip(" -–—:")   # "Life Drawing session -"
         lineup = clean(x.get("lineup"))
         room = clean(x.get("venue_room")).lstrip("-").strip()
         price = clean(str(x.get("price") or ""))

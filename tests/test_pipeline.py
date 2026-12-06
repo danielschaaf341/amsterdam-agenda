@@ -174,8 +174,8 @@ def test_jazzin_bare_number_price_gets_euro_sign():
     from conftest import FIXTURE_DATE, load_fixture
     from scrapers import jazzin
     prices = {e.id: e.price for e in jazzin.parse(load_fixture("jazzin"), FIXTURE_DATE)}
-    assert prices["jazzin-701294"] == "€ 25"          # fixture price is the bare number '25'
-    assert prices["jazzin-2094537"] == "€ 17,50"      # '17.50'
+    assert "€ 25" in prices.values()                  # fixture has the bare number '25'
+    assert "€ 17,50" in prices.values()               # '17.50'
     assert not any(p and p[0].isdigit() and p.replace(",", "").replace(".", "").isdigit() for p in prices.values())
 
 
@@ -229,3 +229,16 @@ def test_ot301_free_price_text_and_jazzin_dance_classes():
     assert jazzin._category("Christmas Special! Lindy Hop Crash Course") == "other"
     assert jazzin._category("Restaurant: Yayang") == "food"
     assert jazzin._category("Jazz op zondag feat. Bart Wirtz") == "jazz"
+
+
+def test_jazzin_ids_survive_renumbering():
+    """jazzin renumbered all its events on 2026-12-05; our ids must not depend on its numbers."""
+    import json
+    from conftest import FIXTURE_DATE, load_fixture
+    from scrapers import jazzin
+    raw = load_fixture("jazzin")
+    before = [e.id for e in jazzin.parse(raw, FIXTURE_DATE)]
+    renumbered = __import__("re").sub(r'(\\"id\\":)(\d+)', r"\g<1>9\2", raw)
+    assert renumbered != raw
+    assert [e.id for e in jazzin.parse(renumbered, FIXTURE_DATE)] == before
+
