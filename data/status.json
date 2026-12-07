@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T04:45:32+01:00",
+ "generated": "2026-12-07T04:43:36+01:00",
  "venues": {
   "akhnaton": {
    "name": "Akhnaton",
    "url": "https://akhnaton.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 3,
    "error": null,
    "fail_streak": 0
@@ -13,44 +13,44 @@
   "amsterdamalternative": {
    "name": "Amsterdam Alternative (netwerk)",
    "url": "https://amsterdamalternative.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 52,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 46,
    "error": null,
    "fail_streak": 0
   },
   "bellevue": {
    "name": "Theater Bellevue",
    "url": "https://www.theaterbellevue.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 32,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 31,
    "error": null,
    "fail_streak": 0
   },
   "bijlmerparktheater": {
    "name": "Bijlmer Parktheater",
    "url": "https://www.bijlmerparktheater.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 27,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 26,
    "error": null,
    "fail_streak": 0
   },
   "bimhuis": {
    "name": "Bimhuis",
    "url": "https://www.bimhuis.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 30,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 31,
    "error": null,
    "fail_streak": 0
   },
   "bitterzoet": {
    "name": "Bitterzoet",
    "url": "https://bitterzoet.weticket.io/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 9,
    "error": null,
    "fail_streak": 0
@@ -58,8 +58,8 @@
   "boomchicago": {
    "name": "Boom Chicago",
    "url": "https://boomchicago.nl/shows/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 4,
    "error": null,
    "fail_streak": 0
@@ -67,17 +67,17 @@
   "bourbonstreet": {
    "name": "Bourbon Street",
    "url": "https://www.bourbonstreet.nl/shows/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 14,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 13,
    "error": null,
    "fail_streak": 0
   },
   "brakkegrond": {
    "name": "De Brakke Grond",
    "url": "https://brakkegrond.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 2,
    "error": null,
    "fail_streak": 0
@@ -85,27 +85,27 @@
   "cafevoorwaarts": {
    "name": "Café Voorwaarts",
    "url": "https://cafevoorwaarts.nl/index.php/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
    "last_success": "2026-12-04T04:48:48+01:00",
    "events": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='cafevoorwaarts.nl', port=443): Max retries exceeded with url: /?post_type=tribe_events&ical=1&eventDisplay=list (Caused by NewConnectionError(\"HTTPSConnection(host='cafevoorwaarts.nl', port=443): Failed to establish a new connection: [Errno 101] Network is ",
    "stale": false,
-   "fail_streak": 2
+   "fail_streak": 3
   },
   "carre": {
    "name": "Carré",
    "url": "https://carre.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 8,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 6,
    "error": null,
    "fail_streak": 0
   },
   "cavia": {
    "name": "Filmhuis Cavia",
    "url": "https://www.filmhuiscavia.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 10,
    "error": null,
    "fail_streak": 0
@@ -113,8 +113,8 @@
   "cinetol": {
    "name": "Cinetol",
    "url": "https://cinetol.stager.co/shop/cinetol-tickets",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 16,
    "error": null,
    "fail_streak": 0
@@ -122,8 +122,8 @@
   "comedycafe": {
    "name": "Comedy Café",
    "url": "https://www.comedycafe.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 30,
    "error": null,
    "fail_streak": 0
@@ -131,17 +131,17 @@
   "concertgebouw": {
    "name": "Het Concertgebouw",
    "url": "https://www.concertgebouw.nl/concerten-en-tickets",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 89,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 90,
    "error": null,
    "fail_streak": 0
   },
   "deappel": {
    "name": "De Appel",
    "url": "https://www.deappel.nl/nl/events/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 3,
    "error": null,
    "fail_streak": 0
@@ -149,17 +149,17 @@
   "debalie": {
    "name": "De Balie",
    "url": "https://debalie.nl/programma/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 24,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 23,
    "error": null,
    "fail_streak": 0
   },
   "eye": {
    "name": "Eye Filmmuseum",
    "url": "https://www.eyefilm.nl/whats-on",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 3,
    "error": null,
    "fail_streak": 0
@@ -167,8 +167,8 @@
   "fchyena": {
    "name": "FC Hyena",
    "url": "https://fchyena.nl/films",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 1,
    "error": null,
    "fail_streak": 0
@@ -176,8 +176,8 @@
   "felixmeritis": {
    "name": "Felix Meritis",
    "url": "https://felixmeritis.nl/programma/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 3,
    "error": null,
    "fail_streak": 0
@@ -185,8 +185,8 @@
   "filmhallen": {
    "name": "Filmhallen",
    "url": "https://filmhallen.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 3,
    "error": null,
    "fail_streak": 0
@@ -194,8 +194,8 @@
   "framerframed": {
    "name": "Framer Framed",
    "url": "https://framerframed.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 7,
    "error": null,
    "fail_streak": 0
@@ -203,8 +203,8 @@
   "frascati": {
    "name": "Frascati",
    "url": "https://www.frascatitheater.nl/nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 32,
    "error": null,
    "fail_streak": 0
@@ -212,17 +212,17 @@
   "garagenoord": {
    "name": "Garage Noord",
    "url": "https://www.garagenoord.com/club",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 9,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 8,
    "error": null,
    "fail_streak": 0
   },
   "ingang": {
    "name": "Ingang",
    "url": "https://ingang.weticket.io/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 1,
    "error": null,
    "fail_streak": 0
@@ -230,8 +230,8 @@
   "instagram": {
    "name": "Instagram",
    "url": "https://github.com/danielschaaf341/amsterdam-agenda/blob/main/instagram/events.json",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 34,
    "error": null,
    "fail_streak": 0
@@ -239,35 +239,36 @@
   "ita": {
    "name": "Stadsschouwburg (ITA)",
    "url": "https://ita.nl/nl/agenda-stadsschouwburg",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 50,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 51,
    "error": null,
    "fail_streak": 0
   },
   "jazzin": {
    "name": "jazzin.amsterdam",
    "url": "https://jazzin.amsterdam/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 151,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 149,
    "error": null,
    "fail_streak": 0
   },
   "joesgarage": {
    "name": "Joe's Garage",
    "url": "https://joesgarage.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
    "last_success": "2026-12-06T04:45:32+01:00",
    "events": 16,
-   "error": null,
-   "fail_streak": 0
+   "error": "ReadTimeout: HTTPSConnectionPool(host='radar.squat.net', port=443): Read timed out. (read timeout=30)",
+   "stale": true,
+   "fail_streak": 1
   },
   "ketelhuis": {
    "name": "Het Ketelhuis",
    "url": "https://www.ketelhuis.nl/specials/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 10,
    "error": null,
    "fail_streak": 0
@@ -275,8 +276,8 @@
   "kleinekomedie": {
    "name": "De Kleine Komedie",
    "url": "https://www.dekleinekomedie.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 32,
    "error": null,
    "fail_streak": 0
@@ -284,8 +285,8 @@
   "kriterion": {
    "name": "Kriterion",
    "url": "https://www.kriterion.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 1,
    "error": null,
    "fail_streak": 0
@@ -293,26 +294,26 @@
   "lofi": {
    "name": "Lofi",
    "url": "https://lofi.amsterdam/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 9,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 8,
    "error": null,
    "fail_streak": 0
   },
   "maloemelo": {
    "name": "Maloe Melo",
    "url": "https://www.maloemelo.com/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 8,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 9,
    "error": null,
    "fail_streak": 0
   },
   "mediamatic": {
    "name": "Mediamatic",
    "url": "https://www.mediamatic.net/en/events",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 1,
    "error": null,
    "fail_streak": 0
@@ -320,71 +321,73 @@
   "melkweg": {
    "name": "Melkweg",
    "url": "https://www.melkweg.nl/nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 61,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 57,
    "error": null,
    "fail_streak": 0
   },
   "mezrab": {
    "name": "Mezrab",
    "url": "https://mezrab.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 33,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 34,
    "error": null,
    "fail_streak": 0
   },
   "mkz": {
    "name": "MKZ",
    "url": "https://radar.squat.net/en/node/4932",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
    "last_success": "2026-12-06T04:45:32+01:00",
    "events": 4,
-   "error": null,
-   "fail_streak": 0
+   "error": "ReadTimeout: HTTPSConnectionPool(host='radar.squat.net', port=443): Read timed out. (read timeout=30)",
+   "stale": true,
+   "fail_streak": 1
   },
   "mollichaoot": {
    "name": "Molli Chaoot",
    "url": "https://radar.squat.net/en/molli-chaoot",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
    "last_success": "2026-12-06T04:45:32+01:00",
    "events": 3,
-   "error": null,
-   "fail_streak": 0
+   "error": "ReadTimeout: HTTPSConnectionPool(host='radar.squat.net', port=443): Read timed out. (read timeout=30)",
+   "stale": true,
+   "fail_streak": 1
   },
   "mozaiek": {
    "name": "Podium Mozaïek",
    "url": "https://www.podiummozaiek.nl/programma/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 15,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 13,
    "error": null,
    "fail_streak": 0
   },
   "muziekgebouw": {
    "name": "Muziekgebouw aan 't IJ",
    "url": "https://www.muziekgebouw.nl/nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 38,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 39,
    "error": null,
    "fail_streak": 0
   },
   "nachbar": {
    "name": "Nachbar",
    "url": "https://nachbar.stager.co/shop/nachbar",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 15,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 14,
    "error": null,
    "fail_streak": 0
   },
   "nieuweanita": {
    "name": "De Nieuwe Anita",
    "url": "https://denieuweanita.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 25,
    "error": null,
    "fail_streak": 0
@@ -392,17 +395,17 @@
   "occii": {
    "name": "OCCII",
    "url": "https://occii.org/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 8,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 7,
    "error": null,
    "fail_streak": 0
   },
   "orgelpark": {
    "name": "Orgelpark",
    "url": "https://www.orgelpark.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 6,
    "error": null,
    "fail_streak": 0
@@ -410,26 +413,26 @@
   "ot301": {
    "name": "OT301",
    "url": "https://www.ot301.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 16,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 15,
    "error": null,
    "fail_streak": 0
   },
   "paradiso": {
    "name": "Paradiso",
    "url": "https://www.paradiso.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 98,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 96,
    "error": null,
    "fail_streak": 0
   },
   "perdu": {
    "name": "Perdu",
    "url": "https://perdu.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 7,
    "error": null,
    "fail_streak": 0
@@ -437,8 +440,8 @@
   "plantagedok": {
    "name": "Plantage Dok",
    "url": "https://plantagedok.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 3,
    "error": null,
    "fail_streak": 0
@@ -446,17 +449,17 @@
   "pllek": {
    "name": "Pllek",
    "url": "https://pllek.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 12,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 10,
    "error": null,
    "fail_streak": 0
   },
   "qfactory": {
    "name": "Q-Factory",
    "url": "https://q-factory.com/nl",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 9,
    "error": null,
    "fail_streak": 0
@@ -464,17 +467,17 @@
   "radion": {
    "name": "Radion",
    "url": "https://radionamsterdam.stager.co/shop/default",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 10,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 9,
    "error": null,
    "fail_streak": 0
   },
   "recurring": {
    "name": "Vaste prik (recurring.json)",
    "url": "https://github.com/danielschaaf341/amsterdam-agenda/blob/main/recurring.json",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 4,
    "error": null,
    "fail_streak": 0
@@ -482,8 +485,8 @@
   "rialto": {
    "name": "Rialto",
    "url": "https://depijp.rialtofilm.nl/nl/specials",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 9,
    "error": null,
    "fail_streak": 0
@@ -491,8 +494,8 @@
   "richel": {
    "name": "Theater De Richel",
    "url": "https://theaterderichel.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 17,
    "error": null,
    "fail_streak": 0
@@ -500,8 +503,8 @@
   "rodehoed": {
    "name": "De Rode Hoed",
    "url": "https://rodehoed.nl/programma/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 4,
    "error": null,
    "fail_streak": 0
@@ -509,17 +512,17 @@
   "roodebioscoop": {
    "name": "De Roode Bioscoop",
    "url": "https://www.roodebioscoop.nl/programma",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 13,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 12,
    "error": null,
    "fail_streak": 0
   },
   "sexyland": {
    "name": "Sexyland",
    "url": "https://sexyland.world/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 1,
    "error": null,
    "fail_streak": 0
@@ -527,8 +530,8 @@
   "skatecafe": {
    "name": "Skatecafé",
    "url": "https://skatecafe.weticket.io/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 7,
    "error": null,
    "fail_streak": 0
@@ -536,17 +539,17 @@
   "splendor": {
    "name": "Splendor",
    "url": "https://splendor.stager.co/shop/default",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 21,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 20,
    "error": null,
    "fail_streak": 0
   },
   "studiok": {
    "name": "Studio/K",
    "url": "https://studio-k.nu/events/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 5,
    "error": null,
    "fail_streak": 0
@@ -554,8 +557,8 @@
   "themovies": {
    "name": "The Movies",
    "url": "https://themovies.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 2,
    "error": null,
    "fail_streak": 0
@@ -563,8 +566,8 @@
   "thuishaven": {
    "name": "Thuishaven",
    "url": "https://thuishaven.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 7,
    "error": null,
    "fail_streak": 0
@@ -572,8 +575,8 @@
   "tolhuistuin": {
    "name": "Tolhuistuin",
    "url": "https://tolhuistuin.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 30,
    "error": null,
    "fail_streak": 0
@@ -581,17 +584,18 @@
   "vrankrijk": {
    "name": "Vrankrijk",
    "url": "https://vrankrijk.org/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
    "last_success": "2026-12-06T04:45:32+01:00",
    "events": 12,
-   "error": null,
-   "fail_streak": 0
+   "error": "ReadTimeout: HTTPSConnectionPool(host='radar.squat.net', port=443): Read timed out. (read timeout=30)",
+   "stale": true,
+   "fail_streak": 1
   },
   "w139": {
    "name": "W139",
    "url": "https://w139.nl/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 10,
    "error": null,
    "fail_streak": 0
@@ -599,17 +603,17 @@
   "westergas": {
    "name": "Westergas",
    "url": "https://westergas.nl/agenda/",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
-   "events": 39,
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
+   "events": 37,
    "error": null,
    "fail_streak": 0
   },
   "zwijger": {
    "name": "Pakhuis de Zwijger",
    "url": "https://dezwijger.nl/agenda",
-   "last_attempt": "2026-12-06T04:45:32+01:00",
-   "last_success": "2026-12-06T04:45:32+01:00",
+   "last_attempt": "2026-12-07T04:43:36+01:00",
+   "last_success": "2026-12-07T04:43:36+01:00",
    "events": 17,
    "error": null,
    "fail_streak": 0
@@ -624,5 +628,8 @@
    "last_success": null
   }
  },
- "unmapped_venues": []
+ "unmapped_venues": [
+  "'t Zonnehuis",
+  "Café Insulinde Amsterdam"
+ ]
 }
