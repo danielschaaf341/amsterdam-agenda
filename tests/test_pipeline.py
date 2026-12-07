@@ -224,6 +224,7 @@ def test_ot301_free_price_text_and_jazzin_dance_classes():
     from scrapers import jazzin, ot301
     assert ot301._price("Free") == "gratis"
     assert ot301._price("12.50") == "€ 12.50"
+    assert ot301._price("5-10") == "€ 5–€ 10"
     assert ot301._price("pay what you can") == "pay what you can"
     assert jazzin._category("Kick-Off Weekly Classes Jan-March") == "other"
     assert jazzin._category("Christmas Special! Lindy Hop Crash Course") == "other"

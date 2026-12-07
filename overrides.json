@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-06",
+ "_last_review": "2026-12-07",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -887,6 +887,22 @@
    "by": "qa 2026-12-06",
    "was": {
     "category": "jazz"
+   }
+  },
+  "jazzin-f09b7fbd85ec": {
+   "title": "New York Jazz meets Jordaan: Nadje Noordhuis",
+   "why": "telefoonnummer uit de titel",
+   "by": "qa 2026-12-07",
+   "was": {
+    "title": "New York Jazz meets Jordaan; Nadje Noordhuis (06-49420542)"
+   }
+  },
+  "melkweg-28859": {
+   "title": "Cybersex presents",
+   "why": "losse dubbele punt (line-up nog niet bekend)",
+   "by": "qa 2026-12-07",
+   "was": {
+    "title": "Cybersex presents:"
    }
   }
  }
