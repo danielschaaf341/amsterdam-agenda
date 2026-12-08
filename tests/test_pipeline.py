@@ -243,3 +243,15 @@ def test_jazzin_ids_survive_renumbering():
     assert renumbered != raw
     assert [e.id for e in jazzin.parse(renumbered, FIXTURE_DATE)] == before
 
+
+
+def test_melkweg_jazzy_tag_is_not_jazz():
+    from conftest import FIXTURE_DATE
+    from scrapers import melkweg
+    def ev(tags):
+        return {"id": "1", "attributes": {"name": "X", "startTime": "2026-12-01T19:00:00.000000Z",
+                "startDate": "2026-12-01T19:00:00.000000Z", "profile": "Concert", "tags": tags,
+                "url": "/nl/agenda/x"}}
+    for tags, want in ((["Hiphop", "Jazzy"], "music"), (["Jazz"], "jazz")):
+        got = melkweg.parse(melkweg._wrap([ev(tags)]), FIXTURE_DATE)
+        assert got and got[0].category == want, (tags, got)

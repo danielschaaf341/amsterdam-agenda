@@ -813,6 +813,18 @@
    "lng": 4.8816806,
    "address": "Lijnbaansgracht 236, 1017 PH, Amsterdam",
    "source": "osm:adres"
+  },
+  "'t Zonnehuis": {
+   "lat": 52.4134517,
+   "lng": 4.8913316,
+   "address": "Zonneplein 30, 1033 EK, Amsterdam",
+   "source": "osm:naam"
+  },
+  "Café Insulinde Amsterdam": {
+   "lat": 52.3642265,
+   "lng": 4.9351331,
+   "address": "Sumatrastraat 24, 1094 ND, Amsterdam",
+   "source": "osm:naam"
   }
  },
  "aliases": {

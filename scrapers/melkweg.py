@@ -107,7 +107,7 @@ def parse(raw: str, today: date) -> list[Event]:
         profile = (a.get("profile") or "").lower()
         tags = " ".join(a.get("tags") or [])
         category = PROFILE_CATEGORY.get(profile) or guess_category(f"{title} {tags}")
-        if "jazz" in tags.lower():
+        if any(t.lower() == "jazz" for t in a.get("tags") or []):   # not 'Jazzy' (hiphop with a jazz feel)
             category = "jazz"
         if a.get("isCancelled"):
             status = "cancelled"
