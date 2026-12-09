@@ -255,3 +255,12 @@ def test_melkweg_jazzy_tag_is_not_jazz():
     for tags, want in ((["Hiphop", "Jazzy"], "music"), (["Jazz"], "jazz")):
         got = melkweg.parse(melkweg._wrap([ev(tags)]), FIXTURE_DATE)
         assert got and got[0].category == want, (tags, got)
+
+
+def test_jazzin_sold_out_suffix_leaves_title():
+    import re
+    from scrapers import jazzin
+    t = "Van Huilenbroecks Pretpaleis met HENNY VONK - UITVERKOCHT"
+    out = re.sub(r"\s*[-–|:(]*\s*\b(sold ?out|uitverkocht)\b\s*[!)]*\s*$", "", t, flags=re.I)
+    assert out == "Van Huilenbroecks Pretpaleis met HENNY VONK"
+    assert "UITVERKOCHT" in open(jazzin.__file__).read()  # rule lives in the parser

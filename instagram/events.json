@@ -717,17 +717,56 @@
    "added": "2026-12-07"
   },
   {
-   "id": "18079382549768680",
-   "venue": "Bitterzoet",
-   "title": "Bitter Ball — New Year's Eve",
-   "subtitle": "Jahwin, Charlizeh, Sewie, Cassius Verbond, Giac Orpheo · hiphop, R&B, afrobeats",
-   "start": "2026-12-31T23:00",
-   "end": "2027-01-01T04:00",
-   "category": "club",
+   "id": "18107344667565093",
+   "venue": "Spui25",
+   "title": "Europe's Right to Digital Sovereignty?",
+   "subtitle": "Panel over Amerikaanse druk, big tech-lobby en handelsrecht",
+   "start": "2026-12-09T20:00",
+   "end": null,
+   "category": "talk",
    "price": null,
    "status": "normal",
-   "url": "https://www.instagram.com/reel/DgpbA9kMWDN/",
-   "added": "2026-12-08"
+   "url": "https://www.instagram.com/p/Dgr5FjdDZ5n/",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "18022366235959957",
+   "venue": "Spui25",
+   "title": "International Cultural Relations – Mission (Im)Possible?",
+   "subtitle": "Rondetafel · UvA & Culture Action Europe · DutchCulture ENCOUNTERS",
+   "start": "2026-12-10T17:00",
+   "end": null,
+   "category": "talk",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dgr7IdMDZqR/",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "18065816975571594",
+   "venue": "Spui25",
+   "title": "Echo Travels: historische stemopnames en koloniale geschiedenis",
+   "subtitle": "Anette Hoffmann & Rosemary Lombard",
+   "start": "2026-12-10T20:00",
+   "end": null,
+   "category": "talk",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dgr7cZljejQ/",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "18084698855765578",
+   "venue": "Studio/K",
+   "title": "Dag van de Korte Film",
+   "subtitle": "Nederlandse korte films (94 min) · Q&A met Silver Tjepkema",
+   "start": "2026-12-21",
+   "end": null,
+   "category": "film",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dgp6qPbgI2D/",
+   "added": "2026-12-09"
   }
  ]
 }

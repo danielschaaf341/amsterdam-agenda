@@ -99,6 +99,10 @@ def parse(raw: str, today: date) -> list[Event]:
         price = clean(str(o.get("price") or "")) or None
         if price and re.fullmatch(r"\d+(?:[.,]\d{1,2})?", price) and price not in ("0",):
             price = f"€ {price.replace('.', ',')}"   # jazzin sometimes gives a bare number ('10')
+        status = ("cancelled" if re.search(r"cancel|afgelast", title, re.I)
+                  else "sold_out" if re.search(r"sold ?out|uitverkocht", title, re.I) else "normal")
+        # 'Henny Vonk - UITVERKOCHT' → the status says it; keep the title (and so the id) stable
+        title = re.sub(r"\s*[-–|:(]*\s*\b(sold ?out|uitverkocht)\b\s*[!)]*\s*$", "", title, flags=re.I) or title
         eid = make_id(NAME, venue, start.isoformat(), title)
         if eid in seen:          # jazzin sometimes lists the same gig twice
             continue
@@ -116,8 +120,7 @@ def parse(raw: str, today: date) -> list[Event]:
             url=o.get("site") or HOMEPAGE,
             # Zaal 100 lists its restaurant nights here ('Restaurant: Yayang' on Wednesdays) → food
             category=_category(title),
-            status="cancelled" if re.search(r"cancel|afgelast", title, re.I)
-            else "sold_out" if re.search(r"sold ?out|uitverkocht", title, re.I) else "normal",
+            status=status,
             price="gratis" if price and price.lower() in ("free", "gratis", "€0", "0") else price,
         ))
     return collapse_recurring(out, NAME)
