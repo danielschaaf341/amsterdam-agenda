@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-09",
+ "_last_review": "2026-12-10",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -935,6 +935,14 @@
    "by": "qa 2026-12-09",
    "was": {
     "subtitle": null
+   }
+  },
+  "amsterdamalternative-23743": {
+   "category": "talk",
+   "why": "literaire/meertalige avond (Simia Literario, Blabylonia), geen clubnacht",
+   "by": "qa 2026-12-10",
+   "was": {
+    "category": "club"
    }
   }
  }

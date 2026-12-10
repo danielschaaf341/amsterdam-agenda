@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import unicodedata
 import re
 from dataclasses import dataclass, asdict, field
 from datetime import date, datetime, time, timedelta
@@ -71,6 +72,8 @@ def clean(text: str | None) -> str:
     text = re.sub(r"<[^>]+>", " ", text)
     text = html.unescape(text).replace("\xa0", " ")
     text = re.sub(r"[\u200b-\u200d\u2060\ufeff]", "", text)  # zero-width spaces break matching/dedupe
+    # 'fancy font' letters from social posts (𝑴𝒊𝒈𝒓𝒂𝒏𝒕𝒔, 𝐓𝐡𝐢𝐬) → plain letters, so search and dedupe work
+    text = re.sub(r"[\U0001D400-\U0001D7FF]", lambda m: unicodedata.normalize("NFKC", m[0]), text)
     return re.sub(r"\s+", " ", text).strip()
 
 

@@ -825,6 +825,18 @@
    "lng": 4.9351331,
    "address": "Sumatrastraat 24, 1094 ND, Amsterdam",
    "source": "osm:naam"
+  },
+  "Huis de Pinto": {
+   "lat": 52.3700964,
+   "lng": 4.9008572,
+   "address": "Sint Antoniesbreestraat 69, Amsterdam",
+   "source": "osm:naam"
+  },
+  "Lola Lieven": {
+   "lat": 52.3478307,
+   "lng": 4.8384368,
+   "address": "Rodenrijsstraat 43, 1062 JA, Amsterdam",
+   "source": "osm:naam"
   }
  },
  "aliases": {

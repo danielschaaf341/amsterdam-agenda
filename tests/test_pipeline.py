@@ -264,3 +264,9 @@ def test_jazzin_sold_out_suffix_leaves_title():
     out = re.sub(r"\s*[-–|:(]*\s*\b(sold ?out|uitverkocht)\b\s*[!)]*\s*$", "", t, flags=re.I)
     assert out == "Van Huilenbroecks Pretpaleis met HENNY VONK"
     assert "UITVERKOCHT" in open(jazzin.__file__).read()  # rule lives in the parser
+
+
+def test_clean_turns_fancy_unicode_letters_into_plain_text():
+    from scrapers.base import clean
+    assert clean("(𝑼𝒏)𝒕𝒓𝒂𝒏𝒔𝒍𝒂𝒕𝒂𝒃𝒍𝒆 𝑴𝒊𝒈𝒓𝒂𝒏𝒕𝒔") == "(Un)translatable Migrants"
+    assert clean("Café ½ prijs") == "Café ½ prijs"      # other characters stay as they are
