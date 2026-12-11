@@ -398,7 +398,8 @@ def test_more_venues_batch2():
     assert any(e.category == "talk" for e in w139.parse(load_fixture("w139"), today))
     bp = bijlmerparktheater.parse(load_fixture("bijlmerparktheater"), today)
     assert not any(e.title == "Stepping Stones" for e in bp), "performed at ITA, not in the Bijlmer"
-    assert all(e.category == "music" for e in muziekgebouw.parse(load_fixture("muziekgebouw"), today))
+    assert all(e.category == ("other" if e.title.startswith(("Rondleiding", "Guided tour")) else "music")
+               for e in muziekgebouw.parse(load_fixture("muziekgebouw"), today))
 
 
 def test_more_venues_batch3():

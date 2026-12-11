@@ -1,7 +1,7 @@
 """Tests for run.py: dedupe, window, isolation of failing scrapers, ics output."""
 import json
 import types
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 import run
 from ics import to_ics
@@ -248,12 +248,13 @@ def test_jazzin_ids_survive_renumbering():
 def test_melkweg_jazzy_tag_is_not_jazz():
     from conftest import FIXTURE_DATE
     from scrapers import melkweg
-    def ev(tags):
+    def ev(tags, profile="Concert"):
         return {"id": "1", "attributes": {"name": "X", "startTime": "2026-12-01T19:00:00.000000Z",
-                "startDate": "2026-12-01T19:00:00.000000Z", "profile": "Concert", "tags": tags,
+                "startDate": "2026-12-01T19:00:00.000000Z", "profile": profile, "tags": tags,
                 "url": "/nl/agenda/x"}}
-    for tags, want in ((["Hiphop", "Jazzy"], "music"), (["Jazz"], "jazz")):
-        got = melkweg.parse(melkweg._wrap([ev(tags)]), FIXTURE_DATE)
+    for tags, want, profile in ((["Hiphop", "Jazzy"], "music", "Concert"), (["Jazz"], "jazz", "Concert"),
+                                (["Muziekfilm", "Avant-pop", "Jazz"], "film", "Film")):
+        got = melkweg.parse(melkweg._wrap([ev(tags, profile)]), FIXTURE_DATE)
         assert got and got[0].category == want, (tags, got)
 
 
@@ -270,3 +271,27 @@ def test_clean_turns_fancy_unicode_letters_into_plain_text():
     from scrapers.base import clean
     assert clean("(𝑼𝒏)𝒕𝒓𝒂𝒏𝒔𝒍𝒂𝒕𝒂𝒃𝒍𝒆 𝑴𝒊𝒈𝒓𝒂𝒏𝒕𝒔") == "(Un)translatable Migrants"
     assert clean("Café ½ prijs") == "Café ½ prijs"      # other characters stay as they are
+
+
+def test_muziekgebouw_rondleiding_is_other(monkeypatch):
+    from scrapers import muziekgebouw
+    from scrapers.base import Event
+    mk = lambda t: Event(id=f"muziekgebouw-{t}", title=t, venue=muziekgebouw.VENUE,
+                         start=datetime(2026, 12, 16, 10, 45, tzinfo=TZ), category="music", url="https://x")
+    monkeypatch.setattr(muziekgebouw, "parse_pages", lambda *a, **k: [mk("Rondleiding"), mk("Landschap en mythe")])
+    cats = {e.title: e.category for e in muziekgebouw.parse([], date(2026, 12, 11))}
+    assert cats == {"Rondleiding": "other", "Landschap en mythe": "music"}
+
+
+def test_radar_food_tag_does_not_beat_music():
+    from scrapers._radar import parse_group
+    def item(title, cats):
+        return {"title": title, "uuid": title, "url": "https://radar.squat.net/x",
+                "category": [{"name": c} for c in cats], "body": "voku from 19:00",
+                "date_time": [{"time_start": "2026-12-18T19:00:00+01:00"}]}
+    ev = {e.title: e.category for e in parse_group(
+        [item("punk friday with van tastik + plaguebearers", ["Food", "Music"]),
+         item("Vegan Voku", ["Food", "Music"]), item("Kitchen night", ["Bar/Cafe"]), item("Soup", ["Food"])],
+        "vrankrijk", "Vrankrijk")}
+    assert ev == {"punk friday with van tastik + plaguebearers": "music", "Vegan Voku": "food",
+                  "Kitchen night": "food", "Soup": "food"}

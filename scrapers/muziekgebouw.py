@@ -1,6 +1,7 @@
 """Muziekgebouw aan 't IJ – Peppered CMS behind a BunnyCDN JS check → rendered with Playwright. See _peppered.py."""
 from __future__ import annotations
 
+import re
 from datetime import date
 
 from ._peppered import fetch_pages, parse_pages
@@ -20,4 +21,6 @@ def parse(raw: list[str], today: date):
     for e in events:
         if e.category == "theatre" and "music" == "music":
             e.category = "music"  # concert hall: genre labels like 'jazz'/'wereld' still mean music
+        if re.match(r"(rondleiding|guided tour)\b", e.title, re.I):
+            e.category = "other"  # building tours (often '+ gratis lunchconcert') are not concerts
     return events

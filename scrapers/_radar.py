@@ -60,11 +60,14 @@ def parse_group(raw: list[dict], source: str, venue: str) -> list[Event]:
         if set(cats) & SKIP_CATEGORIES:
             continue
         text = f"{title} {e.get('body') or ''}"
-        if "food" in cats or re.search(r"\b(voku|vokü|volkskeuken|kitchen|keuken|dinner|diner|food|eetcaf[eé])\b",
-                                        title, re.I):
+        food_title = re.search(r"\b(voku|vokü|volkskeuken|kitchen|keuken|dinner|diner|food|eetcaf[eé])\b", title, re.I)
+        # a 'food' tag next to music/party/film/… on e.g. "punk friday with <bands>" means "there's a voku too":
+        # the main act wins unless the title itself is about food
+        main = next((CATEGORY_MAP[c] for c in cats if CATEGORY_MAP.get(c) not in (None, "food", "other")), None)
+        if food_title or ("food" in cats and not main):
             category = "food"
         else:
-            category = next((CATEGORY_MAP[c] for c in cats if c in CATEGORY_MAP), None) or guess_category(text)
+            category = main or next((CATEGORY_MAP[c] for c in cats if c in CATEGORY_MAP), None) or guess_category(text)
         for dt in e.get("date_time") or []:
             start = parse_iso(dt["time_start"])
             end = parse_iso(dt["time_end"]) if dt.get("time_end") else None

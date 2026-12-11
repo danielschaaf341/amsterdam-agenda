@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-10",
+ "_last_review": "2026-12-11",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -944,6 +944,62 @@
    "was": {
     "category": "club"
    }
+  }
+ },
+ "jazzin-f3284dfc183c": {
+  "category": "music",
+  "why": "Forró/capoeira-avond met livemuziek, geen jazz",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "jazz"
+  }
+ },
+ "jazzin-9f263e87f9ad": {
+  "category": "other",
+  "why": "opening van een expositie (zaal100.nl/event/…opening-expo-bibi), geen concert",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "jazz"
+  }
+ },
+ "jazzin-e5aa2678cf85": {
+  "category": "music",
+  "why": "punk/rockbands, geen jazz",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "jazz"
+  }
+ },
+ "paradiso-2959382": {
+  "category": "talk",
+  "why": "Science & Cocktails = wetenschapslezing (vorige editie staat ook als talk)",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "music"
+  }
+ },
+ "paradiso-2959743": {
+  "category": "other",
+  "why": "awardshow, geen concert",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "music"
+  }
+ },
+ "amsterdamalternative-23763": {
+  "category": "music",
+  "why": "Balkanmuziek-concert (viool + cimbalom)",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "other"
+  }
+ },
+ "vrankrijk-26f8c025d578": {
+  "category": "music",
+  "why": "punkavond met bands; 'food'-tag betekent alleen dat er ook voku is (regel in _radar.py aangepast, geldt zodra Radar weer reageert)",
+  "by": "qa 2026-12-11",
+  "was": {
+   "category": "food"
   }
  }
 }
