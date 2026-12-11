@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:46:32+01:00",
+ "generated": "2026-12-11T01:11:38+01:00",
  "window_days": 42,
  "count": 1201,
  "events": [
@@ -1873,6 +1873,7 @@
    "start": "2026-12-12T19:30:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/music-lab-meervaart-studio-x-melkweg-12-12-2026",
    "category": "music",
+   "end": "2026-12-12T22:00:00+01:00",
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/2823da18-d05b-4520-b1d7-11b944528eeb/djitt2_byrandydacosta.jpg",
    "kind": "event",
@@ -2538,20 +2539,6 @@
    "all_day": true,
    "subtitle": "documentaire (Nathan Fielder, Lance Oppenheim)",
    "source": "instagram",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "richel-15133",
-   "title": "Toneelgroep Dagwerk – Brothers in crime & Het Verhaal van Jozef",
-   "venue": "Theater De Richel",
-   "start": "2026-12-13T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/toneelgroep-dagwerk-brothers-in-crime-van-jan-nieuwenhuis/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Toneel, Verhuur",
-   "source": "richel",
    "added": "2026-12-02"
   },
   {
@@ -3443,6 +3430,19 @@
    "kind": "event",
    "subtitle": "Alexander Rudin + Alexander Melnikov",
    "source": "muziekgebouw",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "richel-15133",
+   "title": "Toneelgroep Dagwerk – Brothers in crime & Het Verhaal van Jozef",
+   "venue": "Theater De Richel",
+   "start": "2026-12-13T20:15:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/toneelgroep-dagwerk-brothers-in-crime-van-jan-nieuwenhuis/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Toneel, Verhuur",
+   "source": "richel",
    "added": "2026-12-02"
   },
   {
@@ -6263,7 +6263,7 @@
    "start": "2026-12-18T21:00:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/funkshun-nightmarket-18-12-2026",
    "category": "club",
-   "end": "2026-12-19T03:00:00+01:00",
+   "end": "2026-12-20T03:00:00+01:00",
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/9ecd71a3-8835-4d2c-bb54-537b4690026b/0e7c94f9-36dc-464a-b113-11ad69f7900e.jpeg",
    "kind": "event",
@@ -11594,7 +11594,7 @@
    "category": "theatre",
    "status": "normal",
    "kind": "event",
-   "subtitle": "Theater De Krakeling",
+   "subtitle": "theater de Krakeling",
    "source": "westergas",
    "added": "2026-12-02"
   },
@@ -11867,7 +11867,7 @@
    "category": "theatre",
    "status": "normal",
    "kind": "event",
-   "subtitle": "Theater De Krakeling",
+   "subtitle": "theater de Krakeling",
    "source": "westergas",
    "added": "2026-12-02"
   },
