@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-11T01:11:38+01:00",
+ "generated": "2026-12-11T04:47:05+01:00",
  "window_days": 42,
- "count": 1201,
+ "count": 1200,
  "events": [
   {
    "id": "eye-1633828",
@@ -225,35 +225,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "filmhallen-8c9df1a12b4d",
-   "title": "Fleabag (National Theatre Live)",
-   "venue": "Filmhallen",
-   "start": "2026-12-10T16:30:00+01:00",
-   "url": "https://filmhallen.nl/films/fleabag/",
-   "category": "theatre",
-   "end": "2026-12-16T16:30:00+01:00",
-   "status": "normal",
-   "image": "https://filmhallen.nl/content/uploads/sites/4/2023/04/NT-Live-2026-Fleabag_ps_1_jpg_sd-high_Photography-by-Matt-Humphrey-400x600.jpg",
-   "kind": "series",
-   "subtitle": "National Theatre Live · Parisienzaal",
-   "source": "filmhallen",
-   "added": "2026-12-08"
-  },
-  {
-   "id": "filmhallen-9b24bc9e5e29",
-   "title": "Nineties bij Filmhallen",
-   "venue": "Filmhallen",
-   "start": "2026-12-10T18:30:00+01:00",
-   "url": "https://filmhallen.nl/agenda/",
-   "category": "film",
-   "end": "2026-12-30T21:15:00+01:00",
-   "status": "normal",
-   "kind": "series",
-   "subtitle": "23 films: Apollo 13, Braveheart, Clerks, Conte d’hiver, Eyes Wide Shut, Ghost Dog: The Way of the Samurai …",
-   "source": "filmhallen",
-   "added": "2026-12-02"
-  },
-  {
    "id": "frascati-run3287",
    "title": "Passing On",
    "venue": "Frascati",
@@ -283,20 +254,6 @@
    "subtitle": "Orkater & Bijlmer Parktheater · De Suriname-trilogie",
    "source": "bijlmerparktheater",
    "added": "2026-12-10"
-  },
-  {
-   "id": "maloemelo-3892-1796940000-1796956200",
-   "title": "Jamsession",
-   "venue": "Maloe Melo",
-   "start": "2026-12-10T22:00:00+01:00",
-   "url": "https://www.maloemelo.com/event/jamsession-114/",
-   "category": "music",
-   "end": "2026-12-11T02:30:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Jam Session",
-   "source": "maloemelo",
-   "added": "2026-12-02"
   },
   {
    "id": "nachbar-111699200",
@@ -377,7 +334,7 @@
    "venue": "Muziekgebouw aan 't IJ",
    "start": "2026-12-11T10:45:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/rondleiding-nwvk",
-   "category": "music",
+   "category": "other",
    "status": "sold_out",
    "image": "https://img.muziekgebouw.nl/ntpWJDqpkRibCXS78UunXWVsM-q_x1Yq-rG5ahpx2AA/c:2000:1130:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzkzNV9vcmlnLmpwZw",
    "kind": "event",
@@ -399,6 +356,21 @@
    "subtitle": "Lunchconcert i.s.m. het Muziekinstrumentenfonds",
    "source": "muziekgebouw",
    "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-8c9df1a12b4d",
+   "title": "Fleabag (National Theatre Live)",
+   "venue": "Filmhallen",
+   "start": "2026-12-11T16:30:00+01:00",
+   "url": "https://filmhallen.nl/films/fleabag/",
+   "category": "theatre",
+   "end": "2026-12-16T16:30:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2023/04/NT-Live-2026-Fleabag_ps_1_jpg_sd-high_Photography-by-Matt-Humphrey-400x600.jpg",
+   "kind": "series",
+   "subtitle": "National Theatre Live · Parisienzaal",
+   "source": "filmhallen",
+   "added": "2026-12-08"
   },
   {
    "id": "pllek-78382877f62b",
@@ -1101,6 +1073,20 @@
    "status": "normal",
    "kind": "event",
    "source": "comedycafe",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-9b24bc9e5e29",
+   "title": "Nineties bij Filmhallen",
+   "venue": "Filmhallen",
+   "start": "2026-12-11T21:00:00+01:00",
+   "url": "https://filmhallen.nl/agenda/",
+   "category": "film",
+   "end": "2026-12-30T21:15:00+01:00",
+   "status": "normal",
+   "kind": "series",
+   "subtitle": "22 films: Apollo 13, Braveheart, Clerks, Conte d’hiver, Eyes Wide Shut, Ghost Dog: The Way of the Samurai …",
+   "source": "filmhallen",
    "added": "2026-12-02"
   },
   {
@@ -1873,7 +1859,6 @@
    "start": "2026-12-12T19:30:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/music-lab-meervaart-studio-x-melkweg-12-12-2026",
    "category": "music",
-   "end": "2026-12-12T22:00:00+01:00",
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/2823da18-d05b-4520-b1d7-11b944528eeb/djitt2_byrandydacosta.jpg",
    "kind": "event",
@@ -4474,7 +4459,7 @@
    "venue": "Muziekgebouw aan 't IJ",
    "start": "2026-12-16T10:45:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/rondleiding-nwvm",
-   "category": "music",
+   "category": "other",
    "status": "normal",
    "image": "https://img.muziekgebouw.nl/zPqMFTXQmitj9K7YLsf3px6ZpXCII-XDZuHpNd6BBKg/c:2000:1130:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzkzOV9vcmlnLmpwZw",
    "kind": "event",
@@ -6263,7 +6248,7 @@
    "start": "2026-12-18T21:00:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/funkshun-nightmarket-18-12-2026",
    "category": "club",
-   "end": "2026-12-20T03:00:00+01:00",
+   "end": "2026-12-19T03:00:00+01:00",
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/9ecd71a3-8835-4d2c-bb54-537b4690026b/0e7c94f9-36dc-464a-b113-11ad69f7900e.jpeg",
    "kind": "event",
@@ -16328,7 +16313,7 @@
    "venue": "Melkweg",
    "start": "2027-01-21T19:00:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/charlotte-cardin-midnight-mon-amour-the-film-2026-21-01-2027",
-   "category": "jazz",
+   "category": "film",
    "end": "2027-01-21T20:30:00+01:00",
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/9214ce1f-5b6e-4a70-8014-47917ec2961c/CC_Memories_HERO-press-shot_by-Fred-Gervais.jpg",
