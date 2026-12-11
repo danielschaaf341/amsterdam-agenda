@@ -29,120 +29,125 @@
     </div>
     <button id="filter-tab" class="filter-btn" aria-expanded="false" aria-controls="filter-sheet">
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-      <span>Filters</span><b id="filter-badge" class="badge" hidden></b>
+      <span data-t>Filters</span><b id="filter-badge" class="badge" hidden></b>
     </button>
-    <button id="search-btn" class="icon-btn" aria-label="Zoeken" aria-expanded="false" aria-controls="search-row">
+    <button id="search-btn" class="icon-btn" aria-label="Zoeken" data-t-aria aria-expanded="false" aria-controls="search-row">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
     </button>
   </div>
   <div id="search-row" class="search-row" hidden>
-    <input id="search" type="search" placeholder="Zoek artiest, titel, plek…" autocomplete="off" enterkeyhint="search">
-    <button id="search-close" class="search-close" aria-label="Zoeken sluiten">Klaar</button>
+    <input id="search" type="search" placeholder="Zoek artiest, titel, plek…" data-t-ph autocomplete="off" enterkeyhint="search">
+    <button id="search-close" class="search-close" aria-label="Zoeken sluiten" data-t-aria data-t>Klaar</button>
   </div>
   <div id="active-filters" class="active-filters" hidden></div>
 </header>
 
 <main>
   <details id="series" class="weekly series" hidden>
-    <summary><span>Loopt nu</span> <small id="series-count"></small></summary>
+    <summary><span data-t>Loopt nu</span> <small id="series-count"></small></summary>
     <div class="series-scroll" id="series-list"></div>
   </details>
   <div id="weekly" hidden></div>
   <p id="summary" class="summary" aria-live="polite"></p>
-  <nav id="daystrip" class="daystrip" aria-label="Spring naar dag"></nav>
+  <nav id="daystrip" class="daystrip" aria-label="Spring naar dag" data-t-aria></nav>
   <div id="list"></div>
   <div id="week" hidden>
     <div class="week-nav">
-      <button id="prev-week" aria-label="Vorige week">‹</button>
+      <button id="prev-week" aria-label="Vorige week" data-t-aria>‹</button>
       <span id="week-label"></span>
-      <button id="next-week" aria-label="Volgende week">›</button>
+      <button id="next-week" aria-label="Volgende week" data-t-aria>›</button>
     </div>
     <div class="week-grid" id="week-grid"></div>
   </div>
-  <section id="map-view" class="map-view" hidden aria-label="Kaart">
+  <section id="map-view" class="map-view" hidden aria-label="Kaart" data-t-aria>
     <div class="map-bar">
-      <button class="map-arrow" id="map-prev" aria-label="Vorige dag">‹</button>
-      <nav class="map-days" id="map-days" aria-label="Kies dag"></nav>
-      <button class="map-arrow" id="map-next" aria-label="Volgende dag">›</button>
+      <button class="map-arrow" id="map-prev" aria-label="Vorige dag" data-t-aria>‹</button>
+      <nav class="map-days" id="map-days" aria-label="Kies dag" data-t-aria></nav>
+      <button class="map-arrow" id="map-next" aria-label="Volgende dag" data-t-aria>›</button>
     </div>
     <div class="map-opts">
-      <div class="map-range" role="radiogroup" aria-label="Periode op de kaart">
-        <button role="radio" data-range="day">Dag</button>
-        <button role="radio" data-range="weekend">Dit weekend</button>
-        <button role="radio" data-range="week">Deze week</button>
+      <div class="map-range" role="radiogroup" aria-label="Periode op de kaart" data-t-aria>
+        <button role="radio" data-range="day" data-t>Dag</button>
+        <button role="radio" data-range="weekend" data-t>Dit weekend</button>
+        <button role="radio" data-range="week" data-t>Deze week</button>
       </div>
-      <button id="map-locate" title="Toon mijn locatie (wordt niet opgeslagen)">◎ Mijn locatie</button>
-      <button id="map-fit">⤢ Pas kaart aan</button>
+      <button id="map-locate" title="Toon mijn locatie (wordt niet opgeslagen)" data-t-title data-t>◎ Mijn locatie</button>
+      <button id="map-fit" data-t>⤢ Pas kaart aan</button>
     </div>
-    <div id="map" class="map"><p class="map-loading">Kaart laden…</p></div>
+    <div id="map" class="map"><p class="map-loading" data-t>Kaart laden…</p></div>
     <p id="map-missing" class="map-missing" hidden></p>
     <aside id="map-sheet" class="map-sheet" hidden aria-live="polite">
       <div class="ms-head">
         <div><h2 id="ms-title"></h2><small id="ms-address"></small></div>
-        <button id="ms-close" class="ms-close" aria-label="Sluiten">×</button>
+        <button id="ms-close" class="ms-close" aria-label="Sluiten" data-t-aria>×</button>
       </div>
       <div id="ms-list"></div>
-      <button id="ms-all" class="ms-all">Alle events hier →</button>
+      <button id="ms-all" class="ms-all" data-t>Alle events hier →</button>
     </aside>
   </section>
 </main>
 
 
-<nav class="tabbar" aria-label="Weergave">
-  <button data-view="list" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Lijst</span></button>
+<nav class="tabbar" aria-label="Weergave" data-t-aria>
+  <button data-view="list" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-t>Lijst</span></button>
   <button data-view="week" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Week</span></button>
-  <button data-view="map" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Kaart</span></button>
-  <button data-view="saved" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/></svg><span>Bewaard</span></button>
+  <button data-view="map" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg><span data-t>Kaart</span></button>
+  <button data-view="saved" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/></svg><span data-t>Bewaard</span></button>
 </nav>
 
 <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
 <section id="filter-sheet" class="filter-sheet" hidden aria-label="Filters">
   <div class="fs-grab" aria-hidden="true"></div>
-  <div class="fs-head"><h2>Filters</h2><button id="fs-reset" class="fs-link">Wis alles</button></div>
+  <div class="fs-head"><h2>Filters</h2><button id="fs-reset" class="fs-link" data-t>Wis alles</button></div>
   <div class="fs-body">
-    <h3>Wanneer</h3>
-    <div class="chips wrap" id="quick" aria-label="Periode">
-      <button data-quick="all" class="on">Alles</button>
-      <button data-quick="today">Vandaag</button>
-      <button data-quick="weekend">Dit weekend</button>
-      <button data-quick="week">Deze week</button>
+    <h3 data-t>Wanneer</h3>
+    <div class="chips wrap" id="quick" aria-label="Periode" data-t-aria>
+      <button data-quick="all" class="on" data-t>Alles</button>
+      <button data-quick="today" data-t>Vandaag</button>
+      <button data-quick="weekend" data-t>Dit weekend</button>
+      <button data-quick="week" data-t>Deze week</button>
     </div>
-    <h3>Wat</h3>
-    <div class="chips wrap" id="cats" aria-label="Categorie"></div>
-    <h3>Clubavonden</h3>
-    <div class="club-mode" role="radiogroup" aria-label="Clubavonden">
-      <button role="radio" data-club="on">Aan</button>
-      <button role="radio" data-club="only">Alleen</button>
-      <button role="radio" data-club="off">Uit</button>
+    <h3 data-t>Wat</h3>
+    <div class="chips wrap" id="cats" aria-label="Categorie" data-t-aria></div>
+    <h3 data-t>Clubavonden</h3>
+    <div class="club-mode" role="radiogroup" aria-label="Clubavonden" data-t-aria>
+      <button role="radio" data-club="on" data-t>Aan</button>
+      <button role="radio" data-club="only" data-t>Alleen</button>
+      <button role="radio" data-club="off" data-t>Uit</button>
     </div>
-    <h3>Prijs</h3>
-    <div class="club-mode"><button id="free-btn" class="free-btn" aria-pressed="false" title="Alleen gratis of op donatie">€0 Alleen gratis</button></div>
-    <h3>Plekken</h3>
-    <button id="venue-btn" class="venue-btn" aria-expanded="false" aria-controls="venue-panel">Alle plekken</button>
+    <h3 data-t>Prijs</h3>
+    <div class="club-mode"><button id="free-btn" class="free-btn" aria-pressed="false" title="Alleen gratis of op donatie" data-t-title data-t>€0 Alleen gratis</button></div>
+    <h3 data-t>Plekken</h3>
+    <button id="venue-btn" class="venue-btn" aria-expanded="false" aria-controls="venue-panel" data-t>Alle plekken</button>
     <div id="venue-panel" class="venue-panel" hidden>
       <div class="venue-actions">
-        <button data-venues="all">Alles</button>
-        <button data-venues="none">Niets</button>
-        <button data-venues="fav">Alleen ★</button>
+        <button data-venues="all" data-t>Alles</button>
+        <button data-venues="none" data-t>Niets</button>
+        <button data-venues="fav" data-t>Alleen ★</button>
       </div>
       <ul id="venue-list"></ul>
     </div>
-    <h3>Weergave</h3>
-    <div id="design-panel" class="design-pick" role="radiogroup" aria-label="Weergave">
-      <button role="radio" data-design="beeld">Beeld</button>
-      <button role="radio" data-design="compact">Compact</button>
+    <h3 data-t>Weergave</h3>
+    <div id="design-panel" class="design-pick" role="radiogroup" aria-label="Weergave" data-t-aria>
+      <button role="radio" data-design="beeld" data-t>Beeld</button>
+      <button role="radio" data-design="compact" data-t>Compact</button>
+    </div>
+    <h3>Taal · Language</h3>
+    <div class="design-pick lang-pick" role="radiogroup" aria-label="Taal · Language">
+      <button role="radio" data-lang="nl" lang="nl">Nederlands</button>
+      <button role="radio" data-lang="en" lang="en">English</button>
     </div>
   </div>
-  <button id="fs-done" class="fs-done">Toon events</button>
+  <button id="fs-done" class="fs-done" data-t>Toon events</button>
 </section>
 
 <footer class="foot">
-  <p><a id="ics-link" href="events.ics">📅 Abonneer in je agenda (iCal)</a></p>
-  <p id="install-tip" class="install-tip">📱 <b>Als app op je telefoon:</b> iPhone: deel-knop → <i>Zet op beginscherm</i>.
-    Android: menu ⋮ → <i>App installeren</i>.<button id="install-btn" hidden>Installeer app</button></p>
+  <p><a id="ics-link" href="events.ics" data-t>📅 Abonneer in je agenda (iCal)</a></p>
+  <p id="install-tip" class="install-tip">📱 <b data-t>Als app op je telefoon:</b> iPhone: <span data-t>deel-knop</span> → <i data-t>Zet op beginscherm</i>.
+    Android: menu ⋮ → <i data-t>App installeren</i>.<button id="install-btn" hidden data-t>Installeer app</button></p>
   <details>
-    <summary id="status-summary">Bronnen</summary>
-    <table id="status-table"><thead><tr><th>Locatie</th><th>Bijgewerkt</th><th>Events</th></tr></thead><tbody></tbody></table>
+    <summary id="status-summary" data-t>Bronnen</summary>
+    <table id="status-table"><thead><tr><th data-t>Locatie</th><th data-t>Bijgewerkt</th><th>Events</th></tr></thead><tbody></tbody></table>
   </details>
 </footer>
 
@@ -156,8 +161,8 @@
       <div class="ev-sub"></div>
     </div>
     <div class="ev-actions">
-      <button class="star" aria-pressed="false" aria-label="Favoriet">☆</button>
-      <button class="share" aria-label="Delen" title="Delen"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M8 10.5H6.5A1.5 1.5 0 0 0 5 12v7.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V12a1.5 1.5 0 0 0-1.5-1.5H16"/></svg></button>
+      <button class="star" aria-pressed="false" aria-label="Favoriet" data-t-aria>☆</button>
+      <button class="share" aria-label="Delen" title="Delen" data-t-aria data-t-title><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M8 10.5H6.5A1.5 1.5 0 0 0 5 12v7.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V12a1.5 1.5 0 0 0-1.5-1.5H16"/></svg></button>
     </div>
   </article>
 </template>

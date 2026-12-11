@@ -2,8 +2,59 @@
 /* Amsterdam Agenda – plain JS, no build step. Reads data/events.json + data/status.json. */
 
 const TZ = "Europe/Amsterdam";
-const CATS = { film: "Film", music: "Muziek", club: "Club", talk: "Talk", theatre: "Theater", jazz: "Jazz", food: "Eten", other: "Overig" };
-const STATUS = { sold_out: "Uitverkocht", cancelled: "Afgelast", moved: "Verplaatst" };
+
+// ---------------------------------------------------------------- language (Dutch default, English switch in the filter sheet)
+// The site's own text is written in Dutch; t() looks up the English version. Event titles/descriptions stay as the venue wrote them.
+const LANG = (() => {
+  const q = new URLSearchParams(location.search).get("lang");
+  if (q === "en" || q === "nl") { try { localStorage.setItem("agenda.lang", JSON.stringify(q)); } catch { /* private mode */ } return q; }
+  try { return JSON.parse(localStorage.getItem("agenda.lang")) === "en" ? "en" : "nl"; } catch { return "nl"; }
+})();
+const EN = LANG === "en";
+const LOCALE = EN ? "en-GB" : "nl-NL";
+const EN_TEXT = {
+  "Muziek": "Music", "Theater": "Theatre", "Eten": "Food", "Overig": "Other",
+  "Uitverkocht": "Sold out", "Afgelast": "Cancelled", "Verplaatst": "Moved",
+  "Vandaag": "Today", "Morgen": "Tomorrow", "vandaag": "today",
+  "Verwijder uit favorieten": "Remove from saved", "Markeer als favoriet": "Save",
+  "Tijd onbekend": "Time unknown", "Tijd nog onbekend": "Time not known yet",
+  "Geen events gevonden met deze filters.": "No events match these filters.",
+  "Agenda": "What's on", "Dit weekend": "This weekend", "Deze week": "This week", "Bewaard": "Saved",
+  "Kaart": "Map", "Week": "Week", "Lijst": "List",
+  "Je bewaarde events": "Your saved events", "Nog niets bewaard": "Nothing saved yet",
+  "Alleen clubs": "Clubs only", "Zonder clubs": "No clubs", "€0 gratis": "€0 free", "Plekken": "Venues",
+  "Toon op de kaart": "Show on the map", "Kon de agenda niet laden.": "Couldn't load the agenda.",
+  "Kon de kaart niet laden. Probeer het later opnieuw.": "Couldn't load the map. Please try again later.",
+  "uitgeschakeld": "disabled", "nooit": "never", "Filters": "Filters", "Zoeken": "Search",
+  "Zoek artiest, titel, plek…": "Search artist, title, venue…", "Klaar": "Done", "Zoeken sluiten": "Close search",
+  "Loopt nu": "Running now", "Spring naar dag": "Jump to day", "Vorige week": "Previous week", "Volgende week": "Next week",
+  "Vorige dag": "Previous day", "Volgende dag": "Next day", "Kies dag": "Pick a day", "Periode op de kaart": "Period on the map",
+  "Dag": "Day", "Toon mijn locatie (wordt niet opgeslagen)": "Show my location (not stored)", "◎ Mijn locatie": "◎ My location",
+  "⤢ Pas kaart aan": "⤢ Fit map", "Kaart laden…": "Loading map…", "Sluiten": "Close", "Alle events hier →": "All events here →",
+  "Weergave": "View", "Wis alles": "Clear all", "Wanneer": "When", "Periode": "Period", "Alles": "All", "Wat": "What",
+  "Categorie": "Category", "Clubavonden": "Club nights", "Aan": "On", "Alleen": "Only", "Uit": "Off", "Prijs": "Price",
+  "Alleen gratis of op donatie": "Only free or donation-based", "€0 Alleen gratis": "€0 Free only", "Alle plekken": "All venues",
+  "Niets": "None", "Alleen ★": "Only ★", "Beeld": "Images", "Compact": "Compact", "Toon events": "Show events",
+  "Taal": "Language", "📅 Abonneer in je agenda (iCal)": "📅 Subscribe in your calendar (iCal)", "Installeer app": "Install app",
+  "Bronnen": "Sources", "Locatie": "Venue", "Bijgewerkt": "Updated", "Events": "Events", "Favoriet": "Save", "Delen": "Share",
+  "Als app op je telefoon:": "As an app on your phone:", "deel-knop": "share button", "Zet op beginscherm": "Add to Home Screen",
+  "App installeren": "Install app",
+  // map
+  "Niet beschikbaar": "Not available", "Zoeken…": "Locating…", "Jij bent hier": "You are here", "Geen toegang": "No access",
+  "loopt": "running", "vaste prik": "weekly", "Geen events met deze filters.": "No events with these filters.",
+  "Kon locaties niet laden.": "Couldn't load the venues.", "Niet op de kaart: ": "Not on the map: ",
+};
+const tr = (nl) => (EN && EN_TEXT[nl] !== undefined ? EN_TEXT[nl] : nl);
+const DAY_ABBR_EN = { ma: "Mon", di: "Tue", wo: "Wed", do: "Thu", vr: "Fri", za: "Sat", zo: "Sun" };
+// subtitles/prices written by our own scrapers ("Elke wo, do 12:00–14:00 · …", "gratis") read in English too
+function localText(s) {
+  if (!EN || !s) return s;
+  return s.replace(/^Elke ([a-z, –-]+?)(?=\s+\d|\s*·|$)/, (_, d) => "Every " + d.replace(/\b(ma|di|wo|do|vr|za|zo)\b/g, (x) => DAY_ABBR_EN[x]))
+    .replace(/^gratis$/i, "free").replace(/\(gratis\/donatie\)/, "(free/donation)").replace(/^donatie$/i, "donation");
+}
+
+const CATS = { film: "Film", music: tr("Muziek"), club: "Club", talk: "Talk", theatre: tr("Theater"), jazz: "Jazz", food: tr("Eten"), other: tr("Overig") };
+const STATUS = { sold_out: tr("Uitverkocht"), cancelled: tr("Afgelast"), moved: tr("Verplaatst") };
 const WEEKS_AHEAD = 6;
 
 // ---------------------------------------------------------------- storage (never trust it)
@@ -37,11 +88,11 @@ const state = {
 
 // ---------------------------------------------------------------- date helpers (all in Amsterdam time)
 const fmtKey = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" });
-const fmtTime = new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
-const fmtDay = new Intl.DateTimeFormat("nl-NL", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" });
-const fmtShort = new Intl.DateTimeFormat("nl-NL", { timeZone: "UTC", weekday: "short", day: "numeric", month: "short" });
-const fmtWeekday = new Intl.DateTimeFormat("nl-NL", { timeZone: "UTC", weekday: "short" });
-const fmtStamp = new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+const fmtTime = new Intl.DateTimeFormat(LOCALE, { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
+const fmtDay = new Intl.DateTimeFormat(LOCALE, { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" });
+const fmtShort = new Intl.DateTimeFormat(LOCALE, { timeZone: "UTC", weekday: "short", day: "numeric", month: "short" });
+const fmtWeekday = new Intl.DateTimeFormat(LOCALE, { timeZone: "UTC", weekday: "short" });
+const fmtStamp = new Intl.DateTimeFormat(LOCALE, { timeZone: TZ, weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 
 const dayKey = (d) => fmtKey.format(d);                       // "2026-11-23"
 const keyToDate = (k) => new Date(k + "T12:00:00Z");           // noon UTC: safe for weekday/format
@@ -62,8 +113,8 @@ function quickRange(quick) {
 
 function relLabel(k) {
   const t = todayKey();
-  if (k === t) return "Vandaag";
-  if (k === addDays(t, 1)) return "Morgen";
+  if (k === t) return tr("Vandaag");
+  if (k === addDays(t, 1)) return tr("Morgen");
   return "";
 }
 
@@ -110,7 +161,7 @@ function starButton(btn, ev) {
   const on = state.favEvents.has(ev.id);
   btn.textContent = on ? "★" : "☆";
   btn.setAttribute("aria-pressed", String(on));
-  btn.setAttribute("aria-label", on ? "Verwijder uit favorieten" : "Markeer als favoriet");
+  btn.setAttribute("aria-label", tr(on ? "Verwijder uit favorieten" : "Markeer als favoriet"));
   btn.dataset.id = ev.id;
 }
 
@@ -119,7 +170,7 @@ function eventNode(ev) {
   node.dataset.cat = ev.category;
   const time = node.querySelector(".ev-time");
   time.textContent = ev.all_day ? "–" : fmtTime.format(ev._start);
-  if (ev.all_day) time.title = "Tijd onbekend";
+  if (ev.all_day) time.title = tr("Tijd onbekend");
   time.dateTime = ev.start;
   const a = node.querySelector(".ev-title");
   a.textContent = ev.title;
@@ -130,7 +181,7 @@ function eventNode(ev) {
   st.textContent = STATUS[ev.status] || "";
   st.className = "ev-status " + (ev.status || "");
   const price = ev.free && !/gratis|free|donat/i.test(ev.price || "") ? (ev.price ? `${ev.price} (gratis/donatie)` : "gratis") : ev.price;
-  node.querySelector(".ev-sub").textContent = [ev.subtitle, price].filter(Boolean).join(" · ");
+  node.querySelector(".ev-sub").textContent = [ev.subtitle, price].filter(Boolean).map(localText).join(" · ");
   if (ev.status === "cancelled") node.classList.add("dim");
   starButton(node.querySelector(".star"), ev);
   shareButton(node.querySelector(".share"), ev);
@@ -149,7 +200,7 @@ function shareButton(btn, ev) {
   btn.hidden = !ev.url;
   btn.dataset.url = ev.url || "";
   btn.dataset.title = ev.title;
-  btn.setAttribute("aria-label", `Deel “${ev.title}”`);
+  btn.setAttribute("aria-label", `${tr("Delen")}: “${ev.title}”`);
 }
 async function shareEvent(btn) {
   const url = btn.dataset.url;
@@ -190,10 +241,10 @@ function renderSeries() {
   const box = $("#series-list");
   box.replaceChildren();
   $("#series").hidden = running.length === 0;
-  $("#series-count").textContent = running.length ? `${running.length} ${running.length === 1 ? "reeks" : "reeksen"}` : "";
+  $("#series-count").textContent = running.length ? `${running.length} ${EN ? "series" : running.length === 1 ? "reeks" : "reeksen"}` : "";
   for (const ev of running) {
-    const until = ev._endDay ? "t/m " + fmtShort.format(keyToDate(ev._endDay)) : "";
-    const from = ev._day > t ? "vanaf " + fmtShort.format(keyToDate(ev._day)) + " " : "";
+    const until = ev._endDay ? (EN ? "until " : "t/m ") + fmtShort.format(keyToDate(ev._endDay)) : "";
+    const from = ev._day > t ? (EN ? "from " : "vanaf ") + fmtShort.format(keyToDate(ev._day)) + " " : "";
     box.append(seriesCard(ev, `${ev.venue} · ${from}${until}`));
   }
   $("#weekly").hidden = true;   // weekly items are now regular events per day (see expandWeekly)
@@ -311,7 +362,7 @@ function renderList() {
     for (const ev of evs) {
       if (ev.all_day && !untimedShown && evs.some((e) => !e.all_day)) {
         const sub = document.createElement("h3");
-        sub.className = "untimed"; sub.textContent = "Tijd nog onbekend";
+        sub.className = "untimed"; sub.textContent = tr("Tijd nog onbekend");
         sec.append(sub);
         untimedShown = true;
       }
@@ -323,8 +374,9 @@ function renderList() {
   list.replaceChildren(frag);
   renderDayStrip([...days.keys()]);
   if (!count) list.innerHTML = saved
-    ? '<p class="empty">Nog niets bewaard.<br>Tik op ☆ bij een event om het hier te bewaren.</p>'
-    : '<p class="empty">Geen events gevonden met deze filters.</p>';
+    ? (EN ? '<p class="empty">Nothing saved yet.<br>Tap ☆ on an event to keep it here.</p>'
+          : '<p class="empty">Nog niets bewaard.<br>Tik op ☆ bij een event om het hier te bewaren.</p>')
+    : `<p class="empty">${tr("Geen events gevonden met deze filters.")}</p>`;
   $("#summary").textContent = `${count} event${count === 1 ? "" : "s"}`;
 }
 
@@ -335,7 +387,7 @@ function renderDayStrip(keys) {
   for (const k of keys.slice(0, 42)) {
     const b = document.createElement("button");
     const d = keyToDate(k);
-    b.innerHTML = `<small>${k === t ? "vandaag" : fmtWeekday.format(d)}</small><b>${d.getUTCDate()}</b>`;
+    b.innerHTML = `<small>${k === t ? tr("vandaag") : fmtWeekday.format(d)}</small><b>${d.getUTCDate()}</b>`;
     b.addEventListener("click", () => {
       const sec = document.getElementById("d-" + k);
       if (!sec) return;
@@ -350,7 +402,7 @@ function setDesign(name) {
   const ok = ["beeld", "compact"];             // user choice Dec 2026: beeld default, compact as option
   state.design = ok.includes(name) ? name : "beeld";
   document.documentElement.dataset.design = state.design;
-  document.querySelectorAll(".design-pick button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.design === state.design)));
+  document.querySelectorAll("#design-panel button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.design === state.design)));
   store.set("design", state.design);
 }
 
@@ -386,7 +438,7 @@ function renderWeek() {
     }
     grid.append(col);
   }
-  $("#summary").textContent = `${count} event${count === 1 ? "" : "s"} deze week`;
+  $("#summary").textContent = `${count} event${count === 1 ? "" : "s"} ${EN ? "this week" : "deze week"}`;
   const todayCol = grid.querySelector(".today");
   if (todayCol && grid.scrollWidth > grid.clientWidth) grid.scrollLeft = todayCol.offsetLeft - 16;
 }
@@ -394,7 +446,7 @@ function renderWeek() {
 function renderVenues() {
   const counts = new Map();
   for (const ev of state.events) counts.set(ev.venue, (counts.get(ev.venue) || 0) + 1);
-  const names = [...counts.keys()].sort((a, b) => a.localeCompare(b, "nl"));
+  const names = [...counts.keys()].sort((a, b) => a.localeCompare(b, LOCALE));
   const ul = $("#venue-list");
   ul.replaceChildren();
   for (const name of names) {
@@ -410,13 +462,14 @@ function renderVenues() {
     const on = state.favVenues.has(name);
     star.textContent = on ? "★" : "☆";
     star.setAttribute("aria-pressed", String(on));
-    star.setAttribute("aria-label", (on ? "Verwijder " : "Markeer ") + name + " als favoriete locatie");
+    star.setAttribute("aria-label", EN ? (on ? "Remove " : "Mark ") + name + " as favourite venue" : (on ? "Verwijder " : "Markeer ") + name + " als favoriete locatie");
     li.append(label, star);
     ul.append(li);
   }
   const hidden = names.filter((n) => state.hiddenVenues.has(n)).length;
   const btn = $("#venue-btn");
-  btn.textContent = hidden ? `${names.length - hidden} van ${names.length} plekken ›` : `Alle ${names.length} plekken ›`;
+  btn.textContent = EN ? (hidden ? `${names.length - hidden} of ${names.length} venues ›` : `All ${names.length} venues ›`)
+    : hidden ? `${names.length - hidden} van ${names.length} plekken ›` : `Alle ${names.length} plekken ›`;
   btn.classList.toggle("active", hidden > 0);
 }
 
@@ -461,11 +514,11 @@ function visibleCount() {
   return state.events.filter((ev) => (!ev.kind || ev.kind === "event") && matches(ev)).length;
 }
 function renderChrome() {
-  const h1 = state.view === "saved" ? "Bewaard" : state.view === "map" ? "Kaart" : state.view === "week" ? "Week"
-    : PERIOD_TITLE[state.quick] || "Agenda";
+  const h1 = tr(state.view === "saved" ? "Bewaard" : state.view === "map" ? "Kaart" : state.view === "week" ? "Week"
+    : PERIOD_TITLE[state.quick] || "Agenda");
   $("#top-h1").textContent = h1;
   $("#top-sub").textContent = state.view === "saved"
-    ? `${state.favEvents.size ? "Je bewaarde events" : "Nog niets bewaard"}` : fmtDay.format(keyToDate(todayKey()));
+    ? tr(state.favEvents.size ? "Je bewaarde events" : "Nog niets bewaard") : fmtDay.format(keyToDate(todayKey()));
   const n = activeFilterCount();
   const badge = $("#filter-badge");
   badge.hidden = !n; badge.textContent = n;
@@ -477,14 +530,14 @@ function renderChrome() {
     b.addEventListener("click", () => { onClear(); render(); }); box.append(b);
   };
   for (const c of state.cats) pill(CATS[c] || c, () => { state.cats.delete(c); store.set("cats", [...state.cats]); renderCats(); });
-  if (state.clubMode !== "on") pill(state.clubMode === "only" ? "Alleen clubs" : "Zonder clubs", () => { state.clubMode = "on"; store.set("clubMode", "on"); });
-  if (state.freeOnly) pill("€0 gratis", () => { state.freeOnly = false; store.set("freeOnly", false); });
-  if (state.hiddenVenues.size) pill("Plekken", () => { state.hiddenVenues.clear(); store.set("hiddenVenues", []); renderVenues(); });
+  if (state.clubMode !== "on") pill(tr(state.clubMode === "only" ? "Alleen clubs" : "Zonder clubs"), () => { state.clubMode = "on"; store.set("clubMode", "on"); });
+  if (state.freeOnly) pill(tr("€0 gratis"), () => { state.freeOnly = false; store.set("freeOnly", false); });
+  if (state.hiddenVenues.size) pill(tr("Plekken"), () => { state.hiddenVenues.clear(); store.set("hiddenVenues", []); renderVenues(); });
   if (state.search) pill(`“${state.search}”`, () => { state.search = ""; $("#search").value = ""; });
   box.hidden = !box.childElementCount || state.view === "saved";
   const done = $("#fs-done");
-  if (state.view === "map") done.textContent = "Toon op de kaart";
-  else { const c = visibleCount(); done.textContent = `Toon ${c} event${c === 1 ? "" : "s"}`; }
+  if (state.view === "map") done.textContent = tr("Toon op de kaart");
+  else { const c = visibleCount(); done.textContent = `${EN ? "Show" : "Toon"} ${c} event${c === 1 ? "" : "s"}`; }
 }
 
 function openSheet(open) {
@@ -535,6 +588,7 @@ function syncURL() {
   const p = new URLSearchParams(location.search);
   const name = Object.keys(URL_VIEWS).find((k) => URL_VIEWS[k] === state.view);
   if (state.view === "list") p.delete("view"); else p.set("view", name);
+  p.delete("lang");                                     // the choice is remembered; keep URLs clean
   if (state.view === "map" && state.mapRange === "day" && state.mapDay) p.set("dag", state.mapDay); else p.delete("dag");
   const qs = p.toString();
   try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); } catch { /* file:// */ }
@@ -566,7 +620,7 @@ function renderMapView() {
       .then(() => MAP_ASSETS.filter((a) => a[0] === "js").reduce((p, a) => p.then(() => loadAsset(a)), Promise.resolve()));
     mapReady.catch((err) => {
       console.error(err);
-      $("#map").innerHTML = '<p class="map-loading">Kon de kaart niet laden. Probeer het later opnieuw.</p>';
+      $("#map").innerHTML = `<p class="map-loading">${tr("Kon de kaart niet laden. Probeer het later opnieuw.")}</p>`;
       mapReady = null;
     });
   }
@@ -576,31 +630,31 @@ function renderMapView() {
 function renderStatus(status, generated) {
   const tbody = $("#status-table tbody");
   tbody.replaceChildren();
-  const entries = Object.values(status.venues || {}).sort((a, b) => a.name.localeCompare(b.name, "nl"));
+  const entries = Object.values(status.venues || {}).sort((a, b) => a.name.localeCompare(b.name, LOCALE));
   const failed = entries.filter((v) => v.error);
   const disabled = entries.filter((v) => v.disabled);
   for (const v of entries) {
-    const tr = document.createElement("tr");
-    if (v.error) { tr.className = "fail"; tr.title = v.error; }
+    const row = document.createElement("tr");
+    if (v.error) { row.className = "fail"; row.title = v.error; }
     const name = document.createElement("td");
     const a = document.createElement("a"); a.href = v.url; a.textContent = v.name; a.target = "_blank"; a.rel = "noopener";
     a.style.color = "inherit"; a.style.fontWeight = "400";
     name.append(a);
     const upd = document.createElement("td");
     if (v.disabled) {
-      upd.textContent = "uitgeschakeld" + (v.reason ? ` (${v.reason})` : "");
+      upd.textContent = tr("uitgeschakeld") + (v.reason ? ` (${v.reason})` : "");
     } else {
-      upd.textContent = (v.error ? "⚠ mislukt · laatst ok " : "") + (v.last_success ? fmtStamp.format(new Date(v.last_success)) : "nooit");
+      upd.textContent = (v.error ? (EN ? "⚠ failed · last ok " : "⚠ mislukt · laatst ok ") : "") + (v.last_success ? fmtStamp.format(new Date(v.last_success)) : tr("nooit"));
     }
     const n = document.createElement("td");
-    n.textContent = v.disabled ? "–" : v.error ? (v.stale ? `${v.events} (oud)` : "–") : v.events;
-    tr.append(name, upd, n);
-    tbody.append(tr);
+    n.textContent = v.disabled ? "–" : v.error ? (v.stale ? `${v.events} (${EN ? "old" : "oud"})` : "–") : v.events;
+    row.append(name, upd, n);
+    tbody.append(row);
   }
-  const when = generated ? "Bijgewerkt " + fmtStamp.format(new Date(generated)) : "";
+  const when = generated ? tr("Bijgewerkt") + " " + fmtStamp.format(new Date(generated)) : "";
   const active = entries.length - disabled.length;
-  $("#status-summary").textContent = `${when} · ${active - failed.length}/${active} bronnen ok` +
-    (failed.length ? ` · ⚠ mislukt: ${failed.map((f) => f.name).join(", ")}` : "");
+  $("#status-summary").textContent = `${when} · ${active - failed.length}/${active} ${EN ? "sources ok" : "bronnen ok"}` +
+    (failed.length ? ` · ⚠ ${EN ? "failed" : "mislukt"}: ${failed.map((f) => f.name).join(", ")}` : "");
 }
 
 // ---------------------------------------------------------------- events
@@ -610,7 +664,35 @@ function toggleFavEvent(id) {
   render();
 }
 
+// Static text in index.html: elements marked data-t (text), data-t-html, data-t-aria, data-t-title, data-t-ph (placeholder)
+function applyLanguage() {
+  document.documentElement.lang = LANG;
+  if (!EN) return;
+  document.querySelectorAll("[data-t]").forEach((el) => { el.textContent = tr(el.textContent.trim()); });
+  document.querySelectorAll("[data-t-aria]").forEach((el) => el.setAttribute("aria-label", tr(el.getAttribute("aria-label"))));
+  document.querySelectorAll("[data-t-title]").forEach((el) => { el.title = tr(el.title); });
+  document.querySelectorAll("[data-t-ph]").forEach((el) => { el.placeholder = tr(el.placeholder); });
+  const tplRoot = document.querySelector("#event-tpl").content;
+  tplRoot.querySelectorAll("[data-t-aria]").forEach((el) => el.setAttribute("aria-label", tr(el.getAttribute("aria-label"))));
+  tplRoot.querySelectorAll("[data-t-title]").forEach((el) => { el.title = tr(el.title); });
+}
+
+function setLanguage(lang) {
+  if (lang === LANG) return;
+  try { localStorage.setItem("agenda.lang", JSON.stringify(lang)); } catch { /* private mode */ }
+  const p = new URLSearchParams(location.search);
+  p.delete("lang");
+  const qs = p.toString();
+  location.replace(location.pathname + (qs ? "?" + qs : "") + location.hash);   // reload: dates, labels and the map in the new language
+}
+
 function bind() {
+  applyLanguage();
+  document.querySelectorAll(".lang-pick button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.lang === LANG)));
+  document.querySelector(".lang-pick").addEventListener("click", (e) => {
+    const l = e.target.closest("button")?.dataset.lang;
+    if (l) setLanguage(l);
+  });
   document.querySelector(".tabbar").addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -656,7 +738,7 @@ function bind() {
     if (state.view === "week") state.weekOffset = 0;
     render();
   });
-  document.querySelector(".design-pick").addEventListener("click", (e) => {
+  document.querySelector("#design-panel").addEventListener("click", (e) => {
     const d = e.target.closest("button")?.dataset.design;
     if (!d) return;
     setDesign(d); render();
@@ -767,7 +849,7 @@ async function load() {
       .sort((a, b) => a._day.localeCompare(b._day) || (a.all_day ? 1 : 0) - (b.all_day ? 1 : 0) || a._start - b._start);
     if (stRes.ok) renderStatus(await stRes.json(), data.generated);
   } catch (err) {
-    $("#list").innerHTML = '<p class="empty">Kon de agenda niet laden.</p>';
+    $("#list").innerHTML = `<p class="empty">${tr("Kon de agenda niet laden.")}</p>`;
     console.error(err);
     return;
   }

@@ -83,7 +83,7 @@
     if (tiles) return;
     tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19,
-      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' + (EN ? ' contributors' : '-bijdragers'),
     }).addTo(map);
   }
 
@@ -147,7 +147,7 @@
       b.setAttribute("aria-pressed", String(on));
       const n = counts.get(k) || 0;
       b.setAttribute("aria-label", `${fmtDay.format(d)}: ${n} events`);
-      b.innerHTML = `<small>${k === t ? "vandaag" : fmtWeekday.format(d)}</small><b>${d.getUTCDate()}</b><i>${n || "–"}</i>`;
+      b.innerHTML = `<small>${k === t ? tr("vandaag") : fmtWeekday.format(d)}</small><b>${d.getUTCDate()}</b><i>${n || "–"}</i>`;
       nav.append(b);
     }
     const sel = nav.querySelector(".on") || nav.querySelector(".in");
@@ -201,16 +201,16 @@
 
   function locate() {
     const btn = $("#map-locate");
-    if (!("geolocation" in navigator)) { btn.textContent = "◎ Niet beschikbaar"; return; }
-    btn.textContent = "◎ Zoeken…";
+    if (!("geolocation" in navigator)) { btn.textContent = "◎ " + tr("Niet beschikbaar"); return; }
+    btn.textContent = "◎ " + tr("Zoeken…");
     navigator.geolocation.getCurrentPosition((pos) => {
       const ll = [pos.coords.latitude, pos.coords.longitude];
       if (meLayer) meLayer.setLatLng(ll);
       else meLayer = L.circleMarker(ll, { radius: 8, weight: 3, color: "#fff", fillColor: "#1a73e8", fillOpacity: 1 })
-        .bindTooltip("Jij bent hier").addTo(map);
+        .bindTooltip(tr("Jij bent hier")).addTo(map);
       map.setView(ll, Math.max(map.getZoom(), 14));
-      btn.textContent = "◎ Mijn locatie";
-    }, () => { btn.textContent = "◎ Geen toegang"; setTimeout(() => (btn.textContent = "◎ Mijn locatie"), 2500); },
+      btn.textContent = tr("◎ Mijn locatie");
+    }, () => { btn.textContent = "◎ " + tr("Geen toegang"); setTimeout(() => (btn.textContent = tr("◎ Mijn locatie")), 2500); },
     { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
   }
 
@@ -221,7 +221,7 @@
     a.className = "ms-row" + (ev.status === "cancelled" ? " dim" : "");
     a.dataset.cat = ev.category;
     const time = document.createElement("b");
-    time.textContent = ev.kind === "series" ? "loopt" : ev.kind === "weekly" ? parseWeekly(ev).time.split(/[–-]/)[0]
+    time.textContent = ev.kind === "series" ? tr("loopt") : ev.kind === "weekly" ? parseWeekly(ev).time.split(/[–-]/)[0]
       : ev.all_day ? "–" : fmtTime.format(ev._start);
     const body = document.createElement("div");
     const title = document.createElement("a");
@@ -231,9 +231,9 @@
     const cat = document.createElement("span"); cat.className = "ms-cat"; cat.textContent = CATS[ev.category] || ev.category;
     meta.append(cat);
     if (STATUS[ev.status]) { const st = document.createElement("span"); st.className = "ev-status " + ev.status; st.textContent = STATUS[ev.status]; meta.append(" ", st); }
-    const price = ev.free ? (ev.price && !/gratis|free|donat/i.test(ev.price) ? `${ev.price} (gratis/donatie)` : ev.price || "gratis") : ev.price;
-    const extra = [ev.kind === "series" && ev._endDay ? "t/m " + fmtShort.format(keyToDate(ev._endDay)) : "",
-      ev.kind === "weekly" ? "vaste prik" : "", price].filter(Boolean).join(" · ");
+    const price = localText(ev.free ? (ev.price && !/gratis|free|donat/i.test(ev.price) ? `${ev.price} (gratis/donatie)` : ev.price || "gratis") : ev.price);
+    const extra = [ev.kind === "series" && ev._endDay ? (EN ? "until " : "t/m ") + fmtShort.format(keyToDate(ev._endDay)) : "",
+      ev.kind === "weekly" ? tr("vaste prik") : "", price].filter(Boolean).join(" · ");
     if (extra) meta.append(" · " + extra);
     body.append(title, meta);
     const actions = document.createElement("div"); actions.className = "ev-actions";
@@ -254,7 +254,7 @@
     const list = $("#ms-list");
     list.replaceChildren();
     if (!g || !g.items.length) {
-      const p = document.createElement("p"); p.className = "empty"; p.textContent = "Geen events met deze filters.";
+      const p = document.createElement("p"); p.className = "empty"; p.textContent = tr("Geen events met deze filters.");
       list.append(p);
     } else {
       let last = null;
@@ -273,7 +273,7 @@
 
   // ------------------------------------------------------------ render
   function draw() {
-    if (!lookup) { loadVenues().then(draw).catch((err) => { console.error(err); $("#map").textContent = "Kon locaties niet laden."; }); return; }
+    if (!lookup) { loadVenues().then(draw).catch((err) => { console.error(err); $("#map").textContent = tr("Kon locaties niet laden."); }); return; }
     if (!map) init();
     setTiles();
     map.invalidateSize();
@@ -295,13 +295,13 @@
     if (!fitted && markers.length) { fit(); fitted = true; }
 
     const total = [...groups.values()].reduce((s, g) => s + g.items.length, 0);
-    const missing = [...groups.values()].filter((g) => !g.place).sort((a, b) => a.name.localeCompare(b.name, "nl"));
+    const missing = [...groups.values()].filter((g) => !g.place).sort((a, b) => a.name.localeCompare(b.name, LOCALE));
     const mp = $("#map-missing");
     mp.hidden = !missing.length;
-    mp.textContent = missing.length ? "Niet op de kaart: " + missing.map((g) => `${g.name} (${g.items.length})`).join(", ") : "";
+    mp.textContent = missing.length ? tr("Niet op de kaart: ") + missing.map((g) => `${g.name} (${g.items.length})`).join(", ") : "";
     const [from, to] = range();
     const when = from === to ? fmtDay.format(keyToDate(from)) : `${fmtShort.format(keyToDate(from))} – ${fmtShort.format(keyToDate(to))}`;
-    $("#summary").textContent = `${total} event${total === 1 ? "" : "s"} op ${groups.size - missing.length} plekken · ${when}`;
+    $("#summary").textContent = `${total} event${total === 1 ? "" : "s"} ${EN ? "at" : "op"} ${groups.size - missing.length} ${EN ? "venues" : "plekken"} · ${when}`;
 
     if (openVenue) openSheet(openVenue);
     // the map container only gets its final size after the header settled

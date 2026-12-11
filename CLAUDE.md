@@ -148,6 +148,11 @@ button. All filter choices incl. Wanneer are remembered (localStorage). Design: 
 Per day, timed events come first; date-only events (all_day) follow under a small "Tijd nog onbekend" heading
 (user wish Dec 2026: they cluttered the top of each day). Better still: get the time from the source – many
 venue pages show it (see `_cards.fetch_detail_times`, Lofi via its Weeztix shop JSON).
+**Language switch** (user wish Dec 2026): filter sheet → "Taal · Language" (Nederlands / English, remembered,
+`?lang=en`). The site's own text is written in Dutch and translated by `tr()` via `EN_TEXT` in app.js (also used by
+map.js); static text in index.html is marked `data-t` / `data-t-aria` / `data-t-title` / `data-t-ph`. Switching reloads
+the page (dates via Intl `en-GB`). Event titles/descriptions stay as the venue wrote them; `localText()` only translates
+our own "Elke wo, do …" subtitles and "gratis". New UI text: write it in Dutch and add the English to `EN_TEXT`.
 Quick periods, categories, venues (+ ★ favourites), search, a **"€0 Gratis" toggle** (combines with
 everything, remembered) and a **club switch** (Aan / Alleen / Uit,
 stored in localStorage). `guess_category` only says "club" for real club words (clubnacht, DJ, techno…),
