@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T01:13:29+01:00",
+ "generated": "2026-12-12T04:44:46+01:00",
  "window_days": 42,
- "count": 1181,
+ "count": 1182,
  "events": [
   {
    "id": "eye-1633828",
@@ -271,21 +271,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "filmhallen-8c9df1a12b4d",
-   "title": "Fleabag (National Theatre Live)",
-   "venue": "Filmhallen",
-   "start": "2026-12-11T16:30:00+01:00",
-   "url": "https://filmhallen.nl/films/fleabag/",
-   "category": "theatre",
-   "end": "2026-12-16T16:30:00+01:00",
-   "status": "normal",
-   "image": "https://filmhallen.nl/content/uploads/sites/4/2023/04/NT-Live-2026-Fleabag_ps_1_jpg_sd-high_Photography-by-Matt-Humphrey-400x600.jpg",
-   "kind": "series",
-   "subtitle": "National Theatre Live · Parisienzaal",
-   "source": "filmhallen",
-   "added": "2026-12-08"
-  },
-  {
    "id": "ot301-2133036fc41e",
    "title": "Dinner at Café Gilde",
    "venue": "OT301",
@@ -301,34 +286,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "maloemelo-3789-1797021000-1797044400",
-   "title": "Amsterdam Alto Night",
-   "venue": "Maloe Melo",
-   "start": "2026-12-11T20:30:00+01:00",
-   "url": "https://www.maloemelo.com/event/amsterdam-alto-night-7/",
-   "category": "music",
-   "end": "2026-12-12T03:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "DJ, Live Concert",
-   "source": "maloemelo",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "filmhallen-9b24bc9e5e29",
-   "title": "Nineties bij Filmhallen",
-   "venue": "Filmhallen",
-   "start": "2026-12-11T21:00:00+01:00",
-   "url": "https://filmhallen.nl/agenda/",
-   "category": "film",
-   "end": "2026-12-30T21:15:00+01:00",
-   "status": "normal",
-   "kind": "series",
-   "subtitle": "22 films: Apollo 13, Braveheart, Clerks, Conte d’hiver, Eyes Wide Shut, Ghost Dog: The Way of the Samurai …",
-   "source": "filmhallen",
-   "added": "2026-12-02"
-  },
-  {
    "id": "instagram-18101927369434213-4",
    "title": "Dub Lands 6",
    "venue": "De Sering",
@@ -341,20 +298,6 @@
    "subtitle": "clubnacht",
    "source": "instagram",
    "added": "2026-12-03"
-  },
-  {
-   "id": "skatecafe-38332993-85c9-47f0-a91c-6bae993528c3",
-   "title": "NEW AMSTERDAM SURF ASSOCIATION W/ AMÈL (LIVE), ETERNAL JOE, JESSY, JOLANI JHONES, LYLO, MUDFAT, RAFFIE DE DRIVER (LIVE), SIM-OJ, SUN SOL",
-   "venue": "Skatecafé",
-   "start": "2026-12-11T22:00:00+01:00",
-   "url": "https://skatecafe.weticket.io/newamsterdamsurfassociation",
-   "category": "club",
-   "end": "2026-12-12T03:00:00+01:00",
-   "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/draft-nasa__by_skatecafe__cover_photo-01a1a713-807c-7126-b296-94daee2c4d6e.jpg",
-   "kind": "event",
-   "source": "skatecafe",
-   "added": "2026-12-02"
   },
   {
    "id": "melkweg-28148",
@@ -379,24 +322,10 @@
    "category": "club",
    "end": "2026-12-12T07:00:00+01:00",
    "status": "normal",
-   "price": "€ 15,00–€ 25,00",
+   "price": "€ 15,00",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1441320/RADION-presents-dj-fuckoff-01-9ae9.png",
    "kind": "event",
    "source": "radion",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "bitterzoet-9cb41889-2d14-4d6f-837d-11180539d720",
-   "title": "BaddieNBonita",
-   "venue": "Bitterzoet",
-   "start": "2026-12-11T23:30:00+01:00",
-   "url": "https://bitterzoet.weticket.io/baddienbonita",
-   "category": "club",
-   "end": "2026-12-12T04:00:00+01:00",
-   "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/baddienbonita__by_bitterzoet__cover_photo-01a209b4-1d50-7585-a8e5-e2c5078a740d.png",
-   "kind": "event",
-   "source": "bitterzoet",
    "added": "2026-12-02"
   },
   {
@@ -440,34 +369,6 @@
    "kind": "event",
    "source": "melkweg",
    "added": "2026-12-02"
-  },
-  {
-   "id": "nachbar-111720852",
-   "title": "DJ Westfa All night long",
-   "venue": "Nachbar",
-   "start": "2026-12-11T23:59:00+01:00",
-   "url": "https://nachbar.stager.co/shop/nachbar/events/111720852",
-   "category": "club",
-   "end": "2026-12-12T05:00:00+01:00",
-   "status": "normal",
-   "price": "€ 18,75",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/2701/ticketShopLogo/blue-1d99.png",
-   "kind": "event",
-   "source": "nachbar",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "deappel-40146918013a",
-   "title": "Subversive Film: An Exercise in Assembling",
-   "venue": "De Appel",
-   "start": "2026-12-12T00:00:00+01:00",
-   "url": "https://www.deappel.nl/nl/archive/events/1355-subversive-film-an-exercise-in-assembling",
-   "category": "film",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "source": "deappel",
-   "added": "2026-12-12"
   },
   {
    "id": "instagram-18096886025171092-2026-12-12",
@@ -547,6 +448,21 @@
    "kind": "event",
    "source": "pllek",
    "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-8c9df1a12b4d",
+   "title": "Fleabag (National Theatre Live)",
+   "venue": "Filmhallen",
+   "start": "2026-12-12T11:00:00+01:00",
+   "url": "https://filmhallen.nl/films/fleabag/",
+   "category": "theatre",
+   "end": "2026-12-16T16:30:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2023/04/NT-Live-2026-Fleabag_ps_1_jpg_sd-high_Photography-by-Matt-Humphrey-400x600.jpg",
+   "kind": "series",
+   "subtitle": "National Theatre Live · Parisienzaal",
+   "source": "filmhallen",
+   "added": "2026-12-08"
   },
   {
    "id": "ot301-23742",
@@ -697,6 +613,20 @@
    "status": "normal",
    "kind": "event",
    "source": "mediamatic",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "filmhallen-9b24bc9e5e29",
+   "title": "Nineties bij Filmhallen",
+   "venue": "Filmhallen",
+   "start": "2026-12-12T15:30:00+01:00",
+   "url": "https://filmhallen.nl/agenda/",
+   "category": "film",
+   "end": "2026-12-30T21:15:00+01:00",
+   "status": "normal",
+   "kind": "series",
+   "subtitle": "22 films: Apollo 13, Braveheart, Clerks, Conte d’hiver, Eyes Wide Shut, Ghost Dog: The Way of the Samurai …",
+   "source": "filmhallen",
    "added": "2026-12-02"
   },
   {
@@ -874,6 +804,20 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "mkz-21ba7c2bde45",
+   "title": "MKZ Eetcafé",
+   "venue": "MKZ",
+   "start": "2026-12-12T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/node/596293",
+   "category": "food",
+   "status": "normal",
+   "price": "€5",
+   "kind": "weekly",
+   "subtitle": "Elke do, vr, za 19:00",
+   "source": "mkz",
+   "added": "2026-12-12"
   },
   {
    "id": "melkweg-27703",
@@ -1851,8 +1795,8 @@
    "added": "2026-12-02"
   },
   {
-   "id": "thuishaven-2026121313decgaskinjossdeand",
-   "title": "13 dec | Gaskin / Joss Dean / Dennis Quin & more",
+   "id": "thuishaven-20261213gaskinjossdeandennis",
+   "title": "Gaskin / Joss Dean / Dennis Quin & more",
    "venue": "Thuishaven",
    "start": "2026-12-13T13:00:00+01:00",
    "url": "https://thuishaven.nl/13-dec-gaskin-joss-dean-dennis-quin-more/",
@@ -3728,6 +3672,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "mkz-0dfccbe215e4",
+   "title": "Early Wednesday @ MKZ",
+   "venue": "MKZ",
+   "start": "2026-12-16T17:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/mkz/2026-12-16/early-wednesday-mkz",
+   "category": "food",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke wo 17:00",
+   "source": "mkz",
+   "added": "2026-12-12"
+  },
+  {
    "id": "tolhuistuin-e90c101679da",
    "title": "The Space Choir",
    "venue": "Tolhuistuin",
@@ -5043,7 +5000,7 @@
    "venue": "Skatecafé",
    "start": "2026-12-18T19:30:00+01:00",
    "url": "https://skatecafe.weticket.io/exhibition-playground-by-laura-van-der-spek",
-   "category": "music",
+   "category": "other",
    "end": "2026-12-19T23:45:00+01:00",
    "status": "normal",
    "image": "https://weticket.ams3.digitaloceanspaces.com/event/f6d5a11d-69c1-45b3-9e7b-fc1a592401ad1796908864-01a2601d-5476-750e-aac2-3c9db13c1ba0.jpg",
@@ -5734,8 +5691,8 @@
    "added": "2026-12-02"
   },
   {
-   "id": "thuishaven-2026121919decmicheldehey10hr",
-   "title": "19 dec | Michel de Hey 10HRS",
+   "id": "thuishaven-20261219micheldehey10hrs",
+   "title": "Michel de Hey 10HRS",
    "venue": "Thuishaven",
    "start": "2026-12-19T13:00:00+01:00",
    "url": "https://thuishaven.nl/19-dec-michel-de-hey-10hrs-hou/",
@@ -6804,8 +6761,8 @@
    "added": "2026-12-02"
   },
   {
-   "id": "thuishaven-2026122020decmallgrabmilionl",
-   "title": "20 dec | Mall Grab / Milion / Lucky Done Gone & more",
+   "id": "thuishaven-20261220mallgrabmilionluckyd",
+   "title": "Mall Grab / Milion / Lucky Done Gone & more",
    "venue": "Thuishaven",
    "start": "2026-12-20T13:00:00+01:00",
    "url": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/",
@@ -8154,6 +8111,20 @@
    "added": "2026-12-03"
   },
   {
+   "id": "instagram-75710e8b93ae",
+   "title": "Mediaevalia: The Green Knight (2021)",
+   "venue": "Studio/K",
+   "start": "2026-12-23T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgfktVIgYPC/",
+   "category": "film",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "speciale filmprogrammering Mediaevalia",
+   "source": "instagram",
+   "added": "2026-12-12"
+  },
+  {
    "id": "muziekgebouw-15711-202612231030",
    "title": "Kerstspel",
    "venue": "Muziekgebouw aan 't IJ",
@@ -8779,6 +8750,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "vrankrijk-da5863685176",
+   "title": "Friday Pirate Kitchen and Punk Night",
+   "venue": "Vrankrijk",
+   "start": "2026-12-25T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-25/friday-pirate-kitchen-and-punk-night",
+   "category": "food",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke vr 19:00",
+   "source": "vrankrijk",
+   "added": "2026-12-12"
+  },
+  {
    "id": "paradiso-2892709",
    "title": "Laugh Maroc",
    "venue": "Paradiso",
@@ -9198,8 +9182,8 @@
    "added": "2026-12-02"
   },
   {
-   "id": "thuishaven-2026122727decprunkbennyrodri",
-   "title": "27 dec | Prunk / Benny Rodrigues / Boss Priester & more",
+   "id": "thuishaven-20261227prunkbennyrodriguesb",
+   "title": "Prunk / Benny Rodrigues / Boss Priester & more",
    "venue": "Thuishaven",
    "start": "2026-12-27T13:00:00+01:00",
    "url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
@@ -10708,8 +10692,8 @@
    "added": "2026-12-02"
   },
   {
-   "id": "thuishaven-2027010101jandenieuwjaarsdan",
-   "title": "01 jan | De Nieuwjaarsdans w/ Tjade & Friends",
+   "id": "thuishaven-20270101denieuwjaarsdanswtja",
+   "title": "De Nieuwjaarsdans w/ Tjade & Friends",
    "venue": "Thuishaven",
    "start": "2027-01-01T14:00:00+01:00",
    "url": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
@@ -11343,6 +11327,19 @@
    "subtitle": "Nineties Productions · Try-out",
    "source": "frascati",
    "added": "2026-12-02"
+  },
+  {
+   "id": "instagram-lab111-bergman-lecture-20270105",
+   "title": "Through a Glass Darkly: The Life and Films of Ingmar Bergman",
+   "venue": "LAB111",
+   "start": "2027-01-05T20:00:00+01:00",
+   "url": "https://www.instagram.com/p/DgzLRbCFG4W/",
+   "category": "talk",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "filmlezing door Thomas van den Berg · Winter Lights",
+   "source": "instagram",
+   "added": "2026-12-12"
   },
   {
    "id": "bellevue-5970-202701052000",
@@ -14167,8 +14164,8 @@
    "added": "2026-12-06"
   },
   {
-   "id": "thuishaven-2027011616janiosio10hrs",
-   "title": "16 jan | IOSIO 10HRS",
+   "id": "thuishaven-20270116iosio10hrs",
+   "title": "IOSIO 10HRS",
    "venue": "Thuishaven",
    "start": "2027-01-16T13:00:00+01:00",
    "url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/",
@@ -14680,8 +14677,8 @@
    "added": "2026-12-07"
   },
   {
-   "id": "thuishaven-2027011717jandinb2balignment",
-   "title": "17 jan | DIØN b2b Alignment 5HRS",
+   "id": "thuishaven-20270117dinb2balignment5hrs",
+   "title": "DIØN b2b Alignment 5HRS",
    "venue": "Thuishaven",
    "start": "2027-01-17T13:00:00+01:00",
    "url": "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/",
@@ -15155,6 +15152,20 @@
    "added": "2026-12-08"
   },
   {
+   "id": "richel-13156",
+   "title": "Open BAK",
+   "venue": "Theater De Richel",
+   "start": "2027-01-19T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/open-bak-27/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
+   "source": "richel",
+   "added": "2026-12-09"
+  },
+  {
    "id": "mezrab-4945",
    "title": "Samizdat: Stories from the Underground",
    "venue": "Mezrab",
@@ -15259,19 +15270,6 @@
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
-   "added": "2026-12-09"
-  },
-  {
-   "id": "richel-13156",
-   "title": "Open BAK",
-   "venue": "Theater De Richel",
-   "start": "2027-01-19T20:15:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/open-bak-27/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
-   "source": "richel",
    "added": "2026-12-09"
   },
   {
@@ -15981,7 +15979,7 @@
    "venue": "W139",
    "start": "2027-01-22T18:00:00+01:00",
    "url": "https://w139.nl/event/dark-and-stormy-issue-9-launch-party/",
-   "category": "club",
+   "category": "other",
    "end": "2027-01-22T21:00:00+01:00",
    "status": "normal",
    "kind": "event",
@@ -16019,7 +16017,7 @@
    "venue": "Paradiso",
    "start": "2027-01-22T19:00:00+01:00",
    "url": "https://www.paradiso.nl/programma/special-social-club/2955358",
-   "category": "music",
+   "category": "club",
    "status": "normal",
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/2958774/WEBSITE-BANNER-ssc220127-Large.jpg",
    "kind": "event",
@@ -16221,6 +16219,21 @@
    "kind": "event",
    "subtitle": "Schwung",
    "source": "bellevue",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "jazzin-837a57751782",
+   "title": "Friday Session",
+   "venue": "Cafe Parisius",
+   "start": "2027-01-22T21:00:00+01:00",
+   "url": "https://www.cafebertjavaplein.nl/",
+   "category": "jazz",
+   "end": "2027-01-22T23:59:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "jazzin",
    "added": "2026-12-12"
   },
   {
