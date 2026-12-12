@@ -40,7 +40,7 @@ def parse(raw: str, today: date) -> list[Event]:
         start = local(datetime.combine(d, parse_hhmm(hhmm[0]))) if hhmm else local(datetime(d.year, d.month, d.day))
         end = local(datetime.combine(d, parse_hhmm(hhmm[1]))) if len(hhmm) > 1 else None
         heading = clean(p.select_one(".qode-tab-title-inner").get_text(" ")) if p.select_one(".qode-tab-title-inner") else ""
-        title = re.sub(r"^\d{1,2}\s+[A-Z]{3}\s*", "", heading).strip(" |") or "Thuishaven"
+        title = re.sub(r"^\d{1,2}\s+[a-z]{3}\s*", "", heading, flags=re.I).strip(" |") or "Thuishaven"
         price_txt = clean(p.select_one(".agenda-details__price").get_text(" ")) if p.select_one(".agenda-details__price") else ""
         text = clean(p.get_text(" ")).lower()
         g = re.search(r"Genre:\s*([A-Za-z &/-]+?)\s+\d{1,2}-\d{1,2}-\d{4}", clean(p.get_text(" ")))

@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-11",
+ "_last_review": "2026-12-12",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -999,6 +999,38 @@
    "by": "qa 2026-12-11",
    "was": {
     "category": "food"
+   }
+  },
+  "deappel-40146918013a": {
+   "hide": true,
+   "why": "tentoonstellingstitel zonder tijd ('film'), zelfde dag als 'Openingsprogramma: An Exercise in Assembling' 15:00 → dubbel",
+   "by": "qa 2026-12-12",
+   "was": {
+    "hide": false
+   }
+  },
+  "skatecafe-d86dcdf5-6e85-404d-9781-363c4636a8b2": {
+   "category": "other",
+   "why": "tentoonstelling (opening), geen concert",
+   "by": "qa 2026-12-12",
+   "was": {
+    "category": "music"
+   }
+  },
+  "w139-44055-1800640800-1800651600": {
+   "category": "other",
+   "why": "lanceringsfeest van een tijdschrift (Dark and Stormy), geen clubnacht",
+   "by": "qa 2026-12-12",
+   "was": {
+    "category": "club"
+   }
+  },
+  "paradiso-2955358": {
+   "category": "club",
+   "why": "'toegankelijk uitgaansfeest' (Special Social Club), geen concert",
+   "by": "qa 2026-12-12",
+   "was": {
+    "category": "music"
    }
   }
  }

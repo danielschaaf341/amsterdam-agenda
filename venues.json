@@ -837,6 +837,25 @@
    "lng": 4.8384368,
    "address": "Rodenrijsstraat 43, 1062 JA, Amsterdam",
    "source": "osm:naam"
+  },
+  "Hans Brinker Hotel": {
+   "lat": 52.3636183,
+   "lng": 4.8881693,
+   "address": "Kerkstraat 136-138, 1017 GR, Amsterdam",
+   "source": "osm:poi"
+  },
+  "Creacafé": {
+   "lat": 52.3633105,
+   "lng": 4.9131125,
+   "address": "Nieuwe Achtergracht 170, 1018 WV, Amsterdam",
+   "source": "osm:poi",
+   "note": "CREA café (UvA)"
+  },
+  "Buurtwerkplaats Noorderhof": {
+   "lat": 52.3710686,
+   "lng": 4.8189895,
+   "address": "President Allendelaan 1-3, Amsterdam",
+   "source": "osm:poi"
   }
  },
  "aliases": {

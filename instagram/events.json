@@ -858,6 +858,32 @@
    "start": "2026-12-11T17:00",
    "category": "talk",
    "url": "https://www.instagram.com/p/DguQqMIjRoB/"
+  },
+  {
+   "id": "lab111-bergman-lecture-20270105",
+   "venue": "LAB111",
+   "title": "Through a Glass Darkly: The Life and Films of Ingmar Bergman",
+   "subtitle": "filmlezing door Thomas van den Berg · Winter Lights",
+   "start": "2027-01-05T20:00",
+   "end": null,
+   "category": "talk",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/DgzLRbCFG4W/",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "studiok-mediaevalia-green-knight-20261223",
+   "venue": "Studio/K",
+   "title": "Mediaevalia: The Green Knight (2021)",
+   "subtitle": "speciale filmprogrammering Mediaevalia",
+   "start": "2026-12-23",
+   "end": null,
+   "category": "film",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/DgfktVIgYPC/",
+   "added": "2026-12-12"
   }
  ]
 }

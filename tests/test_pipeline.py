@@ -295,3 +295,12 @@ def test_radar_food_tag_does_not_beat_music():
         "vrankrijk", "Vrankrijk")}
     assert ev == {"punk friday with van tastik + plaguebearers": "music", "Vegan Voku": "food",
                   "Kitchen night": "food", "Soup": "food"}
+
+
+def test_thuishaven_strips_lowercase_date_prefix():
+    from scrapers import thuishaven
+    html = ('<div class="agenda-item"><span class="qode-tab-title-inner">13 dec | Gaskin / Joss Dean</span>'
+            '<div class="agenda-details__date">13-12-2026</div><div class="agenda-details__times">13.00 – 23.00</div></div>'
+            '<div class="agenda-item"><span class="qode-tab-title-inner">28 NOV | Old Style</span>'
+            '<div class="agenda-details__date">28-11-2026</div></div>')
+    assert [e.title for e in thuishaven.parse(html, date(2026, 11, 23))] == ["Gaskin / Joss Dean", "Old Style"]
