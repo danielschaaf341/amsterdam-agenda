@@ -884,6 +884,32 @@
    "status": "normal",
    "url": "https://www.instagram.com/p/DgfktVIgYPC/",
    "added": "2026-12-12"
+  },
+  {
+   "id": "qclub-techno-20270123",
+   "venue": "Q-Factory",
+   "title": "Q-Club: Techno Edition",
+   "subtitle": "Observer, Bermio, Luna Lucci, Hance Marchal",
+   "start": "2027-01-23",
+   "end": null,
+   "category": "club",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/reel/Dg0ierehfUj/",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fchyena-freubelclub-20261221",
+   "venue": "FC Hyena",
+   "title": "Hyena's Freubel Club: Angry Birds 3",
+   "subtitle": "kinderfilm (6+, NL gesproken) + knutselworkshop om 12:45",
+   "start": "2026-12-21T11:00",
+   "end": null,
+   "category": "film",
+   "price": "€ 9–€ 19,50",
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dg19LgJtlXP/",
+   "added": "2026-12-13"
   }
  ]
 }

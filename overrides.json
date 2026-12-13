@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-12",
+ "_last_review": "2026-12-13",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -1031,6 +1031,14 @@
    "by": "qa 2026-12-12",
    "was": {
     "category": "music"
+   }
+  },
+  "lofi-0d872a1dc8d2": {
+   "status": "sold_out",
+   "why": "Lofi meldt op Instagram 'Palet x Lofi New Year's Eve is sold out!' (Dg2gBTNIxw9)",
+   "by": "qa 2026-12-13",
+   "was": {
+    "status": "normal"
    }
   }
  }
