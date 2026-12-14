@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-13",
+ "_last_review": "2026-12-14",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -1039,6 +1039,30 @@
    "by": "qa 2026-12-13",
    "was": {
     "status": "normal"
+   }
+  },
+  "jazzin-cc2eed93c628": {
+   "category": "music",
+   "why": "Leo Smit Festival (Salon Stories): klassieke kamermuziek, geen jazz",
+   "by": "qa 2026-12-14",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-25a60b993e86": {
+   "category": "music",
+   "why": "Leo Smit Festival (Salon Stories): klassieke kamermuziek, geen jazz",
+   "by": "qa 2026-12-14",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-051a42ddc266": {
+   "category": "music",
+   "why": "Leo Smit Festival (Salon Stories): klassieke kamermuziek, geen jazz",
+   "by": "qa 2026-12-14",
+   "was": {
+    "category": "jazz"
    }
   }
  }
