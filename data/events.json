@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T21:12:22+01:00",
+ "generated": "2026-12-15T21:48:48+01:00",
  "window_days": 42,
- "count": 1118,
+ "count": 1115,
  "events": [
   {
    "id": "eye-1633828",
@@ -370,20 +370,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "zwijger-queer-poetry-night-25",
-   "title": "Unwanted Words Presents: Queer Poetry Night",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-15T18:45:00+01:00",
-   "url": "https://dezwijger.nl/programma/queer-poetry-night-25",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/PDZ08341-768x432-1.jpg",
-   "kind": "event",
-   "subtitle": "Celebrating spoken word, poetry, storytelling, op-eds, drama & music. · Expo",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
    "id": "bitterzoet-9032a086-00b4-45e4-b985-6e9eb2d04515",
    "title": "Jollygood Coffeeshop 1 Year Anniversary",
    "venue": "Bitterzoet",
@@ -407,19 +393,6 @@
    "status": "normal",
    "kind": "event",
    "source": "deappel",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "mezrab-4944",
-   "title": "Samizdat: Stories from the Underground",
-   "venue": "Mezrab",
-   "start": "2026-12-15T19:00:00+01:00",
-   "url": "https://mezrab.nl/events/samizdat-stories-from-the-underground-2-2026-12-15/",
-   "category": "talk",
-   "end": "2026-12-15T21:30:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "mezrab",
    "added": "2026-12-02"
   },
   {
@@ -449,20 +422,6 @@
    "kind": "event",
    "subtitle": "Jazz Lambaux + Groupie",
    "source": "cinetol",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "zwijger-de-sleutel-van-pete",
-   "title": "VPRO Meet Up: De sleutel van Pete",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-15T19:30:00+01:00",
-   "url": "https://dezwijger.nl/programma/de-sleutel-van-pete",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/DSVP-beeld-5.png",
-   "kind": "event",
-   "subtitle": "Hoe slecht je de kloof tussen generaties, culturen en talen met je migrantenouders voordat het te laat is? · IJzaal PDZ",
-   "source": "zwijger",
    "added": "2026-12-02"
   },
   {
@@ -563,20 +522,6 @@
    "kind": "event",
    "subtitle": "We Love Shakespeare Ensemble",
    "source": "amsterdamalternative",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "zwijger-pesta-babi",
-   "title": "Filmvertoning + nagesprek: Pesta Babi",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-15T20:00:00+01:00",
-   "url": "https://dezwijger.nl/programma/pesta-babi",
-   "category": "film",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/Extra-Papoea13-scaled-1.jpg",
-   "kind": "event",
-   "subtitle": "Documentairevertoning van Pesta Babi - Colonialism in our Times. Met nagesprek over de link tussen ontbossing, mega-plantages en mensenrechtenschendingen in West-Papoea. · Grote Zaal PDZ",
-   "source": "zwijger",
    "added": "2026-12-02"
   },
   {
@@ -1357,7 +1302,7 @@
    "start": "2026-12-16T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/winnaar-koningin-elisabethwedstrijd-2025-ml75",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://img.muziekgebouw.nl/gXIXI8Mocifoi8xJDM_dIflRgFDiyoe6NWOFAKrCoTc/c:4000:2263:nowe:0:232/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjMwM19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nikola Meeuwsen",
@@ -2355,7 +2300,7 @@
    "start": "2026-12-18T20:00:00+01:00",
    "url": "https://www.frascatitheater.nl/nl/agenda/midwintercircus-sg7p",
    "category": "theatre",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 20,00",
    "image": "https://img.frascatitheater.nl/ChL05udEkVUwatZXWPSoGKmGv9mTAGZQFSoDf0vjygQ/c:1910:1080/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ2NV9vcmlnLnBuZw",
    "kind": "event",
@@ -9789,7 +9734,7 @@
    "url": "https://carre.nl/voorstelling/rufus-wainwright-metropole-orkest",
    "category": "music",
    "end": "2027-01-09T00:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "subtitle": "Wainwright Does Weill",
    "source": "carre",
@@ -10900,20 +10845,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "richel-13154",
-   "title": "Open BAK",
-   "venue": "Theater De Richel",
-   "start": "2027-01-12T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/open-bak-26/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
-   "source": "richel",
-   "added": "2026-12-02"
-  },
-  {
    "id": "melkweg-27603",
    "title": "Afterhours",
    "venue": "Melkweg",
@@ -11053,6 +10984,19 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425436/270112-LR-VK-DARIA-van-den-bercken-Splendor-Amsterdam-a96a.jpg",
    "kind": "event",
    "source": "splendor",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "richel-13154",
+   "title": "Open BAK",
+   "venue": "Theater De Richel",
+   "start": "2027-01-12T20:15:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/open-bak-26/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
+   "source": "richel",
    "added": "2026-12-02"
   },
   {
