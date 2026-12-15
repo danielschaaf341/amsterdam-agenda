@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:30:35+01:00",
+ "generated": "2026-12-15T20:44:28+01:00",
  "window_days": 42,
  "count": 1119,
  "events": [
@@ -3128,7 +3128,7 @@
    "start": "2026-12-19T14:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43931230-kerstmatinee-sing-along-met-loes-luca",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -10638,7 +10638,7 @@
    "start": "2027-01-10T15:00:00+01:00",
    "url": "https://ita.nl/nl/voorstellingen/wuthering-heights",
    "category": "theatre",
-   "end": "2027-01-10T23:23:00+01:00",
+   "end": "2027-01-10T17:10:00+01:00",
    "status": "normal",
    "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
@@ -11275,7 +11275,7 @@
    "start": "2027-01-13T20:00:00+01:00",
    "url": "https://www.theaterbellevue.nl/agenda/daydreamer-1g25",
    "category": "theatre",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 20,00",
    "image": "https://img.theaterbellevue.nl/MWfVQqm_iAJp5i9mlFOFaaJDWx7yCt_TP2xjbODij2o/c:2388:1350/s:690:390:1/format:png/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMjAyMV9vcmlnLnBuZw",
    "kind": "event",
