@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T20:44:28+01:00",
+ "generated": "2026-12-15T20:58:04+01:00",
  "window_days": 42,
- "count": 1119,
+ "count": 1118,
  "events": [
   {
    "id": "eye-1633828",
@@ -593,21 +593,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "splendor-111713774",
-   "title": "Traces",
-   "venue": "Splendor",
-   "start": "2026-12-15T20:00:00+01:00",
-   "url": "https://splendor.stager.co/shop/default/events/111713774",
-   "category": "music",
-   "end": "2026-12-15T21:00:00+01:00",
-   "status": "normal",
-   "price": "€ 10,00–€ 15,00",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1457345/261215-Rabbit-enHaas-SKPhotography-SA-705a.png",
-   "kind": "event",
-   "source": "splendor",
-   "added": "2026-12-02"
-  },
-  {
    "id": "kleinekomedie-3440-202612152015",
    "title": "David van Rosmalen",
    "venue": "De Kleine Komedie",
@@ -615,6 +600,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 24,00",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -10914,6 +10900,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "richel-13154",
+   "title": "Open BAK",
+   "venue": "Theater De Richel",
+   "start": "2027-01-12T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/open-bak-26/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
+   "source": "richel",
+   "added": "2026-12-02"
+  },
+  {
    "id": "melkweg-27603",
    "title": "Afterhours",
    "venue": "Melkweg",
@@ -11054,19 +11054,6 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1425436/270112-LR-VK-DARIA-van-den-bercken-Splendor-Amsterdam-a96a.jpg",
    "kind": "event",
    "source": "splendor",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "richel-13154",
-   "title": "Open BAK",
-   "venue": "Theater De Richel",
-   "start": "2027-01-12T20:15:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/open-bak-26/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
-   "source": "richel",
    "added": "2026-12-02"
   },
   {
