@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T13:08:29+01:00",
+ "generated": "2026-12-15T17:59:52+01:00",
  "window_days": 42,
- "count": 1096,
+ "count": 1121,
  "events": [
   {
    "id": "eye-1633828",
@@ -457,7 +457,7 @@
    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714321",
    "category": "jazz",
    "end": "2026-12-15T23:30:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 14,75",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457892/jazz-web-29d5.jpg",
    "kind": "event",
@@ -643,6 +643,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
    "status": "sold_out",
+   "price": "€ 11,25–€ 26,00",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -973,19 +974,6 @@
    "subtitle": "National Theatre Live · Parisienzaal",
    "source": "filmhallen",
    "added": "2026-12-13"
-  },
-  {
-   "id": "mkz-0dfccbe215e4",
-   "title": "Early Wednesday @ MKZ",
-   "venue": "MKZ",
-   "start": "2026-12-16T17:00:00+01:00",
-   "url": "https://radar.squat.net/en/event/amsterdam/mkz/2026-12-16/early-wednesday-mkz",
-   "category": "food",
-   "status": "normal",
-   "kind": "weekly",
-   "subtitle": "Elke wo 17:00",
-   "source": "mkz",
-   "added": "2026-12-12"
   },
   {
    "id": "hartwigproxy-8757278cc2ab",
@@ -1610,6 +1598,20 @@
    "added": "2026-12-06"
   },
   {
+   "id": "mkz-21ba7c2bde45",
+   "title": "MKZ Eetcafé",
+   "venue": "MKZ",
+   "start": "2026-12-17T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/node/596294",
+   "category": "food",
+   "status": "cancelled",
+   "price": "€5",
+   "kind": "weekly",
+   "subtitle": "Elke do, vr, za 19:00",
+   "source": "mkz",
+   "added": "2026-12-15"
+  },
+  {
    "id": "melkweg-28501",
    "title": "Manchester by the Sea (2016)",
    "venue": "Melkweg",
@@ -1668,11 +1670,11 @@
   },
   {
    "id": "paradiso-2914450",
-   "title": "The Klittens: Klitfest + Eggnostic Shellshock, Modern Figure",
+   "title": "The Klittens: Klitfest + Eggnostic Shellshock, Modern Figure, DJ Steve",
    "venue": "Paradiso",
    "start": "2026-12-17T19:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/the-klittens-klitfest/2914450",
-   "category": "music",
+   "category": "club",
    "status": "normal",
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/3-The-Klittens-by-Jade-Sastropawiro-1793109499.jpg",
    "kind": "event",
@@ -2508,7 +2510,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43714216-christmas-classics-at-the-movies",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -3331,19 +3333,6 @@
    "added": "2026-12-13"
   },
   {
-   "id": "amsterdamalternative-23555",
-   "title": "Small Miracle #7: (NA)TAFEL",
-   "venue": "Plein Theater",
-   "start": "2026-12-19T17:00:00+01:00",
-   "url": "https://amsterdamalternative.nl/agenda/23555",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "The Plein Theater Crew (more detailes tba)",
-   "source": "amsterdamalternative",
-   "added": "2026-12-02"
-  },
-  {
    "id": "instagram-17919075039560822",
    "title": "Josh Thomas (extra show)",
    "venue": "Boom Chicago",
@@ -3367,6 +3356,19 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "amsterdamalternative-23555",
+   "title": "Small Miracle #7: (NA)TAFEL",
+   "venue": "Plein Theater",
+   "start": "2026-12-19T17:30:00+01:00",
+   "url": "https://amsterdamalternative.nl/agenda/23555",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "The Plein Theater Crew (more detailes tba)",
+   "source": "amsterdamalternative",
+   "added": "2026-12-02"
   },
   {
    "id": "comedycafe-10003393-1797703200-1797710400",
@@ -4382,7 +4384,7 @@
   },
   {
    "id": "paradiso-2853017",
-   "title": "Bente - middagshow",
+   "title": "Bente - middagshow + Mystery support",
    "venue": "Paradiso",
    "start": "2026-12-20T15:00:00+01:00",
    "url": "https://www.paradiso.nl/programma/bente-middagshow/2853017",
@@ -4745,7 +4747,7 @@
   },
   {
    "id": "paradiso-2853012",
-   "title": "Bente - avondshow",
+   "title": "Bente - avondshow + Mystery support",
    "venue": "Paradiso",
    "start": "2026-12-20T19:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/bente-avondshow/2853012",
@@ -4805,7 +4807,7 @@
    "start": "2026-12-20T20:00:00+01:00",
    "url": "https://www.frascatitheater.nl/nl/agenda/midwintercircus-sg7p",
    "category": "theatre",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 20,00",
    "image": "https://img.frascatitheater.nl/ChL05udEkVUwatZXWPSoGKmGv9mTAGZQFSoDf0vjygQ/c:1910:1080/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ2NV9vcmlnLnBuZw",
    "kind": "event",
@@ -5059,6 +5061,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "amsterdamalternative-23816",
+   "title": "Benefit for Barroso",
+   "venue": "Nieuwland",
+   "start": "2026-12-21T18:00:00+01:00",
+   "url": "https://amsterdamalternative.nl/agenda/23816",
+   "category": "talk",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "amsterdamalternative",
+   "added": "2026-12-15"
+  },
+  {
    "id": "recurring-318833ace260",
    "title": "Restaurant Zaal 100: vegetarisch 3-gangenmenu",
    "venue": "Zaal 100",
@@ -5289,7 +5305,7 @@
    "start": "2026-12-22T09:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800943-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -5331,7 +5347,7 @@
    "start": "2026-12-22T11:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800944-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -5398,7 +5414,7 @@
    "start": "2026-12-22T15:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800946-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -6230,7 +6246,7 @@
    "start": "2026-12-25T14:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45896692-concertgebouworkest-kerstmatinee-met-klaus-makela",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -6423,7 +6439,7 @@
    "url": "https://splendor.stager.co/shop/default/events/111716347",
    "category": "music",
    "end": "2026-12-26T15:15:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "price": "€ 10,00–€ 20,00",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1459918/261226-kerstconcert-953e.JPG",
    "kind": "event",
@@ -6638,7 +6654,7 @@
    "category": "club",
    "end": "2026-12-27T07:00:00+01:00",
    "status": "normal",
-   "price": "€ 16,50–€ 21,50",
+   "price": "€ 16,50–€ 25,00",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1451274/RADION-Invites-Vulged-Final-be99.png",
    "kind": "event",
    "source": "radion",
@@ -7651,7 +7667,7 @@
    "start": "2026-12-30T16:00:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-161l",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/TgbfC4I2RcichR_y15pmyKla1YDgOfSMF66iSpu7Cww/c:1386:783:nowe:0:24/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjU1Nl9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -7747,7 +7763,7 @@
    "start": "2026-12-30T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-165d",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/UAb1jkarMzpTWid6fizEMwTTK5xhKJk-ztCu_BVe4Xs/c:1386:783:nowe:0:60/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTI5OV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -7916,7 +7932,7 @@
    "start": "2026-12-31T16:00:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-nwxm",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/-0ujacTGWtzfLotEou6Bgxds6mLYFkB3f3KZCUZ_eFM/c:1386:783:nowe:0:52/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTMwMV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -8371,6 +8387,48 @@
    "added": "2026-12-15"
   },
   {
+   "id": "mozaiek-12191",
+   "title": "Boekenwurmen van Mozaïek (alle leeftijden)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T12:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/943318242941",
+   "category": "theatre",
+   "end": "2027-01-02T13:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Mozaïek Kids Winterfestival · Studio 1",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mozaiek-12192",
+   "title": "Dansworkshop met een twist (4+)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T12:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/250077778588",
+   "category": "theatre",
+   "end": "2027-01-02T13:20:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Mozaïek Kids Winterfestival · Studio 2",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mozaiek-12193",
+   "title": "Winterworkshop 'Een tafel vol verhalen’ (4+)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T13:00:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/652344536597",
+   "category": "theatre",
+   "end": "2027-01-02T15:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Khetam en Halima · Foyer",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
    "id": "mozaiek-11939",
    "title": "Licht (2+)",
    "venue": "Podium Mozaïek",
@@ -8396,6 +8454,20 @@
    "subtitle": "Theater De Krakeling",
    "source": "westergas",
    "added": "2026-12-02"
+  },
+  {
+   "id": "mozaiek-12194",
+   "title": "Dansworkshop met een twist (4+)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T15:00:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/430726449017",
+   "category": "theatre",
+   "end": "2027-01-02T16:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Mozaïek Kids Winterfestival · Studio 2",
+   "source": "mozaiek",
+   "added": "2026-12-15"
   },
   {
    "id": "ita-1078",
@@ -8440,13 +8512,27 @@
    "added": "2026-12-06"
   },
   {
+   "id": "mozaiek-12195",
+   "title": "Silent Disco (alle leeftijden)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T15:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/557667286445",
+   "category": "club",
+   "end": "2027-01-02T16:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Mozaïek Kids Winterfestival · Studio 1",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
    "id": "muziekgebouw-15957-202701021600",
    "title": "Maar wat er ook gebeurt er klinkt muziek",
    "venue": "Muziekgebouw aan 't IJ",
    "start": "2027-01-02T16:00:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-qvqj",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/VVb_M5_AUbWmEwI5tuGv_7bl8Ub2mXporVDlzzTVuEI/c:1386:783:nowe:0:38/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjU1NF9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -8481,6 +8567,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "mkz-b684abfc540b",
+   "title": "MKZ Eetcafé - Chaos Kitchen for Gaza soup kitchen",
+   "venue": "MKZ",
+   "start": "2027-01-02T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/node/596302",
+   "category": "food",
+   "status": "normal",
+   "price": "€5",
+   "kind": "weekly",
+   "subtitle": "Elke do, vr, za 19:00",
+   "source": "mkz",
+   "added": "2026-12-15"
+  },
+  {
    "id": "jazzin-f5f9f8cefc7e",
    "title": "Theo Naishtat",
    "venue": "Pompstation",
@@ -8511,7 +8611,7 @@
    "start": "2027-01-02T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-5pmm",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/vKdEJsVPbbBhfqNkaUJ00ow0BpgnLrymA4jMvlKUAC8/c:1386:783:nowe:0:58/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTMwM19vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -8569,7 +8669,7 @@
    "status": "normal",
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/Studentendisco-banner-LR.jpg",
    "kind": "event",
-   "subtitle": "De hele nacht dansen voor een prikkie",
+   "subtitle": "De hele nacht dansen op de beste hits van toen en nu",
    "source": "paradiso",
    "added": "2026-12-02"
   },
@@ -8642,6 +8742,62 @@
    "added": "2026-12-02"
   },
   {
+   "id": "mozaiek-12196",
+   "title": "Sprookjesland dans en voorstelling (6-9 jaar)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-03T12:00:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/551909248528",
+   "category": "theatre",
+   "end": "2027-01-03T15:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Amsterdamse Jeugd Theaterschool (AJTS) · Studio 1",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mozaiek-12197",
+   "title": "Boekenwurmen van Mozaïek (alle leeftijden)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-03T12:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/334516185675",
+   "category": "theatre",
+   "end": "2027-01-03T13:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Mozaïek Kids Winterfestival · Studio 2",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mozaiek-12198",
+   "title": "Winterworkshop 'Een tafel vol verhalen’ (4+)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-03T12:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/306393275851",
+   "category": "theatre",
+   "end": "2027-01-03T15:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Khetam en Halima · Foyer",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mozaiek-12199",
+   "title": "Spring in de film (greenscreen workshop) (6+)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-03T13:00:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/655428320665",
+   "category": "film",
+   "end": "2027-01-03T16:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Cinekid · Studio 2",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
    "id": "muziekgebouw-15715-202701031330",
    "title": "FEST (6+)",
    "venue": "Muziekgebouw aan 't IJ",
@@ -8681,6 +8837,20 @@
    "subtitle": "Theater De Krakeling",
    "source": "westergas",
    "added": "2026-12-02"
+  },
+  {
+   "id": "mozaiek-12200",
+   "title": "Silent Disco (alle leeftijden)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-03T15:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/472779276437",
+   "category": "club",
+   "end": "2027-01-03T16:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Mozaïek Kids Winterfestival · Studio 1",
+   "source": "mozaiek",
+   "added": "2026-12-15"
   },
   {
    "id": "bellevue-5986-202701031600",
@@ -8971,7 +9141,7 @@
    "start": "2027-01-05T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45939256-master-of-film-music-ennio-morricone",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -9211,7 +9381,7 @@
    "start": "2027-01-06T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45939255-master-of-film-music-ennio-morricone",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -9883,6 +10053,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "garagenoord-815b854c-82ef-4cb7-9c3f-9a54a93a3ac5",
+   "title": "UNOBSTRUCTED: [PLAYGROUND] w/",
+   "venue": "Garage Noord",
+   "start": "2027-01-08T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/unobstructed-playground-w",
+   "category": "club",
+   "end": "2027-01-09T06:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
+  },
+  {
    "id": "bitterzoet-c0c69076-0324-4009-8323-ff5a0fd6164a",
    "title": "Daniel Kolf Bday Bash",
    "venue": "Bitterzoet",
@@ -10288,6 +10471,19 @@
    "added": "2026-12-13"
   },
   {
+   "id": "garagenoord-fdc5914b-7a8b-4fb8-af4f-c45c0894fe98",
+   "title": "Parrish Smith, CyberFairy777, Diora",
+   "venue": "Garage Noord",
+   "start": "2027-01-09T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/parrish-smith-cyberfairy777-diora",
+   "category": "club",
+   "end": "2027-01-10T06:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
+  },
+  {
    "id": "melkweg-28843",
    "title": "Homohop",
    "venue": "Melkweg",
@@ -10446,7 +10642,7 @@
    "start": "2027-01-10T14:45:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45939254-master-of-film-music-ennio-morricone",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -10682,6 +10878,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "mkz-7da650c3cb09",
+   "title": "MKZ Studycafé",
+   "venue": "MKZ",
+   "start": "2027-01-11T10:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/mkz/2027-01-11/mkz-studycafe-0",
+   "category": "other",
+   "status": "normal",
+   "price": "op donatie",
+   "kind": "weekly",
+   "free": true,
+   "subtitle": "Elke ma 10:00",
+   "source": "mkz",
+   "added": "2026-12-15"
+  },
+  {
    "id": "jazzin-afea116362b3",
    "title": "SOLO GEORGE DUMITRIU /altviool + DUO VAN BERGEN",
    "venue": "Huis de Pinto",
@@ -10768,6 +10979,7 @@
    "category": "theatre",
    "end": "2027-01-23T19:30:00+01:00",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/UqugqjSxBvBkbnc9ThoT7crf5EkIyrqIzll3k3a4Wpw/c:2037:1151:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTMzOF9vcmlnLmpwZw",
    "kind": "series",
    "subtitle": "Maatschappij Discordia · première",
@@ -10853,6 +11065,7 @@
    "category": "theatre",
    "end": "2027-01-16T20:15:00+01:00",
    "status": "sold_out",
+   "price": "€ 27,00",
    "image": "https://img.dekleinekomedie.nl/R0p3Cyv0euKXjMQhyasFEno3_gaU2AnmMZfA3zEm7XU/c:2362:1335:nowe:0:1044/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNjk5N19vcmlnLmpwZw",
    "kind": "series",
    "subtitle": "Micha Wertheim voor iedereen - reprise",
@@ -10896,7 +11109,7 @@
    "category": "theatre",
    "status": "normal",
    "price": "€ 15,00–€ 22,00",
-   "image": "https://img.frascatitheater.nl/rIVl1nVWVXsCmkLX4UTgQ41Pg6en9z4SvB3IfjThNbA/c:7926:4480/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNDgxMF9vcmlnLmpwZw",
+   "image": "https://img.frascatitheater.nl/j-0iQEQdOU1xmZqYOVv-Bb4biTLkQwjkNHVuQ53WVj8/c:5464:3088:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTYwOF9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Veenfabriek · try-out",
    "source": "frascati",
@@ -10925,7 +11138,7 @@
    "category": "theatre",
    "status": "normal",
    "price": "€ 21,00",
-   "image": "https://img.theaterbellevue.nl/maj4DTrOCkiK1a_RoJWSm3Jdg2xyZ34JhlRGQn8n_ic/c:3119:1763:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMTkxOV9vcmlnLmpwZw",
+   "image": "https://img.theaterbellevue.nl/gMDOnee0YPzYErJTuylHfg_L0QPzOS63cgpgetJ0d6Y/c:1965:1111/s:690:390:1/format:png/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMjM1NF9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Kaya Korabiowska-Dean/Roman Derwig · première",
    "source": "bellevue",
@@ -11140,7 +11353,7 @@
    "category": "theatre",
    "status": "normal",
    "price": "€ 15,00–€ 22,00",
-   "image": "https://img.frascatitheater.nl/rIVl1nVWVXsCmkLX4UTgQ41Pg6en9z4SvB3IfjThNbA/c:7926:4480/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNDgxMF9vcmlnLmpwZw",
+   "image": "https://img.frascatitheater.nl/j-0iQEQdOU1xmZqYOVv-Bb4biTLkQwjkNHVuQ53WVj8/c:5464:3088:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTYwOF9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Veenfabriek · try-out",
    "source": "frascati",
@@ -11169,7 +11382,7 @@
    "category": "theatre",
    "status": "normal",
    "price": "€ 21,00",
-   "image": "https://img.theaterbellevue.nl/maj4DTrOCkiK1a_RoJWSm3Jdg2xyZ34JhlRGQn8n_ic/c:3119:1763:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMTkxOV9vcmlnLmpwZw",
+   "image": "https://img.theaterbellevue.nl/gMDOnee0YPzYErJTuylHfg_L0QPzOS63cgpgetJ0d6Y/c:1965:1111/s:690:390:1/format:png/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMjM1NF9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Kaya Korabiowska-Dean/Roman Derwig · première",
    "source": "bellevue",
@@ -11414,7 +11627,7 @@
    "category": "theatre",
    "status": "normal",
    "price": "€ 15,00–€ 22,00",
-   "image": "https://img.frascatitheater.nl/rIVl1nVWVXsCmkLX4UTgQ41Pg6en9z4SvB3IfjThNbA/c:7926:4480/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNDgxMF9vcmlnLmpwZw",
+   "image": "https://img.frascatitheater.nl/j-0iQEQdOU1xmZqYOVv-Bb4biTLkQwjkNHVuQ53WVj8/c:5464:3088:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTYwOF9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Veenfabriek · try-out",
    "source": "frascati",
@@ -11868,6 +12081,19 @@
    "added": "2026-12-05"
   },
   {
+   "id": "garagenoord-a69a4cc6-73bf-4095-8f1f-84cfa37a0436",
+   "title": "Sub Basics, nthng, Lara Renner",
+   "venue": "Garage Noord",
+   "start": "2027-01-15T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/sub-basics-sub-basics-lara-renner",
+   "category": "club",
+   "end": "2027-01-16T06:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
+  },
+  {
    "id": "skatecafe-a8dc3c65-9d3b-4e59-9fd5-c14f48931eab",
    "title": "MOODY MEHRAN | ALL NIGHT",
    "venue": "Skatecafé",
@@ -11978,6 +12204,19 @@
    "subtitle": "Janny van der Heijden",
    "source": "kleinekomedie",
    "added": "2026-12-06"
+  },
+  {
+   "id": "mediamatic-f270e95c092c",
+   "title": "Kinky Masterclass 24: Knife & Feather Play",
+   "venue": "Mediamatic",
+   "start": "2027-01-16T15:00:00+01:00",
+   "url": "https://www.mediamatic.net/en/page/394011/kinky-masterclass-24-knife-feather-play",
+   "category": "other",
+   "end": "2027-01-16T16:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "mediamatic",
+   "added": "2026-12-15"
   },
   {
    "id": "w139-44070-1800115200-1800118800",
@@ -12335,6 +12574,19 @@
    "added": "2026-12-06"
   },
   {
+   "id": "garagenoord-750876bd-5c8b-4234-a307-7e3f66890e59",
+   "title": "DJ Marcelle (All Night) + Rozaly (All Night Bar40)",
+   "venue": "Garage Noord",
+   "start": "2027-01-16T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/dj-marcelle-all-night-rozaly-all-night-bar40",
+   "category": "club",
+   "end": "2027-01-17T07:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
+  },
+  {
    "id": "lofi-3555957abe88",
    "title": "CARISTA [all night long]",
    "venue": "Lofi",
@@ -12376,6 +12628,20 @@
    "kind": "event",
    "source": "radion",
    "added": "2026-12-06"
+  },
+  {
+   "id": "paradiso-2962528",
+   "title": "DAY 16",
+   "venue": "Parallel",
+   "start": "2027-01-16T23:59:00+01:00",
+   "url": "https://www.paradiso.nl/programma/day16/2962528",
+   "category": "club",
+   "status": "normal",
+   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/2964473/flyer-day-16-Presentatie.jpg.jpg",
+   "kind": "event",
+   "subtitle": "Clubnacht met hip-hop, r&b, dancehall, Afro en meer",
+   "source": "paradiso",
+   "added": "2026-12-15"
   },
   {
    "id": "nieuweanita-9839",
@@ -12517,6 +12783,21 @@
    "added": "2026-12-07"
   },
   {
+   "id": "bijlmerparktheater-1850-202701171500",
+   "title": "Talk Get Naked",
+   "venue": "Bijlmer Parktheater",
+   "start": "2027-01-17T15:00:00+01:00",
+   "url": "https://www.bijlmerparktheater.nl/agenda/talk-get-naked-f18b",
+   "category": "talk",
+   "status": "normal",
+   "price": "€ 14,50–€ 17,00",
+   "image": "https://img.bijlmerparktheater.nl/9-Y-cMbQwuKpdzZvKvGvhVhrPj7lbXOAT_OnvpxWg5o/c:2038:1152/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTg2Ml9vcmlnLmpwZw",
+   "kind": "event",
+   "subtitle": "Marjorie De Cunha · 4e editie | Thema: OVERRVRACHT",
+   "source": "bijlmerparktheater",
+   "added": "2026-12-15"
+  },
+  {
    "id": "kleinekomedie-3455-202701171500",
    "title": "Club Classique & Abdelkader Benali",
    "venue": "De Kleine Komedie",
@@ -12542,6 +12823,18 @@
    "kind": "event",
    "source": "framerframed",
    "added": "2026-12-12"
+  },
+  {
+   "id": "framerframed-b513c1000eb8",
+   "title": "Guided Tour: Life After Love – In Search of the Militant Image",
+   "venue": "Framer Framed",
+   "start": "2027-01-17T15:00:00+01:00",
+   "url": "https://framerframed.nl/projecten/guided-tour-life-after-love-in-search-of-the-militant-image/",
+   "category": "talk",
+   "status": "normal",
+   "kind": "event",
+   "source": "framerframed",
+   "added": "2026-12-15"
   },
   {
    "id": "jazzin-eedb824ffb45",
@@ -12624,6 +12917,18 @@
    "kind": "event",
    "source": "debalie",
    "added": "2026-12-07"
+  },
+  {
+   "id": "framerframed-a7483bc36b49",
+   "title": "Life After Love: performance door Bahar Noorizadeh",
+   "venue": "Framer Framed",
+   "start": "2027-01-17T16:00:00+01:00",
+   "url": "https://framerframed.nl/projecten/life-after-love-performance-door-bahar-noorizadeh/",
+   "category": "talk",
+   "status": "normal",
+   "kind": "event",
+   "source": "framerframed",
+   "added": "2026-12-15"
   },
   {
    "id": "amsterdamalternative-23786",
@@ -14220,6 +14525,19 @@
    "added": "2026-12-12"
   },
   {
+   "id": "garagenoord-48693bdb-a7f8-42b2-9152-55466eb7b477",
+   "title": "333 - 3 YEARS",
+   "venue": "Garage Noord",
+   "start": "2027-01-22T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/333-3-years",
+   "category": "club",
+   "end": "2027-01-23T06:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
+  },
+  {
    "id": "lofi-a601336e0c99",
    "title": "Anfisa Letyago [all night long]",
    "venue": "Lofi",
@@ -14501,6 +14819,20 @@
    "added": "2026-12-13"
   },
   {
+   "id": "paradiso-2962998",
+   "title": "Super-Sonic Series",
+   "venue": "Skatecafe",
+   "start": "2027-01-23T20:00:00+01:00",
+   "url": "https://www.paradiso.nl/programma/super-sonic-series/2962998",
+   "category": "music",
+   "status": "normal",
+   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/website-ssj-series-1797344243.jpg",
+   "kind": "event",
+   "subtitle": "Albumrelease in Skatecafe",
+   "source": "paradiso",
+   "added": "2026-12-15"
+  },
+  {
    "id": "ita-1243",
    "title": "Siddhartha",
    "venue": "Stadsschouwburg (ITA)",
@@ -14639,6 +14971,19 @@
    "subtitle": "Retro Cassetta · Muziek",
    "source": "ita",
    "added": "2026-12-13"
+  },
+  {
+   "id": "garagenoord-3dec7aeb-faa1-49ad-a651-7bf04878aab0",
+   "title": "Sabla, Timnah, Nelly",
+   "venue": "Garage Noord",
+   "start": "2027-01-23T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/sabla-timnah-nelly",
+   "category": "club",
+   "end": "2027-01-24T06:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
   },
   {
    "id": "lofi-9c5fe1535242",
