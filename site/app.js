@@ -50,7 +50,8 @@ const DAY_ABBR_EN = { ma: "Mon", di: "Tue", wo: "Wed", do: "Thu", vr: "Fri", za:
 function localText(s) {
   if (!EN || !s) return s;
   return s.replace(/^Elke ([a-z, –-]+?)(?=\s+\d|\s*·|$)/, (_, d) => "Every " + d.replace(/\b(ma|di|wo|do|vr|za|zo)\b/g, (x) => DAY_ABBR_EN[x]))
-    .replace(/^gratis$/i, "free").replace(/\(gratis\/donatie\)/, "(free/donation)").replace(/^donatie$/i, "donation");
+    .replace(/^gratis$/i, "free").replace(/\(gratis\/donatie\)/, "(free/donation)").replace(/^donatie$/i, "donation")
+    .replace(/^gratis \(donatie\)$/i, "free (donation)").replace(/^vanaf /i, "from ");
 }
 
 const CATS = { film: "Film", music: tr("Muziek"), club: "Club", talk: "Talk", theatre: tr("Theater"), jazz: "Jazz", food: tr("Eten"), other: tr("Overig") };

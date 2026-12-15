@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-14",
+ "_last_review": "2026-12-15",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -1063,6 +1063,62 @@
    "by": "qa 2026-12-14",
    "was": {
     "category": "jazz"
+   }
+  },
+  "amsterdamalternative-23767": {
+   "category": "music",
+   "why": "harpconcert (Dafne Paris)",
+   "by": "qa 2026-12-15",
+   "was": {
+    "category": "other"
+   }
+  },
+  "jazzin-afea116362b3": {
+   "category": "music",
+   "why": "altviool-recital (klassiek/hedendaags), geen jazz",
+   "by": "qa 2026-12-15",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-9585dc70ba09": {
+   "category": "music",
+   "why": "pop-up koor (zingen), geen jazz",
+   "by": "qa 2026-12-15",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "jazzin-7da46048204e": {
+   "category": "music",
+   "why": "ensemble speelt filmmuziek Princess Mononoke, geen jazz",
+   "by": "qa 2026-12-15",
+   "was": {
+    "category": "jazz"
+   }
+  },
+  "nieuweanita-9846": {
+   "category": "other",
+   "why": "live-tekenavond (Pencil Parlour), geen concert",
+   "by": "qa 2026-12-15",
+   "was": {
+    "category": "music"
+   }
+  },
+  "westergas-92e3817134a2": {
+   "category": "other",
+   "why": "vechtsportgala (Levels Fight League) in de Gashouder, geen concert",
+   "by": "qa 2026-12-15",
+   "was": {
+    "category": "music"
+   }
+  },
+  "jazzin-2b305fda0534": {
+   "hide": true,
+   "why": "titel 'T.B.A.', loopt als 'series' de hele maand januari – geen informatie",
+   "by": "qa 2026-12-15",
+   "was": {
+    "hide": false
    }
   }
  }

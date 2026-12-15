@@ -37,10 +37,19 @@ def fetch(client, today: date) -> list[dict]:
 
 def _price(price: str) -> str | None:
     """'0' / 'Free' / 'gratis' → 'gratis'; '8' → '€ 8'; '5-10' → '€ 5–€ 10'; other text as is."""
-    if not price:
-        return None
+    price = (price or "").strip()
+    if not price or price in ("-", "–") or re.fullmatch(r"(?i)no tickets( available)?|n\.?v\.?t\.?", price):
+        return None   # placeholders, not a price
     if price in ("0", "0.00") or price.lower() in ("free", "gratis", "free entry"):
         return "gratis"
+    if re.fullmatch(r"(?i)(free|gratis)\s*[/|,]?\s*(on |op )?donations?( welcome| based)?", price):
+        return "gratis (donatie)"
+    m = re.fullmatch(r"(\d+(?:[.,]\d+)?),?-?\s*\(vanaf\)", price)                # '10,- (vanaf)'
+    if m:
+        return f"vanaf € {m[1]}"
+    m = re.fullmatch(r"(\d+)\s*[-–]\s*(\d+)\s+(pay[- ]as[- ]you[- ]can|pay what you can)", price, re.I)
+    if m:                                                                          # '8-25 pay-as-you-can'
+        return f"€ {m[1]}–€ {m[2]} (pay what you can)"
     if re.fullmatch(r"\d+(?:[.,]\d+)?", price):
         return f"€ {price}"
     m = re.fullmatch(r"(\d+(?:[.,]\d+)?)\s*[-–]\s*(\d+(?:[.,]\d+)?)", price)   # '5-10'

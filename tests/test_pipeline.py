@@ -226,6 +226,10 @@ def test_ot301_free_price_text_and_jazzin_dance_classes():
     assert ot301._price("12.50") == "€ 12.50"
     assert ot301._price("5-10") == "€ 5–€ 10"
     assert ot301._price("pay what you can") == "pay what you can"
+    assert ot301._price("-") is None and ot301._price("No tickets available") is None
+    assert ot301._price("free/ donation") == ot301._price("free | donations welcome") == "gratis (donatie)"
+    assert ot301._price("10,- (vanaf)") == "vanaf € 10" and ot301._price("12,50 (vanaf)") == "vanaf € 12,50"
+    assert ot301._price("8-25 pay-as-you-can") == "€ 8–€ 25 (pay what you can)"
     assert jazzin._category("Kick-Off Weekly Classes Jan-March") == "other"
     assert jazzin._category("Christmas Special! Lindy Hop Crash Course") == "other"
     assert jazzin._category("Restaurant: Yayang") == "food"
