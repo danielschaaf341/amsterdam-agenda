@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T04:43:50+01:00",
+ "generated": "2026-12-15T13:08:29+01:00",
  "window_days": 42,
- "count": 1074,
+ "count": 1096,
  "events": [
   {
    "id": "eye-1633828",
@@ -149,6 +149,21 @@
    "subtitle": "Films, Talks & Events · De films van Charles Burnett",
    "source": "eye",
    "added": "2026-12-02"
+  },
+  {
+   "id": "hartwigproxy-tradition-tv-2026",
+   "title": "Tradition TV",
+   "venue": "Hartwig Proxy",
+   "start": "2026-12-02T00:00:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/tradition-tv-2026",
+   "category": "other",
+   "end": "2026-12-24T23:59:00+01:00",
+   "status": "normal",
+   "kind": "series",
+   "all_day": true,
+   "subtitle": "Video room",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
   },
   {
    "id": "instagram-18129569770682139",
@@ -628,7 +643,6 @@
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
    "status": "sold_out",
-   "price": "€ 11,25–€ 21,00",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -974,6 +988,21 @@
    "added": "2026-12-12"
   },
   {
+   "id": "hartwigproxy-8757278cc2ab",
+   "title": "Boardgames & Bitterballen",
+   "venue": "Hartwig Proxy",
+   "start": "2026-12-16T17:30:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/boardgames-bitterballen",
+   "category": "other",
+   "end": "2026-12-16T21:00:00+01:00",
+   "status": "normal",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/boardgames-bitterballen/0f107f5ae9-1792583346/an-evening-at-hartwig-proxy-proxy-family-table-photo-lucciana-bolivar-1200x.jpg",
+   "kind": "event",
+   "subtitle": "Boardgames",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
+  },
+  {
    "id": "nieuweanita-9808",
    "title": "VOL: AFK Speeddates",
    "venue": "De Nieuwe Anita",
@@ -1306,20 +1335,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "zwijger-in-de-ban-van-het-algoritme",
-   "title": "HUMAN x PdZ: In de ban van het algoritme",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://dezwijger.nl/programma/in-de-ban-van-het-algoritme",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/1.-Hoofdstill-scaled-e1795436104600.jpeg",
-   "kind": "event",
-   "subtitle": "Wie beschermt kwetsbare jongeren tegen sociale media? · Studio PDZ",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
    "id": "zwijger-wat-houdt-ons-tegen",
    "title": "HUMAN x PdZ: Wat houdt ons tegen?",
    "venue": "Pakhuis de Zwijger",
@@ -1357,7 +1372,7 @@
    "category": "theatre",
    "end": "2026-12-16T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -1800,7 +1815,7 @@
    "category": "theatre",
    "end": "2026-12-17T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -2297,7 +2312,7 @@
   },
   {
    "id": "paradiso-2902993",
-   "title": "MICH",
+   "title": "MICH + Gespuys",
    "venue": "Paradiso",
    "start": "2026-12-18T19:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/mich/2902993",
@@ -2311,7 +2326,7 @@
   },
   {
    "id": "skatecafe-d86dcdf5-6e85-404d-9781-363c4636a8b2",
-   "title": "EXHIBITION: “PLAYGROUND” BY LAURA VAN DER SPEK",
+   "title": "10 JAAR SKATE | EXHIBITION: “PLAYGROUND” BY LAURA VAN DER SPEK",
    "venue": "Skatecafé",
    "start": "2026-12-18T19:30:00+01:00",
    "url": "https://skatecafe.weticket.io/exhibition-playground-by-laura-van-der-spek",
@@ -2440,7 +2455,7 @@
    "category": "theatre",
    "end": "2026-12-18T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -2517,7 +2532,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/magnificat-163z",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://img.muziekgebouw.nl/gb8FOIrq5Nf7G9fGrC6POh5LguREJIVhgvDHu7hKPIQ/c:8069:4560:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDI5Nl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nederlandse Bachvereniging",
@@ -2628,7 +2643,7 @@
    "status": "normal",
    "image": "https://a.storyblok.com/f/287632/2300x1480/c9636f6338/sledgelier.jpg",
    "kind": "event",
-   "subtitle": "Soul · Grote Zaal",
+   "subtitle": "Soul · Kleine Zaal",
    "source": "qfactory",
    "added": "2026-12-02"
   },
@@ -2882,6 +2897,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "kriterion-32e009932089",
+   "title": "Donnie Darko (late night)",
+   "venue": "Kriterion",
+   "start": "2026-12-18T23:35:00+01:00",
+   "url": "https://www.filmvandaag.nl/film/2707-donnie-darko",
+   "category": "film",
+   "end": "2026-12-19T01:43:00+01:00",
+   "status": "normal",
+   "image": "https://static.filmvandaag.nl/covers/2000/2707.jpg?v=2&width=1200&aspect_ratio=1%3A0.525",
+   "kind": "event",
+   "subtitle": "Nadat Donnie op onverklaarbare wijze aan de dood ontsnapt wanneer een vliegtuigmotor zijn slaapkamer verplettert, raakt hij steeds verder ve",
+   "source": "kriterion",
+   "added": "2026-12-15"
+  },
+  {
    "id": "nachbar-111694552",
    "title": "Fabio Santos B2B Mance ALL NIGHT LONG",
    "venue": "Nachbar",
@@ -3127,7 +3157,7 @@
    "start": "2026-12-19T14:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43931230-kerstmatinee-sing-along-met-loes-luca",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -3220,6 +3250,20 @@
    "free": true,
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "hartwigproxy-17f5944dd212",
+   "title": "Proxy Plays 3",
+   "venue": "Hartwig Proxy",
+   "start": "2026-12-19T15:30:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/proxy-plays-3",
+   "category": "talk",
+   "status": "normal",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/proxy-plays-3/6d8b4868df-1795595188/inugami-1200x.png",
+   "kind": "event",
+   "subtitle": "Inugami (Shūji Terayama) · Reading/Performance",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
   },
   {
    "id": "jazzin-a27ce252be41",
@@ -3336,6 +3380,21 @@
    "kind": "event",
    "source": "comedycafe",
    "added": "2026-12-02"
+  },
+  {
+   "id": "hartwigproxy-147a941153aa",
+   "title": "Stamppot supper & group singing",
+   "venue": "Hartwig Proxy",
+   "start": "2026-12-19T18:00:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/stamppot-supper-group-singing",
+   "category": "food",
+   "end": "2026-12-19T21:00:00+01:00",
+   "status": "normal",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/stamppot-supper-group-singing/5235cc4449-1795770915/dscf5413-1400x-1200x.jpg",
+   "kind": "event",
+   "subtitle": "Sankrit Kulmanochawong & Ivan Cheng · Food",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
   },
   {
    "id": "paradiso-2887286",
@@ -3625,7 +3684,7 @@
    "category": "theatre",
    "end": "2026-12-19T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -4041,7 +4100,7 @@
    "start": "2026-12-20T11:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/37899487-kerst-met-the-choir-of-st-johns-college-cambridge",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -4114,6 +4173,23 @@
    "subtitle": "Cultuurpark Westergas",
    "source": "westergas",
    "added": "2026-12-02"
+  },
+  {
+   "id": "hartwigproxy-b18c4f1df6b5",
+   "title": "Giftwrap & Glühwein",
+   "venue": "Hartwig Proxy",
+   "start": "2026-12-20T13:00:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/giftwrap-gluhwein",
+   "category": "other",
+   "end": "2026-12-20T17:00:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/giftwrap-gluhwein/5c07ffa9d2-1796633084/schermafbeelding-2026-12-07-om-09.44.18-1200x.png",
+   "kind": "event",
+   "free": true,
+   "subtitle": "Workshop",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
   },
   {
    "id": "pllek-41875381cebd",
@@ -4369,7 +4445,7 @@
    "category": "theatre",
    "end": "2026-12-20T17:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -4556,6 +4632,21 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "hartwigproxy-458513af93dc",
+   "title": "Book launch: Bai Cu Dios Mi Yiu",
+   "venue": "Hartwig Proxy",
+   "start": "2026-12-20T17:00:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/bai-cu-dios-mi-yiu-by-ayra-a-kip",
+   "category": "talk",
+   "end": "2026-12-20T19:00:00+01:00",
+   "status": "normal",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/bai-cu-dios-mi-yiu-by-ayra-a-kip/f89777b5b0-1795771347/book-cover-bcdmy-1200x.png",
+   "kind": "event",
+   "subtitle": "Ayra A. Kip · Book Launch",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
   },
   {
    "id": "bitterzoet-7470fe04-2701-4628-bbcd-ae23df43a8fc",
@@ -6139,7 +6230,7 @@
    "start": "2026-12-25T14:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45896692-concertgebouworkest-kerstmatinee-met-klaus-makela",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -6278,7 +6369,7 @@
    "category": "club",
    "end": "2026-12-26T06:00:00+01:00",
    "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/yalda-w-jooon__by_garagenoord__cover_photo-01a229d0-8a0a-7989-a245-2a9fac4f22b2.jpg",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/yalda-w-jooon__by_garagenoord__cover_photo-01a2794b-66c1-75ae-892e-8f8585b33392.jpg",
    "kind": "event",
    "source": "garagenoord",
    "added": "2026-12-02"
@@ -6562,7 +6653,7 @@
    "category": "club",
    "end": "2026-12-27T07:00:00+01:00",
    "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/pacific-ondergronds-x-kruispunt__by_garagenoord__cover_photo-01a229d1-7ccc-7b91-ab53-7ff2d73a510f.jpg",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/pacific-ondergronds-x-kruispunt__by_garagenoord__cover_photo-01a2794a-caeb-7395-95c5-59f94c7436e6.jpg",
    "kind": "event",
    "source": "garagenoord",
    "added": "2026-12-02"
@@ -7498,18 +7589,18 @@
    "added": "2026-12-02"
   },
   {
-   "id": "concertgebouw-73277d9e4200",
-   "title": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam Academie (6+)",
+   "id": "concertgebouw-cc3613fc61d8",
+   "title": "Gratis Lunchconcert voor kinderen: Muziekschool Amsterdam (6+)",
    "venue": "Het Concertgebouw",
    "start": "2026-12-30T12:30:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-academie-6",
+   "url": "https://www.concertgebouw.nl/concerten/46170228-gratis-lunchconcert-voor-kinderen-muziekschool-amsterdam-6",
    "category": "music",
    "status": "normal",
    "price": "gratis",
    "kind": "event",
    "free": true,
    "source": "concertgebouw",
-   "added": "2026-12-03"
+   "added": "2026-12-15"
   },
   {
    "id": "westergas-0ace604868d0",
@@ -8131,6 +8222,20 @@
    "added": "2026-12-03"
   },
   {
+   "id": "garagenoord-70b83455-2c73-4669-95f3-5f80a12d3efa",
+   "title": "GN NYE",
+   "venue": "Garage Noord",
+   "start": "2027-01-01T03:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/gn-nye",
+   "category": "club",
+   "end": "2027-01-01T12:00:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/gn-nye__by_garagenoord__cover_photo-01a27930-26b0-7287-baa1-16b662562e39.jpg",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-15"
+  },
+  {
    "id": "skatecafe-eb72cc21-3823-4b0f-bb78-44db2b98a876",
    "title": "Skatecafe ...IsBurning - New Year's Marathon",
    "venue": "Skatecafé",
@@ -8236,6 +8341,34 @@
    "subtitle": "late night · om 00:00 (na middernacht)",
    "source": "instagram",
    "added": "2026-12-10"
+  },
+  {
+   "id": "mozaiek-12189",
+   "title": "Licht (2+)",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T11:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/819677666972",
+   "category": "theatre",
+   "end": "2027-01-02T12:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Dadodans · Theaterzaal",
+   "source": "mozaiek",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mozaiek-12190",
+   "title": "Mozaïek KIDS Winterfestival",
+   "venue": "Podium Mozaïek",
+   "start": "2027-01-02T11:30:00+01:00",
+   "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/823541277448",
+   "category": "theatre",
+   "end": "2027-01-03T17:30:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Podium Mozaïek · Theaterzaal",
+   "source": "mozaiek",
+   "added": "2026-12-15"
   },
   {
    "id": "mozaiek-11939",
@@ -8358,6 +8491,18 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "jazzin-dde8757eebe6",
+   "title": "Groove sessions with Maestro & Directie",
+   "venue": "Contra",
+   "start": "2027-01-02T20:00:00+01:00",
+   "url": "https://contra.weticket.io/groove-sessions-with-maestro-directie",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
   },
   {
    "id": "muziekgebouw-15798-202701022015",
@@ -8582,6 +8727,18 @@
    "added": "2026-12-06"
   },
   {
+   "id": "jazzin-37db8a6d2db6",
+   "title": "Sunday jazz with Peter Bjornild & Iman Spaargaren",
+   "venue": "Contra",
+   "start": "2027-01-03T17:00:00+01:00",
+   "url": "https://contra.weticket.io/sunday-jazz-with-peter-bjornild-iman-spaargaren",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
+  },
+  {
    "id": "kleinekomedie-3450-202701032015",
    "title": "De Niemanders",
    "venue": "De Kleine Komedie",
@@ -8757,6 +8914,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/feminine-frequencies-y42p",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/maIqC___Y3p_PfSiykvSJbz-M1RYesSuy4GvC55wUVc/c:3500:1978:nowe:0:1260/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTAxMV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nineties Productions in coproductie met Jam Factory Arts Center (UA) · Try-out",
@@ -8826,6 +8984,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/silence-of-the-dogs-12fx",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/P9LNCcMwYqWHtTVvrebVSBM4WVHd7G1ONWcKwmdY24k/c:3500:1978:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ4MV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Zuidelijk Toneel / Ada Ozdogan",
@@ -8861,6 +9020,22 @@
    "subtitle": "Jamsessie met internationaal, jong en gevestigd talent in ons café.",
    "source": "bimhuis",
    "added": "2026-12-02"
+  },
+  {
+   "id": "hartwigproxy-the-proposal",
+   "title": "The Proposal",
+   "venue": "Hartwig Proxy",
+   "start": "2027-01-06T00:00:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/the-proposal",
+   "category": "other",
+   "end": "2027-01-31T23:59:00+01:00",
+   "status": "normal",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/the-proposal/7f039abc84-1797251622/theproposal_web-1200x.jpg",
+   "kind": "series",
+   "all_day": true,
+   "subtitle": "Jill Magid · Video room",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
   },
   {
    "id": "muziekgebouw-15943-202701060000",
@@ -8967,6 +9142,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/feminine-frequencies-y42p",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/maIqC___Y3p_PfSiykvSJbz-M1RYesSuy4GvC55wUVc/c:3500:1978:nowe:0:1260/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTAxMV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nineties Productions in coproductie met Jam Factory Arts Center (UA) · Try-out",
@@ -9048,6 +9224,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/silence-of-the-dogs-12fx",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/P9LNCcMwYqWHtTVvrebVSBM4WVHd7G1ONWcKwmdY24k/c:3500:1978:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ4MV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Zuidelijk Toneel / Ada Ozdogan",
@@ -9091,6 +9268,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/life-so-far-onderzoekspresentatie-8lr8",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 5,00",
    "image": "https://img.frascatitheater.nl/pdTXLvlt3fa4YXI2RobFva1YbM6IwlQ4LuwanuInxeQ/c:3744:2116:nowe:0:74/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTM3Ml9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Lisa Schamlé",
@@ -9124,6 +9302,20 @@
    "subtitle": "Dichtende punkjazz",
    "source": "paradiso",
    "added": "2026-12-02"
+  },
+  {
+   "id": "paradiso-2917950",
+   "title": "Zonneprijs #4 Scout • Elaine • Angelo Benson • marion",
+   "venue": "Zonnehuis",
+   "start": "2027-01-07T19:30:00+01:00",
+   "url": "https://www.paradiso.nl/programma/zonneprijs-4/2917950",
+   "category": "music",
+   "status": "normal",
+   "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/RoverOnSlow-37-1.jpg",
+   "kind": "event",
+   "subtitle": "Meest gewilde en veelbelovende artiesten treden op in 't Zonnehuis",
+   "source": "paradiso",
+   "added": "2026-12-15"
   },
   {
    "id": "bijlmerparktheater-1837-202701072000",
@@ -9176,6 +9368,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/feminine-frequencies-y42p",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/maIqC___Y3p_PfSiykvSJbz-M1RYesSuy4GvC55wUVc/c:3500:1978:nowe:0:1260/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTAxMV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nineties Productions in coproductie met Jam Factory Arts Center (UA) · Try-out",
@@ -9218,7 +9411,7 @@
    "category": "theatre",
    "end": "2027-01-07T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -9327,6 +9520,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/silence-of-the-dogs-12fx",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/P9LNCcMwYqWHtTVvrebVSBM4WVHd7G1ONWcKwmdY24k/c:3500:1978:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ4MV9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Het Zuidelijk Toneel / Ada Ozdogan",
@@ -9361,6 +9555,18 @@
    "all_day": true,
    "source": "instagram",
    "added": "2026-12-04"
+  },
+  {
+   "id": "jazzin-04217d24155a",
+   "title": "Friday Night Live ft. Frank Groenendijk & Linus Eppinger",
+   "venue": "Contra",
+   "start": "2027-01-08T19:00:00+01:00",
+   "url": "https://contra.weticket.io/friday-night-live-ft.-frank-groenendijk-linus-eppinger",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
   },
   {
    "id": "mezrab-4886",
@@ -9415,6 +9621,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/tegen-elk-aannemelijk-bod-kim-zeevalk-fr5d",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/TSD111BfJvArklrTpG9aOhbV0hQdr_kYSAM69-_Uq0k/c:1586:896:fp:0.5:0.33/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTMwM19vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Kim Zeevalk",
@@ -9472,7 +9679,7 @@
    "category": "theatre",
    "end": "2027-01-08T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -9552,6 +9759,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/the-bench-by-accident-y41g",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/FHikpWJT0NVanv3MHgBEEBbSAUCnvo2OTmrdBxaijlc/c:3000:1694:nowe:0:983/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyMzg2Nl9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "ashleyho+domeniknaue",
@@ -9720,6 +9928,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-7b78c04b09c4",
+   "title": "Shaffy Muziekcafé | New Mokum speelt Burton Greene",
+   "venue": "Sociëteit Ramses Shaffy Huis",
+   "start": "2027-01-09T16:30:00+01:00",
+   "url": "https://kunstenaarshuizen.amsterdam/shaffy-muziekcafe-new-mokum-speelt-burton-greene/",
+   "category": "jazz",
+   "status": "normal",
+   "price": "EUR 12.50",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
+  },
+  {
    "id": "comedycafe-10003623-1799517600-1799524800",
    "title": "Cocktails & Comedy",
    "venue": "Comedy Café",
@@ -9779,6 +10000,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/tegen-elk-aannemelijk-bod-kim-zeevalk-fr5d",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/TSD111BfJvArklrTpG9aOhbV0hQdr_kYSAM69-_Uq0k/c:1586:896:fp:0.5:0.33/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTMwM19vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Kim Zeevalk",
@@ -9920,7 +10142,7 @@
    "category": "theatre",
    "end": "2027-01-09T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -9974,6 +10196,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/the-bench-by-accident-y41g",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 13,00–€ 18,00",
    "image": "https://img.frascatitheater.nl/FHikpWJT0NVanv3MHgBEEBbSAUCnvo2OTmrdBxaijlc/c:3000:1694:nowe:0:983/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyMzg2Nl9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "ashleyho+domeniknaue",
@@ -10223,7 +10446,7 @@
    "start": "2027-01-10T14:45:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45939254-master-of-film-music-ennio-morricone",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -10252,7 +10475,7 @@
    "category": "theatre",
    "end": "2027-01-10T23:23:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -10312,6 +10535,18 @@
    "free": true,
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "jazzin-25af7a3b5a91",
+   "title": "Sunday jazz with Evan van der Feen",
+   "venue": "Contra",
+   "start": "2027-01-10T17:00:00+01:00",
+   "url": "https://contra.weticket.io/sunday-jazz-with-evan-van-der-feen",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
   },
   {
    "id": "jazzin-88de91c7e93a",
@@ -10829,6 +11064,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/body-in-a-bag-daan-buringa-frascati-producties-l3jt",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 12,00–€ 16,00",
    "image": "https://img.frascatitheater.nl/lXtsQudg9kYK6fSKqZbQ5rJs4wCMvyCHNLzg9xf8_CM/c:2275:1286/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTE5M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Daan Buringa / Frascati Producties · Try-out",
@@ -10844,7 +11080,7 @@
    "category": "theatre",
    "end": "2027-01-13T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -10880,6 +11116,20 @@
    "subtitle": "Derde deel in de reeks 'Het Metabolisme van Verlies': psychiater Phebe Kraanen onderzoekt de vraag 'Hoe kan de psychiatrie helpen bij (maatschappelijke) verlieservaringen?' · Zonzij",
    "source": "tolhuistuin",
    "added": "2026-12-03"
+  },
+  {
+   "id": "jazzin-0216561944f9",
+   "title": "Archie's Ship Jazz Concert and Session",
+   "venue": "Zena",
+   "start": "2027-01-13T20:27:00+01:00",
+   "url": "https://arthurheuwekemeijer.nl",
+   "category": "jazz",
+   "end": "2027-01-13T23:59:00+01:00",
+   "status": "normal",
+   "price": "€ 10",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
   },
   {
    "id": "frascati-3269-202701132030",
@@ -10995,6 +11245,18 @@
    "added": "2026-12-04"
   },
   {
+   "id": "jazzin-dc7d79023521",
+   "title": "Dinner concert with Lezaam Beets",
+   "venue": "Contra",
+   "start": "2027-01-14T20:00:00+01:00",
+   "url": "https://contra.weticket.io/dinner-concert-with-lezaam-beets",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
+  },
+  {
    "id": "frascati-3295-202701142000",
    "title": "Body in a Bag",
    "venue": "Frascati",
@@ -11002,6 +11264,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/body-in-a-bag-daan-buringa-frascati-producties-l3jt",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 12,00–€ 16,00",
    "image": "https://img.frascatitheater.nl/lXtsQudg9kYK6fSKqZbQ5rJs4wCMvyCHNLzg9xf8_CM/c:2275:1286/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTE5M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Daan Buringa / Frascati Producties · Try-out",
@@ -11044,7 +11307,7 @@
    "category": "theatre",
    "end": "2027-01-14T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -11372,6 +11635,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/body-in-a-bag-daan-buringa-frascati-producties-l3jt",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 12,00–€ 16,00",
    "image": "https://img.frascatitheater.nl/lXtsQudg9kYK6fSKqZbQ5rJs4wCMvyCHNLzg9xf8_CM/c:2275:1286/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTE5M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Daan Buringa / Frascati Producties · Try-out",
@@ -11428,7 +11692,7 @@
    "category": "theatre",
    "end": "2027-01-15T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -11522,6 +11786,7 @@
    "category": "theatre",
    "end": "2027-01-20T20:30:00+01:00",
    "status": "normal",
+   "price": "€ 15,00–€ 22,00",
    "image": "https://img.frascatitheater.nl/leGnrHvnxeenxx5toiDamNplk3Ae-2hqEfLJ3sw6W8E/c:1910:1080/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyMjkxOF9vcmlnLmpwZw",
    "kind": "series",
    "subtitle": "Florian Myjer · Try-out",
@@ -11603,18 +11868,18 @@
    "added": "2026-12-05"
   },
   {
-   "id": "instagram-18226171561343926",
-   "title": "CARISTA (all night long)",
-   "venue": "Lofi",
-   "start": "2027-01-16T00:00:00+01:00",
-   "url": "https://www.instagram.com/p/Dgu_DDMiPMp/",
+   "id": "skatecafe-a8dc3c65-9d3b-4e59-9fd5-c14f48931eab",
+   "title": "MOODY MEHRAN | ALL NIGHT",
+   "venue": "Skatecafé",
+   "start": "2027-01-15T23:00:00+01:00",
+   "url": "https://skatecafe.weticket.io/moody-mehran-all-night",
    "category": "club",
+   "end": "2027-01-16T03:00:00+01:00",
    "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/moody-mehran-all-night__by_skatecafe__cover_photo-01a275ce-f8a1-7e9b-93e5-dc43dcfe21bc.jpg",
    "kind": "event",
-   "all_day": true,
-   "subtitle": "Colorfloor · zes uur",
-   "source": "instagram",
-   "added": "2026-12-10"
+   "source": "skatecafe",
+   "added": "2026-12-15"
   },
   {
    "id": "melkweg-28823",
@@ -11870,6 +12135,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/body-in-a-bag-daan-buringa-frascati-producties-l3jt",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 12,00–€ 16,00",
    "image": "https://img.frascatitheater.nl/lXtsQudg9kYK6fSKqZbQ5rJs4wCMvyCHNLzg9xf8_CM/c:2275:1286/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTE5M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Daan Buringa / Frascati Producties · Try-out",
@@ -11910,7 +12176,7 @@
    "category": "theatre",
    "end": "2027-01-16T22:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -12067,6 +12333,20 @@
    "subtitle": "Gysèle, Akemio Grey and more tba · Studios",
    "source": "ot301",
    "added": "2026-12-06"
+  },
+  {
+   "id": "lofi-3555957abe88",
+   "title": "CARISTA [all night long]",
+   "venue": "Lofi",
+   "start": "2027-01-16T23:00:00+01:00",
+   "url": "https://weeztix.shop/64ss3uzt",
+   "category": "club",
+   "end": "2027-01-17T05:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Colorfloor · zes uur",
+   "source": "lofi",
+   "added": "2026-12-15"
   },
   {
    "id": "melkweg-28859",
@@ -12313,7 +12593,7 @@
    "category": "theatre",
    "end": "2027-01-17T17:10:00+01:00",
    "status": "normal",
-   "image": "https://media.ita.nl/media/wh_1x1.jpg?guid=8f941888-dd99-4fc8-8807-1446c978d21b",
+   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
    "kind": "event",
    "subtitle": "ITA / Kjersti Horn · Theater",
    "source": "ita",
@@ -12413,6 +12693,18 @@
    "free": true,
    "source": "amsterdamalternative",
    "added": "2026-12-14"
+  },
+  {
+   "id": "jazzin-54224c426c40",
+   "title": "SUBCULTURE",
+   "venue": "Contra",
+   "start": "2027-01-17T17:00:00+01:00",
+   "url": "https://contra.weticket.io/subculture-2",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
   },
   {
    "id": "melkweg-28342",
@@ -12695,6 +12987,21 @@
    "added": "2026-12-08"
   },
   {
+   "id": "hartwigproxy-b37c3e92d00b",
+   "title": "Proxy Family Table: We are not on the Concorde",
+   "venue": "Hartwig Proxy",
+   "start": "2027-01-19T00:00:00+01:00",
+   "url": "https://www.hartwigproxy.nl/programme/proxy-family-table-concorde",
+   "category": "food",
+   "status": "normal",
+   "image": "https://www.hartwigproxy.nl/media/pages/programme/proxy-family-table-concorde/fa790669af-1797252537/1f455d9b-7702-4f97-9e0e-a1a1f73c54faconcorde-lunch-is-served-1200x.jpg",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Maddy Caldwell & Ilya Stasevich · Food",
+   "source": "hartwigproxy",
+   "added": "2026-12-15"
+  },
+  {
    "id": "mezrab-4945",
    "title": "Samizdat: Stories from the Underground",
    "venue": "Mezrab",
@@ -12790,16 +13097,16 @@
    "added": "2026-12-09"
   },
   {
-   "id": "concertgebouw-020c99ae6b5e",
-   "title": "Nieuwe Blik Terug: Surinaamse componisten",
+   "id": "concertgebouw-2ed21b21b084",
+   "title": "Nieuwe Blik Terug: Surinaamse componisten Deel 2 - Baithak Gana Special",
    "venue": "Het Concertgebouw",
    "start": "2027-01-19T20:15:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/43931235-nieuwe-blik-terug-surinaamse-componisten",
+   "url": "https://www.concertgebouw.nl/concerten/43931235-nieuwe-blik-terug-surinaamse-componisten-deel-2---baithak-gana-special",
    "category": "music",
    "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
-   "added": "2026-12-09"
+   "added": "2026-12-15"
   },
   {
    "id": "richel-13156",
@@ -13494,6 +13801,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/to-do-wunderbaum-theater-rotterdam-12tb",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/FoVRY8czqPJ_N-XXLPSeh_4y7_vBh18yuW1B4ZgBRDM/c:3000:1695:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ3M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Wunderbaum / Theater Rotterdam",
@@ -13735,6 +14043,18 @@
    "added": "2026-12-12"
   },
   {
+   "id": "jazzin-d97a72a29a9b",
+   "title": "Concert | The Strange Life of Peggy Lee",
+   "venue": "Sociëteit Ramses Shaffy Huis",
+   "start": "2027-01-22T20:00:00+01:00",
+   "url": "https://kunstenaarshuizen.amsterdam/concert-the-strange-life-of-peggy-lee/",
+   "category": "jazz",
+   "status": "normal",
+   "kind": "event",
+   "source": "jazzin",
+   "added": "2026-12-15"
+  },
+  {
    "id": "jazzin-8cc8b5c9376d",
    "title": "‘Peggy Lee Tribute’ MarkvdFeen,JoepLumeij,Sven Schuster,Victor de Boo,Corinna Kramer",
    "venue": "Sociëteit Ramses Shaffy Huis",
@@ -13821,6 +14141,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/to-do-wunderbaum-theater-rotterdam-12tb",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/FoVRY8czqPJ_N-XXLPSeh_4y7_vBh18yuW1B4ZgBRDM/c:3000:1695:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ3M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Wunderbaum / Theater Rotterdam",
@@ -14268,6 +14589,7 @@
    "url": "https://www.frascatitheater.nl/nl/agenda/to-do-wunderbaum-theater-rotterdam-12tb",
    "category": "theatre",
    "status": "normal",
+   "price": "€ 14,00–€ 20,00",
    "image": "https://img.frascatitheater.nl/FoVRY8czqPJ_N-XXLPSeh_4y7_vBh18yuW1B4ZgBRDM/c:3000:1695:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ3M19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Wunderbaum / Theater Rotterdam",
