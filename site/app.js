@@ -34,7 +34,7 @@ const EN_TEXT = {
   "Weergave": "View", "Wis alles": "Clear all", "Wanneer": "When", "Periode": "Period", "Alles": "All", "Wat": "What",
   "Categorie": "Category", "Clubavonden": "Club nights", "Aan": "On", "Alleen": "Only", "Uit": "Off", "Prijs": "Price",
   "Alleen gratis of op donatie": "Only free or donation-based", "€0 Alleen gratis": "€0 Free only", "Alle plekken": "All venues",
-  "Niets": "None", "Alleen ★": "Only ★", "Beeld": "Images", "Compact": "Compact", "Toon events": "Show events",
+  "Niets": "None", "Alleen ★": "Only ★", "Beeld": "Images", "Compact": "Compact", "Programma": "Programme", "Toon events": "Show events",
   "Taal": "Language", "📅 Abonneer in je agenda (iCal)": "📅 Subscribe in your calendar (iCal)", "Installeer app": "Install app",
   "Bronnen": "Sources", "Locatie": "Venue", "Bijgewerkt": "Updated", "Events": "Events", "Favoriet": "Save", "Delen": "Share",
   "Als app op je telefoon:": "As an app on your phone:", "deel-knop": "share button", "Zet op beginscherm": "Add to Home Screen",
@@ -187,7 +187,7 @@ function eventNode(ev) {
   starButton(node.querySelector(".star"), ev);
   shareButton(node.querySelector(".share"), ev);
   const img = node.querySelector(".ev-img");
-  if (state.design === "beeld") {
+  if (state.design === "beeld" || state.design === "programma") {
     if (ev.image) { img.src = ev.image; img.hidden = false; img.onerror = () => { img.hidden = true; node.classList.add("no-img"); }; }
     else node.classList.add("no-img");
   }
@@ -400,7 +400,7 @@ function renderDayStrip(keys) {
 }
 
 function setDesign(name) {
-  const ok = ["beeld", "compact"];             // user choice Dec 2026: beeld default, compact as option
+  const ok = ["beeld", "compact", "programma"]; // beeld default; compact + programma (unslop variant, Dec 2026) as options
   state.design = ok.includes(name) ? name : "beeld";
   document.documentElement.dataset.design = state.design;
   document.querySelectorAll("#design-panel button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.design === state.design)));

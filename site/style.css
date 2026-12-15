@@ -503,3 +503,164 @@ html[data-view="week"] #daystrip, html[data-view="saved"] #daystrip { display: n
 @keyframes sheetIn { from { transform: translateY(100%); } to { transform: translateY(0); } }
 @media (min-width: 900px) { @keyframes sheetIn { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } } }
 .fs-grab { width: 44px; height: 5px; margin: 4px auto 10px; cursor: grab; }
+
+/* =====================================================================
+   PROGRAMMA – the unslopped variant (Dec 2026, made with unslop by @heydamir, CC BY 4.0).
+   Direction: a printed programme sheet on a café wall. Quiet warm paper/ink chrome, the event
+   posters carry the colour, times in a mono column, category as a small dot. Only this block
+   touches html[data-design="programma"]; Beeld and Compact are unchanged.
+   ===================================================================== */
+html[data-design="programma"] {
+  --bg: #f7f4ee; --card: #fdfbf7; --chip: #efe9df; --raised: #efe9df;
+  --text: #1f1b16; --text-2: #5e554a; --muted: #7b7266; --line: rgba(31, 27, 22, .09);
+  --accent: #b8432c; --accent-text: #fdfbf7; --star: #b7860b;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-design="programma"]:not([data-theme="light"]) {
+    --bg: #161513; --card: #1c1a18; --chip: #262421; --raised: #262421;
+    --text: #efe9de; --text-2: #aaa398; --muted: #8a847a; --line: rgba(239, 233, 222, .08);
+    --accent: #ff8466; --accent-text: #161513; --star: #e3b341;
+  }
+}
+html[data-design="programma"] body { font-family: "Instrument Sans", system-ui, sans-serif; font-size: 15px; line-height: 1.45; }
+
+/* header */
+html[data-design="programma"] .top { padding: 12px 16px; padding-top: max(12px, env(safe-area-inset-top)); }
+html[data-design="programma"] .top-title small { font-size: 13px; color: var(--muted); }
+html[data-design="programma"] .top-title h1 { font-size: 24px; font-weight: 500; letter-spacing: -.01em; line-height: 1.15; }
+html[data-design="programma"] .filter-btn,
+html[data-design="programma"] .icon-btn { height: 36px; border-radius: 8px; border-color: var(--line); box-shadow: none;
+  font-weight: 500; font-size: 14px; transition: background-color .15s var(--ease), color .15s var(--ease); }
+html[data-design="programma"] .icon-btn { width: 36px; }
+html[data-design="programma"] .filter-btn svg, html[data-design="programma"] .icon-btn svg { width: 16px; height: 16px; }
+html[data-design="programma"] .filter-btn .badge { background: var(--accent); color: var(--accent-text); font-weight: 500; }
+html[data-design="programma"] .search-row #search { border-radius: 8px; border-color: var(--line); }
+html[data-design="programma"] .af { border-radius: 6px; border-color: var(--line); background: var(--raised); font-weight: 500; }
+
+/* 'Loopt nu' – quiet row, sentence case */
+html[data-design="programma"] .weekly { border-radius: 12px; border-color: var(--line); margin: 16px 0 4px; }
+html[data-design="programma"] .weekly > summary { padding: 12px 16px; }
+html[data-design="programma"] .weekly > summary span { text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 500; color: var(--text); }
+html[data-design="programma"] .weekly > summary small { font-family: var(--mono); font-size: 12px; }
+html[data-design="programma"] .series-card { border-radius: 8px; border: 1px solid var(--line); border-left: 1px solid var(--line); }
+html[data-design="programma"] .series-card .when { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 12px;
+  font-family: var(--mono); color: var(--muted); }
+html[data-design="programma"] .series-card .when::before { content: ""; display: inline-block; width: 6px; height: 6px;
+  border-radius: 50%; background: var(--c, var(--other)); margin-right: 6px; vertical-align: 1px; }
+
+html[data-design="programma"] .summary { font-family: var(--mono); font-size: 12px; margin: 16px 0 4px; }
+
+/* day strip: sentence case, mono date, today = accent ink, not a filled block */
+html[data-design="programma"] .daystrip {
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 8px -16px 0; padding: 4px 16px 8px;
+  position: sticky; top: var(--header-h, 150px); z-index: 3; background: var(--bg); border-bottom: 1px solid var(--line);
+}
+html[data-design="programma"] .daystrip button { width: 48px; padding: 4px 0; border-radius: 8px; border: 1px solid transparent; background: none; gap: 2px; }
+html[data-design="programma"] .daystrip button:first-child small { color: var(--accent); }
+html[data-design="programma"] .daystrip small { text-transform: none; letter-spacing: 0; font-size: 12px; }
+html[data-design="programma"] .daystrip b { font-family: var(--mono); font-weight: 500; font-size: 16px; }
+html[data-design="programma"] .daystrip button:hover { background: var(--raised); }
+
+/* day heading */
+html[data-design="programma"] .day { display: grid; grid-template-columns: 1fr; gap: 8px; align-items: start; }
+html[data-design="programma"] .day h2 { grid-column: 1 / -1; font-size: 17px; font-weight: 500; padding: 24px 0 8px; }
+html[data-design="programma"] .day h2 .rel { color: var(--accent); }
+html[data-design="programma"] .day h2 .n { font-family: var(--mono); font-size: 12px; }
+html[data-design="programma"] .day h3.untimed { text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 500;
+  color: var(--muted); margin: 16px 0 0; }
+
+/* events – the programme row: mono time column, title, venue · dot category */
+html[data-design="programma"] .ev {
+  position: relative; display: grid; grid-template-columns: 56px 1fr 40px;
+  grid-template-areas: "time body actions"; gap: 0 8px; align-items: start; margin: 0;
+  background: var(--card); border: 1px solid var(--line); border-left: 1px solid var(--line); border-radius: 12px;
+  padding: 12px 4px 12px 16px; box-shadow: none; overflow: hidden;
+}
+html[data-design="programma"] .ev-time { grid-area: time; font-family: var(--mono); font-weight: 500; font-size: 14px;
+  color: var(--text); padding-top: 1px; }
+html[data-design="programma"] .ev-body { grid-area: body; min-width: 0; }
+html[data-design="programma"] .ev-title { font-size: 16px; font-weight: 500; line-height: 1.3; }
+html[data-design="programma"] .ev-meta { gap: 4px 12px; margin-top: 4px; font-size: 13px; color: var(--text-2); }
+html[data-design="programma"] .ev-cat { color: var(--text-2); font-weight: 400; }
+html[data-design="programma"] .ev-cat::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--c); margin-right: 6px; vertical-align: 1px; }
+html[data-design="programma"] .ev-status { border-radius: 4px; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 12px; padding: 0 6px; }
+html[data-design="programma"] .ev-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+html[data-design="programma"] .ev .ev-actions { grid-area: actions; margin-top: -4px; }
+html[data-design="programma"] .star, html[data-design="programma"] .share { border-radius: 8px; transition: color .15s var(--ease); }
+html[data-design="programma"] .star:hover, html[data-design="programma"] .share:hover { color: var(--text); }
+html[data-design="programma"] .star[aria-pressed="true"] { color: var(--star); }
+html[data-design="programma"] .ev-title:focus-visible, html[data-design="programma"] button:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* with a poster: the image is the moment, full width on top; the time stays in its column below */
+html[data-design="programma"] .ev:not(.no-img):has(.ev-img:not([hidden])) {
+  grid-template-areas: "img img img" "time body actions"; padding: 0 4px 12px 16px;
+}
+html[data-design="programma"] .ev-img { display: block; grid-area: img; width: calc(100% + 20px); margin: 0 -4px 12px -16px;
+  aspect-ratio: 16 / 9; object-fit: cover; background: var(--raised); }
+html[data-design="programma"] .ev.no-img .ev-img { display: none; }
+
+html[data-design="programma"] .ev .star, html[data-design="programma"] .ev .share { width: 32px; height: 32px; }
+
+/* wider screens: one programme column (no ragged grid); the poster becomes a thumbnail beside the title */
+@media (min-width: 640px) {
+  html[data-design="programma"] main { max-width: 760px; }
+  html[data-design="programma"] .day { gap: 8px; }
+  html[data-design="programma"] .ev { grid-template-columns: 64px 1fr 40px; padding: 16px 8px 16px 20px; }
+  html[data-design="programma"] .ev:not(.no-img):has(.ev-img:not([hidden])) {
+    grid-template-columns: 64px 1fr 160px 40px; grid-template-areas: "time body img actions"; gap: 0 16px; padding: 16px 8px 16px 20px;
+  }
+  html[data-design="programma"] .ev-img { width: 160px; margin: 0; border-radius: 6px; }
+}
+
+/* week view */
+html[data-design="programma"] .wday h3 { background: none; border-bottom: 1px solid var(--line); border-radius: 0; font-weight: 500; padding: 8px 4px; }
+html[data-design="programma"] .wday.today h3 { background: none; color: var(--accent); border-bottom-color: var(--accent); }
+html[data-design="programma"] .wev { border: 1px solid var(--line); border-left: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+html[data-design="programma"] .wev b { font-family: var(--mono); font-weight: 500; font-size: 12px; }
+html[data-design="programma"] .wev b::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--c); margin-right: 6px; vertical-align: 1px; }
+html[data-design="programma"] .week-nav button { border-radius: 8px; border-color: var(--line); }
+
+/* filter sheet */
+html[data-design="programma"] .filter-sheet { border-radius: 16px 16px 0 0; box-shadow: 0 -8px 24px rgba(0, 0, 0, .08); }
+html[data-design="programma"] .fs-head h2 { font-weight: 500; font-size: 18px; }
+html[data-design="programma"] .fs-body h3 { text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 500;
+  color: var(--text-2); margin: 24px 0 8px; }
+html[data-design="programma"] .chips button, html[data-design="programma"] .design-pick button,
+html[data-design="programma"] .club-mode button, html[data-design="programma"] .venue-btn {
+  border-radius: 8px; border: 1px solid var(--line); background: var(--card); font-size: 14px; padding: 6px 12px; }
+html[data-design="programma"] .chips button.on, html[data-design="programma"] .design-pick button[aria-checked="true"],
+html[data-design="programma"] .club-mode button[aria-checked="true"] {
+  background: var(--text); color: var(--bg); border-color: var(--text); font-weight: 500; }
+html[data-design="programma"] #cats button.on { background: var(--raised); color: var(--text); border-color: var(--text); }
+html[data-design="programma"] .club-mode .free-btn[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); font-weight: 500; }
+html[data-design="programma"] .fs-done { border-radius: 10px; font-weight: 500; font-size: 15px; padding: 12px; }
+
+/* tab bar */
+html[data-design="programma"] .tabbar { box-shadow: none; }
+html[data-design="programma"] .tabbar button { font-weight: 500; font-size: 11px; }
+html[data-design="programma"] .tabbar svg { width: 22px; height: 22px; stroke-width: 1.5; }
+@media (min-width: 900px) {
+  html[data-design="programma"] .tabbar { border-radius: 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, .08); }
+  html[data-design="programma"] .filter-sheet { border-radius: 16px; }
+}
+
+/* map */
+html[data-design="programma"] .map-days button, html[data-design="programma"] .map-opts button,
+html[data-design="programma"] .map-arrow { border-radius: 8px; border-color: var(--line); }
+html[data-design="programma"] .map-days small { text-transform: none; letter-spacing: 0; font-size: 11px; }
+html[data-design="programma"] .map-days b { font-family: var(--mono); font-weight: 500; }
+html[data-design="programma"] .map-sheet { border-radius: 16px 16px 0 0; }
+html[data-design="programma"] .ms-row { border-left: 0; padding-left: 0; }
+html[data-design="programma"] .ms-row > b { font-family: var(--mono); font-weight: 500; }
+html[data-design="programma"] .ms-cat { color: var(--text-2); font-weight: 400; }
+html[data-design="programma"] .ms-cat::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--c); margin-right: 6px; vertical-align: 1px; }
+
+/* footer */
+html[data-design="programma"] .foot a { font-weight: 500; }
+html[data-design="programma"] .install-tip button { border-radius: 8px; font-weight: 500; }

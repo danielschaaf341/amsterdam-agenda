@@ -143,8 +143,10 @@ view/period, a **Filters button** with badge = number of active filters – in e
 removable pills for active filters), **bottom tab bar** Lijst · Week · Kaart · Bewaard (own view `?view=bewaard`:
 only starred events from today on, filters don't apply; floating pill ≥ 900 px), and a **filter sheet** (swipe
 down to close on phones) with Wanneer, Wat, Clubavonden, Prijs, Plekken, Weergave and a live "Toon N events"
-button. All filter choices incl. Wanneer are remembered (localStorage). Design: **beeld** (default) or
-**compact** only (`?design=`, remembered). The list starts today (past days of yesterday's data are hidden).
+button. All filter choices incl. Wanneer are remembered (localStorage). Design: **beeld** (default),
+**compact** or **programma** (`?design=`, remembered). Programma = the unslopped variant (made with the unslop
+plugin by @heydamir, CC BY 4.0): warm paper/ink chrome, mono time column, category dot, posters carry the colour; its CSS
+is one block at the end of style.css – Beeld and Compact stay untouched. The list starts today (past days of yesterday's data are hidden).
 Per day, timed events come first; date-only events (all_day) follow under a small "Tijd nog onbekend" heading
 (user wish Dec 2026: they cluttered the top of each day). Better still: get the time from the source – many
 venue pages show it (see `_cards.fetch_detail_times`, Lofi via its Weeztix shop JSON).
