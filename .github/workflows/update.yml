@@ -87,6 +87,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python notify.py
 
+      - name: "Keep the Pils database awake (Supabase free tier pauses after a quiet week)"
+        if: always()
+        continue-on-error: true
+        run: |
+          API=$(grep -oP 'api:\s*"\K[^"]*' site/pils/config.js || true)
+          KEY=$(grep -oP 'key:\s*"\K[^"]*' site/pils/config.js || true)
+          if [ -n "$API" ]; then curl -fsS -m 30 -o /dev/null "$API/pils_places?select=id&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" && echo "pils db ok"; else echo "pils not configured"; fi
+
       - name: Build site
         if: steps.guard.outputs.run == 'true'
         run: python build.py

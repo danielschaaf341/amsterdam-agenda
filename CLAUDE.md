@@ -32,7 +32,8 @@ instagram/           accounts.json (who to follow), fetch.py (official Graph API
 run.py               runs all scrapers, validates, dedupes, keeps 6 weeks, writes data/
 ics.py               writes data/events.ics
 build.py             assembles _site/ (site/ + data) for GitHub Pages
-site/                index.html, style.css, app.js, map.js (lazy) – plain JS, no build step, Dutch UI
+site/                index.html, style.css, app.js, pils.js (lazy) + pils/ – plain JS, no build step, Dutch UI
+pils/                Pilskaart backend: schema.sql (Supabase), fetch_places.py (OSM seed), README.md
 tests/fixtures/      one raw sample per venue (exactly what fetch() returned)
 RECON.md             data-source research per venue (method, difficulty, quirks)
 ```
@@ -140,7 +141,7 @@ subtitle "Elke wo, do 12:00–14:00 · …" – keep that format in scrapers and
 item that an aggregator already lists per day (Zaal 100: jazzin has wo/do separately → recurring.json only ma).
 **Layout (user choice Dec 2026, mix of sketches A and C)**: slim header (date + title that names the current
 view/period, a **Filters button** with badge = number of active filters – in every view –, 🔍 opens the search row,
-removable pills for active filters), **bottom tab bar** Lijst · Week · Kaart · Bewaard (own view `?view=bewaard`:
+removable pills for active filters), **bottom tab bar** Lijst · Week · Pils · Bewaard (own view `?view=bewaard`:
 only starred events from today on, filters don't apply; floating pill ≥ 900 px), and a **filter sheet** (swipe
 down to close on phones) with Wanneer, Wat, Clubavonden, Prijs, Plekken, Weergave and a live "Toon N events"
 button. All filter choices incl. Wanneer are remembered (localStorage). Design: **beeld** (default),
@@ -160,23 +161,26 @@ everything, remembered) and a **club switch** (Aan / Alleen / Uit,
 stored in localStorage). `guess_category` only says "club" for real club words (clubnacht, DJ, techno…),
 not for a bare "club" (Club Amsterdam Klezmer, book club).
 
-## Map view ("Kaart")
+## Pils (tab 3, replaced the event map Dec 2026)
 
-Third view next to Lijst/Week (`?view=kaart&dag=YYYY-MM-DD`). `app.js` loads Leaflet 1.9.4 + markercluster
-1.5.3 (cdnjs, SRI hashes) and `site/map.js` only when the map is opened. Tiles: tile.openstreetmap.org (no
-key; CARTO now needs one) – dark mode/poster invert them with a CSS filter. One marker per venue with the
-number of events on the chosen day (ring = category colour, pie when mixed, gold ring for ★ venues);
-tap → bottom sheet (side panel ≥ 900 px). Day strip + Dag / Dit weekend / Deze week; the header period
-chips drive the map too. All list filters apply; weekly items (on their weekdays) and running series are always included
-(user wish: picking "Eten" must show e.g. the Zaal 100 restaurant without extra toggles).
+Crowd-sourced beer prices: "what does a vaasje cost in every café in Amsterdam" (user idea Dec 2026; the event
+map was hardly used – it is kept on branch `bewaard/eventkaart-2026-12` to restore). `?view=pils` (old `?view=kaart`
+links land here too; internal view id stays "map"). `app.js` lazy-loads Leaflet 1.9.4 + `site/pils/config.js` +
+`site/pils.js`. Agenda filters/search are hidden in this view. Details and setup: `pils/README.md`.
+- Cafés: `site/pils/places.json` (OSM amenity=bar|pub|biergarten with a name, seeded once by `pils/fetch_places.py`;
+  ODbL attribution) + cafés visitors add (Supabase `places`, long-press or "+ Café").
+- Prices: Supabase (`pils/schema.sql`): anyone may INSERT (no accounts), nobody may update/delete; the owner sets
+  `hidden = true` afterwards. Sizes vaasje 25 cl (default) and fluitje 20 cl only – no pint (always cheaper per ml).
+  Price € 1–15, happy-hour flag, optional brand, "Klopt nog" = a confirming report. Limits in a trigger: 20/hour per
+  IP hash, same café+size once per 10 min, 5 new cafés/hour. Map/list show `pils_prices` = median (percentile_disc)
+  of the last 10 visible reports per café/size within 18 months. Sort "Vaasje" or "Per liter"; "In de buurt" uses
+  the phone's location only in the page. Colour buckets in €/l: < 12, 14, 16, 18, ≥ 18.
+- `site/pils/config.js` holds the REST base + public anon key (safe to publish); empty = read-only cafés.
+  The update workflow pings the API daily so the free project doesn't pause.
+- Visitor text (café names, brands) is only ever set with textContent.
 
-Coordinates live in `venues.json`, keyed by the exact `venue` string (case-insensitive):
-- `venues`: `{"lat", "lng", "address", "source", "note"?}` – filled **once** (own site/JSON-LD address →
-  OpenStreetMap Nominatim, ≤ 1 req/s, own UA). Never geocode during the weekly run or in the browser.
-- `aliases`: other spelling → name in `venues`. `not_on_map`: name → reason (outside Amsterdam, unknown).
-- **New venue name** (run.py logs "venues without coordinates" and lists them in
-  `status.json → unmapped_venues`; the site shows "Niet op de kaart: …"): look up the address, add it
-  under `venues` (or `not_on_map`). `tests/test_venues_map.py` checks fixture venues + the Amsterdam bbox.
+`venues.json` (venue coordinates) is still kept up to date for the agenda data (`unmapped_venues`), but no view
+shows it any more.
 
 ## App, share link, dedupe, notifications
 

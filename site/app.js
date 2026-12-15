@@ -13,6 +13,57 @@ const LANG = (() => {
 const EN = LANG === "en";
 const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
+  // Pils (Dec 2026)
+  "Pils": "Beer",
+  "Wat kost een vaasje?": "What does a beer cost?",
+  "Vaasje": "Vaasje",
+  "Fluitje": "Fluitje",
+  "Per liter": "Per litre",
+  "In de buurt": "Nearby",
+  "+ Café": "+ Bar",
+  "Zoek café": "Search bar",
+  "Je locatie blijft op je telefoon": "Your location stays on your phone",
+  "Sorteer op": "Sort by",
+  "gisteren": "yesterday",
+  "1 melding": "1 report",
+  "meldingen": "reports",
+  "laatst": "last",
+  "Klopt nog": "Still right",
+  "Happy hour": "Happy hour",
+  "Toegevoegd door een bezoeker": "Added by a visitor",
+  "Route": "Directions",
+  "Nog geen prijs. Weet jij wat een vaasje hier kost?": "No price yet. Do you know what a beer costs here?",
+  "Prijzen toevoegen kan binnenkort.": "Adding prices is coming soon.",
+  "Laatste meldingen": "Latest reports",
+  "happy hour": "happy hour",
+  "bevestigd": "confirmed",
+  "Maat": "Size",
+  "Prijs in euro": "Price in euros",
+  "Merk (optioneel)": "Brand (optional)",
+  "Wat kost het hier?": "What does it cost here?",
+  "Happy hour-prijs": "Happy hour price",
+  "Prijs toevoegen": "Add price",
+  "Bedankt, bevestigd": "Thanks, confirmed",
+  "Bedankt, opgeslagen": "Thanks, saved",
+  "Even rustig aan: te veel meldingen vanaf dit netwerk. Probeer het over een uur nog eens.": "Easy now: too many reports from this network. Try again in an hour.",
+  "Deze prijs heb je net al gemeld.": "You just reported this price.",
+  "Die prijs kan niet kloppen (tussen € 1 en € 15).": "That price can't be right (between € 1 and € 15).",
+  "Opslaan lukte niet. Probeer het later opnieuw.": "Couldn't save. Please try again later.",
+  "Tik op de kaart waar het café zit.": "Tap the map where the bar is.",
+  "Naam van het café": "Name of the bar",
+  "Café toevoegen": "Add bar",
+  "Nieuw café": "New bar",
+  "Op de plek van de rode cirkel. Staat hij er al? Zoek eerst even op naam.": "At the red circle. Already on the map? Search by name first.",
+  "Dat ligt buiten Amsterdam of de naam is te kort.": "That's outside Amsterdam or the name is too short.",
+  "Locatie niet beschikbaar": "Location unavailable",
+  "Locatie geweigerd": "Location denied",
+  "Kon de prijzen niet laden. Probeer het later opnieuw.": "Couldn't load the prices. Please try again later.",
+  "Goedkoopst per liter": "Cheapest per litre",
+  "Goedkoopste vaasje": "Cheapest beer",
+  "Geen café gevonden.": "No bar found.",
+  "Nog geen prijzen hier. Tik op een café op de kaart en voeg de eerste toe.": "No prices here yet. Tap a bar on the map and add the first one.",
+  "Nog geen prijzen.": "No prices yet.",
+  "nog geen prijs": "no price yet",
   "Muziek": "Music", "Theater": "Theatre", "Eten": "Food", "Overig": "Other",
   "Uitverkocht": "Sold out", "Afgelast": "Cancelled", "Verplaatst": "Moved",
   "Vandaag": "Today", "Morgen": "Tomorrow", "vandaag": "today",
@@ -67,7 +118,7 @@ const store = {
   set(key, value) { try { localStorage.setItem("agenda." + key, JSON.stringify(value)); } catch { /* private mode */ } },
 };
 
-const URL_VIEWS = { lijst: "list", week: "week", kaart: "map", bewaard: "saved" };
+const URL_VIEWS = { lijst: "list", week: "week", pils: "map", kaart: "map", bewaard: "saved" };   // "map" = the Pils view (kaart: old links)
 const urlParams = new URLSearchParams(location.search);
 
 const state = {
@@ -515,10 +566,10 @@ function visibleCount() {
   return state.events.filter((ev) => (!ev.kind || ev.kind === "event") && matches(ev)).length;
 }
 function renderChrome() {
-  const h1 = tr(state.view === "saved" ? "Bewaard" : state.view === "map" ? "Kaart" : state.view === "week" ? "Week"
+  const h1 = tr(state.view === "saved" ? "Bewaard" : state.view === "map" ? "Pils" : state.view === "week" ? "Week"
     : PERIOD_TITLE[state.quick] || "Agenda");
   $("#top-h1").textContent = h1;
-  $("#top-sub").textContent = state.view === "saved"
+  $("#top-sub").textContent = state.view === "map" ? tr("Wat kost een vaasje?") : state.view === "saved"
     ? tr(state.favEvents.size ? "Je bewaarde events" : "Nog niets bewaard") : fmtDay.format(keyToDate(todayKey()));
   const n = activeFilterCount();
   const badge = $("#filter-badge");
@@ -535,7 +586,8 @@ function renderChrome() {
   if (state.freeOnly) pill(tr("€0 gratis"), () => { state.freeOnly = false; store.set("freeOnly", false); });
   if (state.hiddenVenues.size) pill(tr("Plekken"), () => { state.hiddenVenues.clear(); store.set("hiddenVenues", []); renderVenues(); });
   if (state.search) pill(`“${state.search}”`, () => { state.search = ""; $("#search").value = ""; });
-  box.hidden = !box.childElementCount || state.view === "saved";
+  box.hidden = !box.childElementCount || state.view === "saved" || state.view === "map";
+  $("#filter-tab").hidden = $("#search-btn").hidden = state.view === "map";   // agenda filters don't apply to Pils
   const done = $("#fs-done");
   if (state.view === "map") done.textContent = tr("Toon op de kaart");
   else { const c = visibleCount(); done.textContent = `${EN ? "Show" : "Toon"} ${c} event${c === 1 ? "" : "s"}`; }
@@ -595,14 +647,14 @@ function syncURL() {
   try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); } catch { /* file:// */ }
 }
 
-// ---------------------------------------------------------------- map view (Leaflet + map.js load on first use)
+// ---------------------------------------------------------------- Pils view (Leaflet + pils.js load on first use).
+// The old event map (map.js) is kept on branch bewaard/eventkaart-2026-12.
 const CDN = "https://cdnjs.cloudflare.com/ajax/libs/";
 const MAP_ASSETS = [
   ["css", CDN + "leaflet/1.9.4/leaflet.css", "sha512-Zcn6bjR/8RZbLEpLIeOwNtzREBAJnUKESxces60Mpoj+2okopSAcSUIUOseddDm0cxnGQzxIR7vJgsLZbdLE3w=="],
-  ["css", CDN + "leaflet.markercluster/1.5.3/MarkerCluster.css", "sha512-mQ77VzAakzdpWdgfL/lM1ksNy89uFgibRQANsNneSTMD/bj0Y/8+94XMwYhnbzx8eki2hrbPpDm0vD0CiT2lcg=="],
   ["js", CDN + "leaflet/1.9.4/leaflet.js", "sha512-BwHfrr4c9kmRkLw6iXFdzcdWV/PGkVgiIyIWLLlTSXzWQzxuSg4DiQUCpauz/EWjgk5TYQqX/kvn9pG1NpYfqg=="],
-  ["js", CDN + "leaflet.markercluster/1.5.3/leaflet.markercluster.js", "sha512-OFs3W4DIZ5ZkrDhBFtsCP6JXtMEDGmhl0QPlmWYBJay40TT1n3gt2Xuw8Pf/iezgW9CdabjkNChRqozl/YADmg=="],
-  ["js", "map.js", null],
+  ["js", "pils/config.js", null],
+  ["js", "pils.js", null],
 ];
 let mapReady = null;
 function loadAsset([kind, url, sri]) {
@@ -621,11 +673,11 @@ function renderMapView() {
       .then(() => MAP_ASSETS.filter((a) => a[0] === "js").reduce((p, a) => p.then(() => loadAsset(a)), Promise.resolve()));
     mapReady.catch((err) => {
       console.error(err);
-      $("#map").innerHTML = `<p class="map-loading">${tr("Kon de kaart niet laden. Probeer het later opnieuw.")}</p>`;
+      $("#pils-map").innerHTML = `<p class="map-loading">${tr("Kon de kaart niet laden. Probeer het later opnieuw.")}</p>`;
       mapReady = null;
     });
   }
-  mapReady.then(() => window.AgendaMap && window.AgendaMap.render()).catch(() => {});
+  mapReady.then(() => window.PilsMap && window.PilsMap.render()).catch(() => {});
 }
 
 function renderStatus(status, generated) {

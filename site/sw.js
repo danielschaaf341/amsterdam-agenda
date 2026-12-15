@@ -1,8 +1,8 @@
 /* Service worker: lets the installed app open offline with the last loaded agenda.
    Same-origin requests are network-first (always fresh when online, cached copy when offline);
    other hosts (map tiles, fonts, Leaflet) are left to the browser. */
-const CACHE = "agenda-v1";
-const SHELL = ["./", "index.html", "style.css", "app.js", "map.js", "manifest.webmanifest",
+const CACHE = "agenda-v2";                 // v2: map.js → pils.js (Dec 2026)
+const SHELL = ["./", "index.html", "style.css", "app.js", "pils.js", "pils/config.js", "pils/places.json", "manifest.webmanifest",
   "icons/icon-192.png", "data/events.json", "data/status.json", "data/venues.json"];
 
 self.addEventListener("install", (e) => {

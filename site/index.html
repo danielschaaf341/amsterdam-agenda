@@ -59,31 +59,24 @@
     </div>
     <div class="week-grid" id="week-grid"></div>
   </div>
-  <section id="map-view" class="map-view" hidden aria-label="Kaart" data-t-aria>
-    <div class="map-bar">
-      <button class="map-arrow" id="map-prev" aria-label="Vorige dag" data-t-aria>‹</button>
-      <nav class="map-days" id="map-days" aria-label="Kies dag" data-t-aria></nav>
-      <button class="map-arrow" id="map-next" aria-label="Volgende dag" data-t-aria>›</button>
-    </div>
-    <div class="map-opts">
-      <div class="map-range" role="radiogroup" aria-label="Periode op de kaart" data-t-aria>
-        <button role="radio" data-range="day" data-t>Dag</button>
-        <button role="radio" data-range="weekend" data-t>Dit weekend</button>
-        <button role="radio" data-range="week" data-t>Deze week</button>
+  <section id="map-view" class="pils-view" hidden aria-label="Pils" data-t-aria>
+    <div class="pils-bar">
+      <div class="pils-seg" id="pils-mode" role="radiogroup" aria-label="Weergave" data-t-aria>
+        <button type="button" role="radio" data-mode="map" data-t>Kaart</button>
+        <button type="button" role="radio" data-mode="list" data-t>Lijst</button>
       </div>
-      <button id="map-locate" title="Toon mijn locatie (wordt niet opgeslagen)" data-t-title data-t>◎ Mijn locatie</button>
-      <button id="map-fit" data-t>⤢ Pas kaart aan</button>
-    </div>
-    <div id="map" class="map"><p class="map-loading" data-t>Kaart laden…</p></div>
-    <p id="map-missing" class="map-missing" hidden></p>
-    <aside id="map-sheet" class="map-sheet" hidden aria-live="polite">
-      <div class="ms-head">
-        <div><h2 id="ms-title"></h2><small id="ms-address"></small></div>
-        <button id="ms-close" class="ms-close" aria-label="Sluiten" data-t-aria>×</button>
+      <div class="pils-seg" id="pils-sort" role="radiogroup" aria-label="Sorteer op" data-t-aria>
+        <button type="button" role="radio" data-sort="vaasje" data-t>Vaasje</button>
+        <button type="button" role="radio" data-sort="liter" data-t>Per liter</button>
       </div>
-      <div id="ms-list"></div>
-      <button id="ms-all" class="ms-all" data-t>Alle events hier →</button>
-    </aside>
+      <button type="button" id="pils-near" class="pils-btn" aria-pressed="false" title="Je locatie blijft op je telefoon" data-t-title data-t>In de buurt</button>
+      <button type="button" id="pils-add" class="pils-btn" aria-pressed="false" data-t>+ Café</button>
+    </div>
+    <input id="pils-search" class="pils-search" type="search" placeholder="Zoek café" data-t-ph autocomplete="off" enterkeyhint="search">
+    <p id="pils-note" class="pils-note" role="status" hidden></p>
+    <div id="pils-map" class="map pils-map"><p class="map-loading" data-t>Kaart laden…</p></div>
+    <div id="pils-list" class="pils-list" hidden></div>
+    <aside id="pils-sheet" class="map-sheet pils-sheet" hidden aria-live="polite"></aside>
   </section>
 </main>
 
@@ -91,7 +84,7 @@
 <nav class="tabbar" aria-label="Weergave" data-t-aria>
   <button data-view="list" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-t>Lijst</span></button>
   <button data-view="week" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Week</span></button>
-  <button data-view="map" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg><span data-t>Kaart</span></button>
+  <button data-view="map" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h10l-1 13H7L6 7z"/><path d="M16 10h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2.4"/><path d="M6.5 7a2.5 2.5 0 0 1 1-4.5 3 3 0 0 1 5 0 2.5 2.5 0 0 1 3 4.5"/></svg><span data-t>Pils</span></button>
   <button data-view="saved" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/></svg><span data-t>Bewaard</span></button>
 </nav>
 

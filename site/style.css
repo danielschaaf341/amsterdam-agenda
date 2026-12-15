@@ -664,3 +664,92 @@ html[data-design="programma"] .ms-cat::before { content: ""; display: inline-blo
 /* footer */
 html[data-design="programma"] .foot a { font-weight: 500; }
 html[data-design="programma"] .install-tip button { border-radius: 8px; font-weight: 500; }
+
+/* =====================================================================
+   Pils (Dec 2026) – crowd-sourced beer prices; replaces the event map. pils.js builds the content.
+   Price colours run cheap → dear in €/l (b0 < 12, b1 < 14, b2 < 16, b3 < 18, b4 ≥ 18).
+   ===================================================================== */
+.pils-view { --b0: #2f7d4f; --b1: #6d8f2c; --b2: #b7860b; --b3: #c2622c; --b4: #b8432c; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pils-view {
+  --b0: #4cc38a; --b1: #a3c45a; --b2: #e3b341; --b3: #f08a4b; --b4: #ff7a63; } }
+html[data-view="map"] main { max-width: none; padding-bottom: 0; }
+.pils-view[hidden] { display: none; }
+.pils-view { margin: 0 -16px; }
+.pils-bar { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 8px 16px; align-items: center; }
+.pils-bar::-webkit-scrollbar { display: none; }
+.pils-seg { flex: none; display: flex; padding: 2px; border-radius: 10px; background: var(--chip); }
+.pils-seg button { border: 0; background: none; padding: 6px 12px; border-radius: 8px; font-size: .88rem; color: var(--muted); white-space: nowrap; }
+.pils-seg button[aria-checked="true"] { background: var(--card); color: var(--text); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.pils-btn { flex: none; border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 6px 12px;
+  font-size: .88rem; white-space: nowrap; }
+.pils-btn[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.pils-btn[aria-busy="true"] { opacity: .6; }
+.pils-btn[hidden] { display: none; }
+.pils-search { display: block; width: calc(100% - 32px); margin: 0 16px 8px; border: 1px solid var(--line); background: var(--card);
+  color: var(--text); border-radius: 10px; padding: 9px 12px; font-size: 16px; }
+.pils-note { margin: 0 16px 8px; padding: 8px 12px; border-radius: 10px; background: var(--chip); font-size: .88rem; }
+.pils-note[hidden] { display: none; }
+.pils-map { height: calc(100dvh - var(--header-h, 70px) - 112px - 68px - env(safe-area-inset-bottom)); min-height: 360px; }
+.pils-map[hidden], .pils-list[hidden] { display: none; }
+
+/* price labels on the map */
+.pm-wrap { background: none; border: 0; }
+.pm { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; padding: 2px 6px; border-radius: 6px;
+  background: var(--b2); color: #fff; font: 600 12px/1.3 "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums;
+  border: 1.5px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.3); cursor: pointer; }
+.pm.b0 { background: var(--b0); } .pm.b1 { background: var(--b1); } .pm.b3 { background: var(--b3); } .pm.b4 { background: var(--b4); }
+.pm.b1, .pm.b2 { color: #1f1b16; }
+.pils-map.far .pm { font-size: 10px; padding: 1px 4px; }
+.pils-map.dark .pm { filter: none; }
+
+/* list */
+.pils-list { max-width: 760px; margin: 0 auto; padding: 0 16px 24px; }
+.pl-head { font-size: 1rem; font-weight: 600; margin: 8px 0; }
+.pils-empty { color: var(--muted); padding: 24px 0; }
+.pl-row { display: grid; grid-template-columns: 28px 1fr auto; gap: 8px; align-items: center; width: 100%; text-align: left;
+  border: 0; border-bottom: 1px solid var(--line); background: none; padding: 12px 0; }
+.pl-rank { color: var(--muted); font: 500 .8rem "JetBrains Mono", ui-monospace, monospace; }
+.pl-main { min-width: 0; }
+.pl-main b { display: block; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pl-main small { color: var(--muted); font-size: .82rem; }
+.pl-price { font: 600 .95rem "JetBrains Mono", ui-monospace, monospace; padding: 2px 8px; border-radius: 6px; color: #fff; background: var(--b2); }
+.pl-price.b0 { background: var(--b0); } .pl-price.b1 { background: var(--b1); color: #1f1b16; } .pl-price.b2 { color: #1f1b16; }
+.pl-price.b3 { background: var(--b3); } .pl-price.b4 { background: var(--b4); }
+
+/* café sheet + form */
+.pils-sheet { padding-top: 16px; }
+.pils-sheet .ms-close { position: absolute; right: 12px; top: 12px; }
+.ps-title { margin: 0 44px 2px 0; font-size: 1.2rem; }
+.ps-sub { margin: 0 0 12px; color: var(--muted); font-size: .85rem; }
+.ps-sub a { color: inherit; }
+.ps-none { color: var(--muted); margin: 8px 0 12px; }
+.ps-prices { display: grid; gap: 8px; margin-bottom: 12px; }
+.ps-row { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "size price" "meta ok"; gap: 2px 12px; align-items: center;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+.ps-row.hh { background: var(--chip); }
+.ps-size { grid-area: size; font-weight: 600; }
+.ps-price { grid-area: price; font: 600 1.1rem "JetBrains Mono", ui-monospace, monospace; justify-self: end; }
+.ps-row small { grid-area: meta; color: var(--muted); font-size: .8rem; }
+.ps-ok { grid-area: ok; justify-self: end; border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 4px 10px; font-size: .82rem; }
+.ps-ok:disabled { opacity: .6; }
+.pils-form { border-top: 1px solid var(--line); padding-top: 12px; display: grid; gap: 8px; }
+.pils-form h3, .ps-recent h3 { margin: 0; font-size: .95rem; }
+.pf-sizes { display: flex; gap: 8px; }
+.pf-sizes button { flex: 1; border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 8px; font-size: .9rem; }
+.pf-sizes button[aria-checked="true"] { background: var(--text); color: var(--bg); border-color: var(--text); font-weight: 600; }
+.pf-line { display: flex; align-items: center; gap: 8px; }
+.pf-euro { font: 600 1.1rem "JetBrains Mono", ui-monospace, monospace; }
+.pf-price { width: 96px; font: 600 1.1rem "JetBrains Mono", ui-monospace, monospace; border: 1px solid var(--line); background: var(--card);
+  color: var(--text); border-radius: 10px; padding: 8px 10px; }
+.pf-go { flex: 1; border: 0; border-radius: 10px; background: var(--text); color: var(--bg); padding: 11px 12px; font-weight: 600; }
+.pf-go:disabled { opacity: .6; }
+.pf-hh { display: flex; align-items: center; gap: 6px; font-size: .9rem; }
+.pf-hh input { width: 18px; height: 18px; accent-color: var(--accent); }
+.pf-brand { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 10px; padding: 9px 10px; font-size: 16px; }
+.pf-msg { margin: 0; font-size: .88rem; min-height: 1.2em; }
+.ps-recent { margin-top: 16px; }
+.ps-recent p { margin: 6px 0 0; font-size: .85rem; color: var(--muted); }
+@media (min-width: 900px) { .pils-sheet { top: calc(var(--header-h, 70px) + 120px); } }
+.filter-btn[hidden], .icon-btn[hidden] { display: none; }
+html[data-view="map"] #summary, html[data-view="map"] #series, html[data-view="map"] #daystrip { display: none !important; }
+.pils-bar { flex-wrap: wrap; overflow: visible; padding-top: 12px; }
