@@ -113,7 +113,7 @@
     return best;
   }
   // cafés without a price: tiny and light (there are ~600), a bit bigger only when zoomed in; easy to tap via `tolerance`
-  const dotR = () => { const z = map ? map.getZoom() : 14; return z >= 17 ? 3.5 : z >= 16 ? 2.5 : z >= 14 ? 1.6 : 1; };
+  const dotR = () => 5;                                    // only search hits without a price get a dot
   const bucket = (liter) => BUCKETS.filter((b) => liter >= b).length;    // 0 cheap … 4 dear
 
   // ------------------------------------------------------------ map
@@ -159,9 +159,10 @@
     for (const p of places.values()) {
       if (q && !p.name.toLowerCase().includes(q)) continue;
       const s = score(p.id);
+      if (!s && !q) continue;          // no dots for cafés without a price (user wish Dec 2026); they show up when searched
       if (!s) {
-        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), stroke: false,
-          fillColor: "#9c968d", fillOpacity: 0.55 }).on("click", () => openPlace(p.id)).addTo(dots);
+        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), weight: 2, color: "#fff",
+          fillColor: "#7b7266", fillOpacity: 1 }).on("click", () => openPlace(p.id)).addTo(dots);
         continue;
       }
       const icon = L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0],

@@ -182,7 +182,7 @@ links land here too; internal view id stays "map"). `app.js` lazy-loads Leaflet 
 - Visitor text (café names, brands) is only ever set with textContent.
 - Design (Dec 2026, unslop direction A + B/D): calm light base map in every theme = OpenFreeMap "positron" vector
   tiles drawn by MapLibre GL 4.7.1 inside Leaflet (`site/vendor/leaflet-maplibre-gl.js`, vendored) with blue water /
-  green parks; fallback OSM raster with a CSS filter. Flat white price tags, price text in the bucket colour, no legend.
+  green parks; fallback OSM raster with a CSS filter. Flat white price tags, price text in the bucket colour, no legend; cafés without a price get no dot (only search hits do).
   Pils opens on the map (user wish Dec 2026); the second segment "Top" is a chalkboard (Caveat heading) with the ten
   cheapest, "Net gemeld" (latest reports), then the rest. No attribution over the map: it sits at the bottom of the Bewaard view
   (`#map-credits`, agreed with them by the user), and the agenda footer is hidden in the Pils view.
