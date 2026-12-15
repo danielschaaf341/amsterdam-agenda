@@ -13,7 +13,10 @@
   const SIZE_LABEL = { vaasje: tr("Vaasje"), fluitje: tr("Fluitje") };
   const BUCKETS = [12, 14, 16, 18];                         // €/l: vaasje € 3,00 · 3,50 · 4,00 · 4,50
 
-  let map = null, priced = null, dots = null, pickMarker = null;
+  let map = null, priced = null, dots = null, pickMarker = null, meMarker = null, flashId = null;
+  const OLD_DAYS = 365;                                      // a price older than a year is shown faded (user wish Dec 2026)
+  const isOld = (iso) => iso && Date.now() - new Date(iso) > OLD_DAYS * 864e5;
+  const fmtMonth = new Intl.DateTimeFormat(LOCALE, { month: "long", year: "numeric" });
   let places = new Map();          // id -> {id, name, lat, lng, user?}
   let prices = new Map();          // id -> {vaasje?:{price,n,last}, fluitje?:…, hh: {vaasje?…}}
   let loaded = null, lastFetch = 0, addMode = false;
@@ -107,7 +110,7 @@
     let best = null;
     for (const s of Object.keys(SIZES)) if (p[s]) {
       const l = perL(p[s].price, s);
-      if (!best || l < best.value) best = { value: l, liter: l, size: s, price: p[s].price,
+      if (!best || l < best.value) best = { value: l, liter: l, size: s, price: p[s].price, last: p[s].last,
         label: eur(p[s].price) + (s === "fluitje" ? " fl" : "") };
     }
     return best;
@@ -139,6 +142,15 @@
     box.replaceChildren();
     // attribution is shown at the bottom of the Bewaard view instead of over the map (agreed with them, Dec 2026)
     map = L.map(box, { zoomControl: false, attributionControl: false, tap: true }).setView(CENTER, 14);
+    const where = L.control({ position: "bottomright" });
+    where.onAdd = () => {
+      const b = el("button", { type: "button", class: "pils-locate", "aria-label": tr("Waar ben ik?"), title: tr("Waar ben ik?") });
+      b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+      L.DomEvent.disableClickPropagation(b);
+      b.addEventListener("click", () => locate(b));
+      return b;
+    };
+    where.addTo(map);
     L.control.zoom({ position: "bottomright" }).addTo(map);
     baseLayer().addTo(map);
     const canvas = L.canvas({ padding: 0.3, tolerance: 10 });
@@ -158,7 +170,11 @@
     for (const p of places.values()) {
       if (q && !p.name.toLowerCase().includes(q)) continue;
       const s = score(p.id);
-      if (!s && !q) continue;          // no dots for cafés without a price (user wish Dec 2026); they show up when searched
+      if (!s && !q) {                  // cafés without a price: a quiet grey dot, as in the first version (user wish Dec 2026)
+        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: 4.5, weight: 1.5, color: "#fff",
+          fillColor: "#9c958b", fillOpacity: 0.9 }).on("click", () => openPlace(p.id)).addTo(dots);
+        continue;
+      }
       if (!s) {
         const tag = el("span", { class: "pm pm-hit" }, el("i", { "aria-hidden": "true" }), document.createTextNode(p.name));
         L.marker([p.lat, p.lng], { icon: L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0], html: tag }),
@@ -166,7 +182,7 @@
         continue;
       }
       const icon = L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0],
-        html: `<span class="pm b${bucket(s.liter)}">${s.label}</span>` });          // label is our own number, not user text
+        html: `<span class="pm b${bucket(s.liter)}${isOld(s.last) ? " old" : ""}${p.id === flashId ? " flash" : ""}">${s.label}</span>` });   // our own number, not user text
       L.marker([p.lat, p.lng], { icon, title: p.name, riseOnHover: true, zIndexOffset: 1000 - Math.round(s.liter * 10) })
         .on("click", () => openPlace(p.id)).addTo(priced);
     }
@@ -226,7 +242,8 @@
   }
   function plainRow(r, rank) {
     const p = prices.get(r.p.id) || {};
-    const meta = [r.s ? SIZE_LABEL[r.s.size] : tr("nog geen prijs"), r.p.addr].filter(Boolean).join(" · ");
+    const meta = [r.s ? SIZE_LABEL[r.s.size] : tr("nog geen prijs"), r.s && isOld(r.s.last) ? tr("oude prijs") : null, r.p.addr]
+      .filter(Boolean).join(" · ");
     return el("button", { class: "pl-row" + (rank && rank <= 3 ? " podium" : ""), type: "button", onclick: () => openPlace(r.p.id) },
       el("span", { class: "pl-rank", text: rank ? String(rank) : "" }),
       el("span", { class: "pl-main" }, el("b", { text: r.p.name }), el("small", { text: meta })),
@@ -252,10 +269,12 @@
       const v = set[s];
       if (!v) continue;
       const n = v.n === 1 ? tr("1 melding") : `${v.n} ${tr("meldingen")}`;
-      out.push(el("div", { class: "ps-row" + (hh ? " hh" : "") },
+      const old = isOld(v.last);
+      out.push(el("div", { class: "ps-row" + (hh ? " hh" : "") + (old ? " old" : "") },
         el("span", { class: "ps-size", text: (hh ? tr("Happy hour") + " · " : "") + SIZE_LABEL[s] }),
         el("b", { class: "ps-price", text: eur(v.price) }),
-        el("small", { text: `${n} · ${tr("laatst")} ${ago(v.last)}` }),
+        el("small", { text: old ? `${n} · ${tr("laatst gemeld in")} ${fmtMonth.format(new Date(v.last))} · ${tr("misschien verouderd")}`
+          : `${n} · ${tr("laatst")} ${ago(v.last)}` }),
         ONLINE && !hh ? el("button", { class: "ps-ok", type: "button", text: tr("Klopt nog"),
           onclick: (e) => submit(id, { size: s, price: v.price, happy_hour: false, confirm: true }, e.currentTarget) }) : null));
     }
@@ -322,12 +341,39 @@
       say(tr(body.confirm ? "Bedankt, bevestigd" : "Bedankt, opgeslagen"));
       await refreshPlace(id).catch(() => {});
       feedAt = 0; await loadFeed();
+      flashId = id;                                          // the café's price tag lights up for a moment
       drawMarkers(); if (mode === "list") drawList();
-      setTimeout(() => openPlace(id), 900);
+      closeSheet();
+      const p = places.get(id);
+      if (map && p && mode === "map") map.setView([p.lat, p.lng], Math.max(map.getZoom(), 15));
+      toast(tr(body.confirm ? "Bedankt! Je hebt de prijs bevestigd." : "Bedankt! Je prijs staat op de kaart."));
+      setTimeout(() => { flashId = null; drawMarkers(); }, 4000);
     } catch (e) {
       say(tr(ERR[e.message] || ERR.net));
       btn.disabled = false;
     }
+  }
+
+  let toastTimer = null;
+  function toast(text) {
+    let t = $("#pils-toast");
+    if (!t) { t = el("div", { id: "pils-toast", class: "pils-toast", role: "status" }); document.body.append(t); }
+    t.textContent = text;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("show"), 3200);
+  }
+  // optional "where am I" button: only a blue dot on the map, nothing is stored or sent
+  function locate(btn) {
+    if (!("geolocation" in navigator)) return;
+    btn.setAttribute("aria-busy", "true");
+    navigator.geolocation.getCurrentPosition((pos) => {
+      btn.removeAttribute("aria-busy");
+      const ll = [pos.coords.latitude, pos.coords.longitude];
+      if (meMarker) meMarker.remove();
+      meMarker = L.circleMarker(ll, { radius: 7, color: "#fff", weight: 2.5, fillColor: "#2563eb", fillOpacity: 1, interactive: false }).addTo(map);
+      map.setView(ll, Math.max(map.getZoom(), 15));
+    }, () => btn.removeAttribute("aria-busy"), { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
   }
 
   // ------------------------------------------------------------ add a café that is missing
