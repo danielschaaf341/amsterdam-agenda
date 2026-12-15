@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T17:59:52+01:00",
+ "generated": "2026-12-15T20:30:35+01:00",
  "window_days": 42,
- "count": 1121,
+ "count": 1119,
  "events": [
   {
    "id": "eye-1633828",
@@ -436,20 +436,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "zwijger-working-on-it-2",
-   "title": "The Maker is Present 2: Working on it",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-15T19:00:00+01:00",
-   "url": "https://dezwijger.nl/programma/working-on-it-2",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-26-om-14.02.54-scaled.png",
-   "kind": "event",
-   "subtitle": "In Working on It bespreken we een jaar uit het leven van vier makers. Met makers Oumaima Yahiaoui, Mona de Brauwer, Menno Pasveer en Silver Tjepkema. · Studio PDZ",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
    "id": "cinetol-111714321",
    "title": "Subbacultcha X Seedlink+ Present: Jazz Lambaux + Groupie",
    "venue": "Cinetol",
@@ -457,8 +443,8 @@
    "url": "https://Cinetol.stager.co/shop/cinetol-tickets/events/111714321",
    "category": "jazz",
    "end": "2026-12-15T23:30:00+01:00",
-   "status": "sold_out",
-   "price": "€ 14,75",
+   "status": "normal",
+   "price": "€14,75",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/3117/eventpublicationitem/1457892/jazz-web-29d5.jpg",
    "kind": "event",
    "subtitle": "Jazz Lambaux + Groupie",
@@ -535,20 +521,6 @@
    "kind": "event",
    "subtitle": "Afro-Cubaanse roots, soul en r&b van Frans-Cubaanse tweeling",
    "source": "paradiso",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "bijlmerparktheater-1655-202612152000",
-   "title": "OUTCAST",
-   "venue": "Bijlmer Parktheater",
-   "start": "2026-12-15T20:00:00+01:00",
-   "url": "https://www.bijlmerparktheater.nl/agenda/outcast-8j8y",
-   "category": "theatre",
-   "status": "normal",
-   "image": "https://img.bijlmerparktheater.nl/7IC9BzNpBut4-MG7pvG0WKdnGGNw2xhOzByVBsKcBuw/c:3000:1695:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMTI5Ml9vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Poldertheater",
-   "source": "bijlmerparktheater",
    "added": "2026-12-02"
   },
   {
@@ -642,8 +614,7 @@
    "start": "2026-12-15T20:15:00+01:00",
    "url": "https://www.dekleinekomedie.nl/agenda/david-van-rosmalen-f71k",
    "category": "theatre",
-   "status": "sold_out",
-   "price": "€ 11,25–€ 26,00",
+   "status": "normal",
    "image": "https://img.dekleinekomedie.nl/fNyLbnUxJj8Bsdccl1YJBYOoZX3iQ2Hn8ijaD7oSB0Q/c:1144:647:nowe:0:0/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNzI4MV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Als ik jou was - première",
@@ -725,11 +696,10 @@
    "url": "https://www.theaterbellevue.nl/agenda/l-o-s-s3gv",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 9,50–€ 21,00",
+   "price": "€ 21,00",
    "image": "https://img.theaterbellevue.nl/i30fQL94oq2Ig5X9Hdr5HwPY0V6kX5fNCq-mYpEqSCY/c:1191:673:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMTcwMV9vcmlnLmpwZw",
    "kind": "event",
-   "free": true,
-   "subtitle": "Rory de Groot/Mezrab House of Creation · try-out | pay what you can",
+   "subtitle": "Rory de Groot/Mezrab House of Creation · première",
    "source": "bellevue",
    "added": "2026-12-02"
   },
@@ -1190,7 +1160,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-16T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -1430,11 +1400,10 @@
    "url": "https://www.theaterbellevue.nl/agenda/l-o-s-s3gv",
    "category": "theatre",
    "status": "normal",
-   "price": "€ 9,50–€ 21,00",
+   "price": "€ 21,00",
    "image": "https://img.theaterbellevue.nl/i30fQL94oq2Ig5X9Hdr5HwPY0V6kX5fNCq-mYpEqSCY/c:1191:673:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMTcwMV9vcmlnLmpwZw",
    "kind": "event",
-   "free": true,
-   "subtitle": "Rory de Groot/Mezrab House of Creation · try-out | pay what you can",
+   "subtitle": "Rory de Groot/Mezrab House of Creation · première",
    "source": "bellevue",
    "added": "2026-12-02"
   },
@@ -5414,7 +5383,7 @@
    "start": "2026-12-22T15:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800946-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
