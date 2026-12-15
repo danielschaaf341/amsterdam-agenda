@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T21:48:48+01:00",
+ "generated": "2026-12-15T22:41:04+01:00",
  "window_days": 42,
- "count": 1115,
+ "count": 1114,
  "events": [
   {
    "id": "eye-1633828",
@@ -575,21 +575,6 @@
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
-  },
-  {
-   "id": "splendor-111732461",
-   "title": "Trumpet Xmas",
-   "venue": "Splendor",
-   "start": "2026-12-15T20:15:00+01:00",
-   "url": "https://splendor.stager.co/shop/default/events/111732461",
-   "category": "music",
-   "end": "2026-12-15T22:00:00+01:00",
-   "status": "normal",
-   "price": "€ 5,00–€ 10,00",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1476032/261215-miro-and-students-0b1b.jpeg",
-   "kind": "event",
-   "source": "splendor",
-   "added": "2026-12-12"
   },
   {
    "id": "paradiso-2892764",
