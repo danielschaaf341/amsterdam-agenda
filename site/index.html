@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d6402b'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600&family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -54,6 +54,13 @@
   <p id="summary" class="summary" aria-live="polite"></p>
   <nav id="daystrip" class="daystrip" aria-label="Spring naar dag" data-t-aria></nav>
   <div id="list"></div>
+  <p id="map-credits" class="map-credits" hidden>
+    <span data-t>Kaart van de Pils-tab:</span> <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>,
+    <a href="https://openmaptiles.org" target="_blank" rel="noopener">OpenMapTiles</a>,
+    © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener"><span data-t>OpenStreetMap-bijdragers</span></a> (ODbL) ·
+    <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a> · <a href="https://maplibre.org" target="_blank" rel="noopener">MapLibre</a>.
+    <span data-t>Cafés: OpenStreetMap; prijzen: bezoekers van deze site.</span>
+  </p>
   <div id="week" hidden>
     <div class="week-nav">
       <button id="prev-week" aria-label="Vorige week" data-t-aria>‹</button>
@@ -65,8 +72,8 @@
   <section id="map-view" class="pils-view" hidden aria-label="Pils" data-t-aria>
     <div class="pils-bar">
       <div class="pils-seg" id="pils-mode" role="radiogroup" aria-label="Weergave" data-t-aria>
+        <button type="button" role="radio" data-mode="list" data-t>Top</button>
         <button type="button" role="radio" data-mode="map" data-t>Kaart</button>
-        <button type="button" role="radio" data-mode="list" data-t>Lijst</button>
       </div>
     </div>
     <input id="pils-search" class="pils-search" type="search" placeholder="Zoek café" data-t-ph autocomplete="off" enterkeyhint="search">
