@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:58:04+01:00",
+ "generated": "2026-12-15T21:12:22+01:00",
  "window_days": 42,
  "count": 1118,
  "events": [
@@ -9789,7 +9789,7 @@
    "url": "https://carre.nl/voorstelling/rufus-wainwright-metropole-orkest",
    "category": "music",
    "end": "2027-01-09T00:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "subtitle": "Wainwright Does Weill",
    "source": "carre",
@@ -11034,7 +11034,6 @@
    "category": "theatre",
    "end": "2027-01-16T20:15:00+01:00",
    "status": "sold_out",
-   "price": "€ 27,00",
    "image": "https://img.dekleinekomedie.nl/R0p3Cyv0euKXjMQhyasFEno3_gaU2AnmMZfA3zEm7XU/c:2362:1335:nowe:0:1044/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNjk5N19vcmlnLmpwZw",
    "kind": "series",
    "subtitle": "Micha Wertheim voor iedereen - reprise",
@@ -14192,6 +14191,20 @@
    "subtitle": "Toegankelijk uitgaansfeest",
    "source": "paradiso",
    "added": "2026-12-12"
+  },
+  {
+   "id": "bitterzoet-3f12026d-8b60-4e10-8b33-d36dc963efa8",
+   "title": "Buurthuis x What’s Next?",
+   "venue": "Bitterzoet",
+   "start": "2027-01-22T19:30:00+01:00",
+   "url": "https://bitterzoet.weticket.io/buurthuis-x-what-s-next",
+   "category": "music",
+   "end": "2027-01-22T22:30:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/9c9128f1-8fd8-4ea9-9427-554b2b3013391797364805-01a27b4a-6ed5-78ac-905a-d7eafddb369f.jpg",
+   "kind": "event",
+   "source": "bitterzoet",
+   "added": "2026-12-15"
   },
   {
    "id": "amsterdamalternative-23748",
