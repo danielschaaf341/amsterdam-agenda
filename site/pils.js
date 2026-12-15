@@ -112,26 +112,46 @@
     }
     return best;
   }
+  const dotR = () => (map && map.getZoom() >= 15 ? 4 : 2.5);   // cafés without a price stay quiet until you zoom in
   const bucket = (liter) => BUCKETS.filter((b) => liter >= b).length;    // 0 cheap … 4 dear
 
   // ------------------------------------------------------------ map
-  const isDark = () => /dark/.test(getComputedStyle(document.documentElement).colorScheme || "");
+  // A calm, light base map in every theme (user wish Dec 2026): OpenFreeMap "positron" with soft blue water and
+  // green parks. Without WebGL/MapLibre: OSM raster tiles, softened with a CSS filter.
+  const OSM = '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' + (EN ? " contributors" : "-bijdragers");
+  const TINT = { water: ["fill-color", "#b5dcf2"], waterway: ["line-color", "#b5dcf2"], park: ["fill-color", "#d6ecc9"],
+    landcover_wood: ["fill-color", "#cfe7c2"], background: ["background-color", "#f4f4f1"] };
+  function baseLayer() {
+    const gl = typeof L.maplibreGL === "function" && window.maplibregl && maplibregl.supported?.() !== false;
+    if (gl) {
+      const layer = L.maplibreGL({ style: "https://tiles.openfreemap.org/styles/positron", interactive: false,
+        attribution: '<a href="https://openfreemap.org">OpenFreeMap</a> · ' + OSM });
+      layer.once("add", () => {
+        const m = layer.getMaplibreMap();
+        m.once("styledata", () => { for (const [id, [prop, color]] of Object.entries(TINT)) { try { m.setPaintProperty(id, prop, color); } catch { /* layer renamed */ } } });
+      });
+      return layer;
+    }
+    $("#pils-map").classList.add("raster");
+    return L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: OSM });
+  }
   function initMap() {
     const box = $("#pils-map");
     box.replaceChildren();
-    box.classList.toggle("dark", isDark());
-    map = L.map(box, { zoomControl: true, tap: true }).setView(CENTER, 14);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' + (EN ? " contributors" : "-bijdragers"),
-    }).addTo(map);
+    map = L.map(box, { zoomControl: false, tap: true }).setView(CENTER, 14);
+    L.control.zoom({ position: "bottomright" }).addTo(map);
+    baseLayer().addTo(map);
+    const legend = L.control({ position: "bottomleft" });
+    legend.onAdd = () => el("div", { class: "pils-legend", "aria-hidden": "true" },
+      el("span", { text: tr("goedkoop") }), ...[0, 1, 2, 3, 4].map((b) => el("i", { class: "b" + b })), el("span", { text: tr("duur") }));
+    legend.addTo(map);
     const canvas = L.canvas({ padding: 0.3 });
     dots = L.layerGroup().addTo(map);
     priced = L.layerGroup().addTo(map);
     dots.options.renderer = canvas;
     map.on("click", (e) => { if (addMode) pickSpot(e.latlng); });
     map.on("contextmenu", (e) => pickSpot(e.latlng));                     // long press on phones
-    map.on("zoomend", () => box.classList.toggle("far", map.getZoom() < 14));
+    map.on("zoomend", () => { box.classList.toggle("far", map.getZoom() < 14); dots.eachLayer((d) => d.setRadius(dotR())); });
     box.classList.toggle("far", map.getZoom() < 14);
     window.addEventListener("resize", () => map && map.invalidateSize());
   }
@@ -143,8 +163,8 @@
       if (q && !p.name.toLowerCase().includes(q)) continue;
       const s = score(p.id);
       if (!s) {
-        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: 5, weight: 1.5, color: "#fff",
-          fillColor: "#8a847a", fillOpacity: 0.9 }).on("click", () => openPlace(p.id)).addTo(dots);
+        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), weight: 1, color: "#fff",
+          fillColor: "#b3ada4", fillOpacity: 1 }).on("click", () => openPlace(p.id)).addTo(dots);
         continue;
       }
       const icon = L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0],
@@ -177,7 +197,7 @@
       box.append(el("button", { class: "pl-row", type: "button", onclick: () => openPlace(r.p.id) },
         el("span", { class: "pl-rank", text: r.s ? String(i + 1) : "" }),
         el("span", { class: "pl-main" }, el("b", { text: r.p.name }), el("small", { text: meta })),
-        r.s ? el("span", { class: `pl-price b${bucket(r.s.liter)}`, text: eur(r.s.price) }) : null));
+        r.s ? el("span", { class: i < 3 && !query ? `pl-price top b${bucket(r.s.liter)}` : "pl-price", text: eur(r.s.price) }) : null));
     });
   }
 
