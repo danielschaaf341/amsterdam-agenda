@@ -18,7 +18,7 @@ const EN_TEXT = {
   "OpenStreetMap-bijdragers": "OpenStreetMap contributors",
   "Cafés: OpenStreetMap; prijzen: bezoekers van deze site.": "Bars: OpenStreetMap; prices: visitors of this site.",
   "Top": "Top",
-  "Vandaag het goedkoopst": "Cheapest today",
+  "Goedkoop bier vind je hier": "Cheap beer here",
   "vaasje 25 cl · fluitje telt naar verhouding": "vaasje 25 cl · a fluitje counts by volume",
   "Net gemeld": "Just reported",
   "Verder": "More",

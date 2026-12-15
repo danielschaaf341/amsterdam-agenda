@@ -199,8 +199,8 @@
         [el("p", { class: "pils-empty", text: tr("Geen café gevonden.") })]));
       return;
     }
-    const board = el("section", { class: "board", "aria-label": tr("Vandaag het goedkoopst") },
-      el("h2", { text: tr("Vandaag het goedkoopst") }), el("p", { class: "board-sub", text: tr("vaasje 25 cl · fluitje telt naar verhouding") }));
+    const board = el("section", { class: "board", "aria-label": tr("Goedkoop bier vind je hier") },
+      el("h2", { text: tr("Goedkoop bier vind je hier") }), el("p", { class: "board-sub", text: tr("vaasje 25 cl · fluitje telt naar verhouding") }));
     if (!list.length) board.append(el("p", { class: "board-empty", text: tr("Nog niets op het bord.") }),
       el("p", { class: "board-sub", text: tr(ONLINE ? "Tik op + en zet de eerste prijs erop." : "Prijzen toevoegen kan binnenkort.") }));
     list.slice(0, 10).forEach((r, i) => board.append(el("button", { class: "board-line" + (i === 0 ? " first" : ""), type: "button",
