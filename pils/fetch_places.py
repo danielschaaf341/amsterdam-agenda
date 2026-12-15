@@ -30,21 +30,26 @@ def main() -> int:
         try:
             r = requests.post(url, data={"data": QUERY}, headers={"User-Agent": UA}, timeout=120)
             r.raise_for_status()
+            elements = r.json()["elements"]
             break
-        except requests.RequestException as e:
+        except (requests.RequestException, ValueError, KeyError) as e:
             last = e
             print(f"{url}: {e}", file=sys.stderr)
     else:
         raise SystemExit(f"no Overpass mirror answered: {last}")
     places = []
-    for el in r.json()["elements"]:
+    for el in elements:
         t = el.get("tags", {})
         lat = el.get("lat", el.get("center", {}).get("lat"))
         lon = el.get("lon", el.get("center", {}).get("lon"))
         if lat is None or lon is None or not t.get("name"):
             continue
-        places.append({"id": f"osm-{el['type'][0]}{el['id']}", "name": t["name"].strip(),
-                       "lat": round(lat, 6), "lng": round(lon, 6), "kind": t.get("amenity")})
+        street = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
+        place = {"id": f"osm-{el['type'][0]}{el['id']}", "name": t["name"].strip(),
+                 "lat": round(lat, 6), "lng": round(lon, 6), "kind": t.get("amenity")}
+        if street:
+            place["addr"] = street
+        places.append(place)
     places.sort(key=lambda p: p["name"].lower())
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"source": "© OpenStreetMap contributors, ODbL", "places": places},

@@ -819,3 +819,11 @@ html[data-view="map"] .foot { display: none; }   /* Pils: no agenda footer (subs
 /* price tags a bit bigger and the same size when zoomed out (user wish Dec 2026) */
 .pm { font-size: 14px; padding: 4px 8px; font-weight: 600; }
 .pils-map.far .pm { font-size: 13px; padding: 3px 7px; }
+/* search results: price in front, address under the name; search hits on the map as name tags */
+.cafe-row { grid-template-columns: 72px 1fr; }
+.cr-price { font: 600 .95rem "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; color: var(--text); }
+.cr-price.none { color: var(--muted); font-weight: 400; }
+.pm.pm-hit { color: #1f1b16; font-family: "Instrument Sans", system-ui, sans-serif; font-size: 13px; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.25), 0 0 0 1.5px #1f1b16; }
+.pm.pm-hit i { width: 8px; height: 8px; border-radius: 50%; background: #1f1b16; }
+.cafe-row.no-price { grid-template-columns: 1fr; }

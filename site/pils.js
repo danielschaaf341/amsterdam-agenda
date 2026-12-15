@@ -113,7 +113,6 @@
     return best;
   }
   // cafés without a price: tiny and light (there are ~600), a bit bigger only when zoomed in; easy to tap via `tolerance`
-  const dotR = () => 5;                                    // only search hits without a price get a dot
   const bucket = (liter) => BUCKETS.filter((b) => liter >= b).length;    // 0 cheap … 4 dear
 
   // ------------------------------------------------------------ map
@@ -148,7 +147,7 @@
     dots.options.renderer = canvas;
     map.on("click", (e) => { if (addMode) pickSpot(e.latlng); });
     map.on("contextmenu", (e) => pickSpot(e.latlng));                     // long press on phones
-    map.on("zoomend", () => { box.classList.toggle("far", map.getZoom() < 14); dots.eachLayer((d) => d.setRadius(dotR())); });
+    map.on("zoomend", () => box.classList.toggle("far", map.getZoom() < 14));
     box.classList.toggle("far", map.getZoom() < 14);
     window.addEventListener("resize", () => map && map.invalidateSize());
   }
@@ -161,8 +160,9 @@
       const s = score(p.id);
       if (!s && !q) continue;          // no dots for cafés without a price (user wish Dec 2026); they show up when searched
       if (!s) {
-        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), weight: 2, color: "#fff",
-          fillColor: "#7b7266", fillOpacity: 1 }).on("click", () => openPlace(p.id)).addTo(dots);
+        const tag = el("span", { class: "pm pm-hit" }, el("i", { "aria-hidden": "true" }), document.createTextNode(p.name));
+        L.marker([p.lat, p.lng], { icon: L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0], html: tag }),
+          title: p.name, zIndexOffset: 2000 }).on("click", () => openPlace(p.id)).addTo(dots);
         continue;
       }
       const icon = L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0],
@@ -197,7 +197,7 @@
     const box = $("#pils-list");
     const list = rows();
     if (query) {                                            // searching: a plain list of matching cafés
-      box.replaceChildren(...(list.length ? list.slice(0, 60).map((r) => plainRow(r)) :
+      box.replaceChildren(...(list.length ? list.slice(0, 60).map((r) => cafeRow(r.p, () => openPlace(r.p.id))) :
         [el("p", { class: "pils-empty", text: tr("Geen café gevonden.") })]));
       return;
     }
@@ -219,6 +219,14 @@
         el("small", { text: since(f.created_at) })))));
     if (list.length > 10) parts.push(el("h2", { class: "pl-head", text: tr("Verder") }), ...list.slice(10, 200).map((r, i) => plainRow(r, i + 11)));
     box.replaceChildren(...parts);
+  }
+  // a café in a search result: price in front when we have one, address under the name
+  function cafeRow(p, onclick) {
+    const sc = score(p.id);
+    return el("button", { class: "pl-row cafe-row" + (sc ? "" : " no-price"), type: "button", onclick },
+      sc ? el("span", { class: "cr-price", text: sc.label }) : null,
+      el("span", { class: "pl-main" }, el("b", { text: p.name }),
+        el("small", { text: p.addr || (p.user ? tr("Toegevoegd door een bezoeker") : tr("adres onbekend")) })));
   }
   function plainRow(r, rank) {
     const p = prices.get(r.p.id) || {};
@@ -267,7 +275,7 @@
     sheet(
       el("h2", { class: "ps-title", text: p.name }),
       el("p", { class: "ps-sub" },
-        el("span", { text: p.user ? tr("Toegevoegd door een bezoeker") : "OpenStreetMap" }),
+        el("span", { text: p.addr || (p.user ? tr("Toegevoegd door een bezoeker") : "OpenStreetMap") }),
         document.createTextNode(" · "),
         el("a", { href: mapsLink(p), target: "_blank", rel: "noopener", text: tr("Route") })),
       rowsEl.length ? el("div", { class: "ps-prices" }, ...rowsEl)
@@ -382,9 +390,7 @@
         const q = find.value.trim().toLowerCase();
         const hits = q.length < 2 ? [] : [...places.values()].filter((p) => p.name.toLowerCase().includes(q))
           .sort((a, b) => a.name.toLowerCase().indexOf(q) - b.name.toLowerCase().indexOf(q) || a.name.localeCompare(b.name, LOCALE)).slice(0, 12);
-        results.replaceChildren(...hits.map((p) => el("button", { class: "pl-row", type: "button", onclick: () => openPlace(p.id, true) },
-          el("span", { class: "pl-rank", text: "" }), el("span", { class: "pl-main" }, el("b", { text: p.name }),
-            el("small", { text: score(p.id) ? score(p.id).label : tr("nog geen prijs") })))));
+        results.replaceChildren(...hits.map((p) => cafeRow(p, () => openPlace(p.id, true))));
       } });
     sheet(el("h2", { class: "ps-title", text: tr("Prijs toevoegen") }),
       el("p", { class: "ps-sub", text: tr("Kies het café, of tik een café op de kaart aan.") }), find, results,

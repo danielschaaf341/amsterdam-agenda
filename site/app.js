@@ -14,6 +14,7 @@ const EN = LANG === "en";
 const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
   // Pils (Dec 2026)
+  "adres onbekend": "address unknown",
   "Kaart van de Pils-tab:": "Map in the Beer tab:",
   "OpenStreetMap-bijdragers": "OpenStreetMap contributors",
   "Cafés: OpenStreetMap; prijzen: bezoekers van deze site.": "Bars: OpenStreetMap; prices: visitors of this site.",
