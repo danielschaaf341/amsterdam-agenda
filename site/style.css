@@ -827,3 +827,14 @@ html[data-view="map"] .foot { display: none; }   /* Pils: no agenda footer (subs
   display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.25), 0 0 0 1.5px #1f1b16; }
 .pm.pm-hit i { width: 8px; height: 8px; border-radius: 50%; background: #1f1b16; }
 .cafe-row.no-price { grid-template-columns: 1fr; }
+/* Top: a plain ranked list (no chalkboard) – big mono rank, colour only on the podium prices */
+.pils-search[hidden] { display: none; }
+.pl-title { font-size: 1.25rem; margin-top: 12px; }
+.pl-top .pl-row { grid-template-columns: 40px 1fr auto; }
+.pl-top .pl-rank, .pl-row.podium .pl-rank { font: 600 1.4rem/1 "JetBrains Mono", ui-monospace, monospace; color: var(--muted); }
+.pl-row.podium .pl-rank { color: var(--text); }
+.pl-row .pl-price { font: 600 1.05rem "JetBrains Mono", ui-monospace, monospace; background: none; padding: 0; }
+.pl-row.podium .pl-price.b0 { color: var(--b0); } .pl-row.podium .pl-price.b1 { color: var(--b1); }
+.pl-row.podium .pl-price.b2 { color: var(--b2); } .pl-row.podium .pl-price.b3 { color: var(--b3); }
+.pl-row.podium .pl-price.b4 { color: var(--b4); }
+.pl-row.podium .pl-price { background: none !important; }

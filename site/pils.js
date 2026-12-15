@@ -201,15 +201,11 @@
         [el("p", { class: "pils-empty", text: tr("Geen café gevonden.") })]));
       return;
     }
-    const board = el("section", { class: "board", "aria-label": tr("Goedkoop bier vind je hier") },
-      el("h2", { text: tr("Goedkoop bier vind je hier") }), el("p", { class: "board-sub", text: tr("vaasje 25 cl · fluitje telt naar verhouding") }));
-    if (!list.length) board.append(el("p", { class: "board-empty", text: tr("Nog niets op het bord.") }),
-      el("p", { class: "board-sub", text: tr(ONLINE ? "Tik op + en zet de eerste prijs erop." : "Prijzen toevoegen kan binnenkort.") }));
-    list.slice(0, 10).forEach((r, i) => board.append(el("button", { class: "board-line" + (i === 0 ? " first" : ""), type: "button",
-      onclick: () => openPlace(r.p.id) },
-      el("span", { class: "bl-name", text: r.p.name }), el("span", { class: "bl-dots", "aria-hidden": "true" }),
-      el("span", { class: "bl-price", text: eur(r.s.price) }), r.s.size === "fluitje" ? el("span", { class: "bl-fl", text: "fl" }) : null)));
-    const parts = [board];
+    // a plain top list (user wish Dec 2026: no chalkboard): ten cheapest, then "Net gemeld", then the rest
+    const parts = [el("h2", { class: "pl-head pl-title", text: tr("Goedkoop bier vind je hier") }),
+      el("p", { class: "pl-note", text: tr("Vaasje 25 cl · een fluitje telt naar verhouding") })];
+    if (!list.length) parts.push(el("p", { class: "pils-empty", text: tr(ONLINE ? "Nog geen prijzen. Tik op + om de eerste toe te voegen." : "Nog geen prijzen.") }));
+    else parts.push(el("div", { class: "pl-top" }, ...list.slice(0, 10).map((r, i) => plainRow(r, i + 1))));
     const recent = feed.filter((f) => places.has(f.place_id)).slice(0, 6);
     if (recent.length) parts.push(el("h2", { class: "pl-head", text: tr("Net gemeld") }), el("div", { class: "pl-feed" },
       ...recent.map((f) => el("button", { type: "button", class: "pf-item", onclick: () => openPlace(f.place_id) },
@@ -230,11 +226,11 @@
   }
   function plainRow(r, rank) {
     const p = prices.get(r.p.id) || {};
-    const meta = r.s ? [SIZE_LABEL[r.s.size], ago(p[r.s.size].last)].join(" · ") : tr("nog geen prijs");
-    return el("button", { class: "pl-row", type: "button", onclick: () => openPlace(r.p.id) },
+    const meta = [r.s ? SIZE_LABEL[r.s.size] : tr("nog geen prijs"), r.p.addr].filter(Boolean).join(" · ");
+    return el("button", { class: "pl-row" + (rank && rank <= 3 ? " podium" : ""), type: "button", onclick: () => openPlace(r.p.id) },
       el("span", { class: "pl-rank", text: rank ? String(rank) : "" }),
       el("span", { class: "pl-main" }, el("b", { text: r.p.name }), el("small", { text: meta })),
-      r.s ? el("span", { class: "pl-price", text: r.s.label }) : null);
+      r.s ? el("span", { class: "pl-price" + (rank && rank <= 3 ? ` b${bucket(r.s.liter)}` : ""), text: r.s.label }) : null);
   }
 
   // ------------------------------------------------------------ café sheet
@@ -377,6 +373,8 @@
     document.querySelectorAll("#pils-mode button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
     $("#pils-map").hidden = m !== "map";
     $("#pils-list").hidden = m !== "list";
+    $("#pils-search").hidden = m !== "map";                  // the top list has no search bar (user wish Dec 2026)
+    if (m === "list" && query) { query = ""; $("#pils-search").value = ""; drawMarkers(); }
     if (m === "map" && map) requestAnimationFrame(() => map.invalidateSize());
     if (m === "list") { drawList(); loadFeed().then(() => mode === "list" && !query && drawList()); }
   }
