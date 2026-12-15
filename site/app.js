@@ -14,6 +14,11 @@ const EN = LANG === "en";
 const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
   // Pils (Dec 2026)
+  "Goedkoopste pils": "Cheapest beer",
+  "Een fluitje telt naar verhouding: 20 cl tegen 25 cl voor een vaasje.": "A fluitje counts by volume: 20 cl against 25 cl for a vaasje.",
+  "Nog geen prijzen. Tik op + om de eerste toe te voegen.": "No prices yet. Tap + to add the first one.",
+  "Kies het café, of tik een café op de kaart aan.": "Pick the bar, or tap one on the map.",
+  "Café staat er niet bij? Zet het op de kaart": "Bar not listed? Put it on the map",
   "Pils": "Beer",
   "Wat kost een vaasje?": "What does a beer cost?",
   "Vaasje": "Vaasje",
@@ -588,6 +593,7 @@ function renderChrome() {
   if (state.search) pill(`“${state.search}”`, () => { state.search = ""; $("#search").value = ""; });
   box.hidden = !box.childElementCount || state.view === "saved" || state.view === "map";
   $("#filter-tab").hidden = $("#search-btn").hidden = state.view === "map";   // agenda filters don't apply to Pils
+  $("#pils-plus").hidden = state.view !== "map";
   const done = $("#fs-done");
   if (state.view === "map") done.textContent = tr("Toon op de kaart");
   else { const c = visibleCount(); done.textContent = `${EN ? "Show" : "Toon"} ${c} event${c === 1 ? "" : "s"}`; }
@@ -755,6 +761,7 @@ function bind() {
     state.view = v; store.set("view", v); render(); window.scrollTo({ top: 0 });
   });
   $("#filter-tab").addEventListener("click", () => openSheet($("#filter-sheet").hidden));
+  $("#pils-plus").addEventListener("click", () => { renderMapView(); mapReady && mapReady.then(() => window.PilsMap.add()); });
   bindSheetSwipe();
   $("#sheet-backdrop").addEventListener("click", () => openSheet(false));
   $("#fs-done").addEventListener("click", () => { openSheet(false); window.scrollTo({ top: 0 }); });

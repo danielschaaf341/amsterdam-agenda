@@ -753,3 +753,9 @@ html[data-view="map"] main { max-width: none; padding-bottom: 0; }
 .filter-btn[hidden], .icon-btn[hidden] { display: none; }
 html[data-view="map"] #summary, html[data-view="map"] #series, html[data-view="map"] #daystrip { display: none !important; }
 .pils-bar { flex-wrap: wrap; overflow: visible; padding-top: 12px; }
+.pl-note { margin: -4px 0 8px; color: var(--muted); font-size: .82rem; }
+.pils-plus[hidden] { display: none; }
+.pils-plus { background: var(--text); color: var(--bg); border-color: var(--text); }
+.pa-results { margin: 8px 0; }
+.pa-new { width: 100%; margin-top: 8px; padding: 10px; }
+.pils-search { margin-top: 0; }

@@ -15,7 +15,8 @@ toevoegen (zonder account); niemand kan iets wijzigen of wissen. Jij modereert a
 | Koppeling | `site/pils/config.js` (`api` + publieke `key`) |
 | Wakker houden | de dagelijkse workflow roept de database één keer aan (gratis Supabase pauzeert na een week stilte) |
 
-Geen pint: die is per ml bijna altijd goedkoper en maakt de vergelijking scheef.
+Geen pint: die is per ml bijna altijd goedkoper en maakt de vergelijking scheef. De ranglijst rekent een fluitje
+naar verhouding (prijs per liter), maar toont gewoon de echte prijs. Toevoegen gaat via de + rechtsboven.
 
 ## Eenmalig instellen (± 5 minuten)
 

@@ -12,14 +12,12 @@
   const SIZES = { vaasje: 250, fluitje: 200 };              // ml; no pint (always cheaper per ml, user wish Dec 2026)
   const SIZE_LABEL = { vaasje: tr("Vaasje"), fluitje: tr("Fluitje") };
   const BUCKETS = [12, 14, 16, 18];                         // €/l: vaasje € 3,00 · 3,50 · 4,00 · 4,50
-  const NEAR_M = 1200;
 
-  let map = null, priced = null, dots = null, meMarker = null, pickMarker = null;
+  let map = null, priced = null, dots = null, pickMarker = null;
   let places = new Map();          // id -> {id, name, lat, lng, user?}
   let prices = new Map();          // id -> {vaasje?:{price,n,last}, fluitje?:…, hh: {vaasje?…}}
-  let loaded = null, lastFetch = 0, me = null, addMode = false;
+  let loaded = null, lastFetch = 0, addMode = false;
   let mode = store.get("pilsMode", "map");                  // map | list
-  let sort = store.get("pilsSort", "vaasje");                // vaasje | liter
   let query = "";
 
   const el = (tag, props = {}, ...kids) => {
@@ -40,11 +38,6 @@
     const d = Math.floor((Date.now() - new Date(iso)) / 864e5);
     return d <= 0 ? tr("vandaag") : d === 1 ? tr("gisteren") : fmtDate.format(new Date(iso));
   };
-  const dist = (a, b) => {                                  // metres, good enough inside one city
-    const k = Math.PI / 180, x = (b.lng - a.lng) * k * Math.cos((a.lat + b.lat) / 2 * k), y = (b.lat - a.lat) * k;
-    return Math.round(Math.sqrt(x * x + y * y) * 6371000);
-  };
-  const fmtDist = (m) => m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1).replace(".", ",")} km`;
 
   // ------------------------------------------------------------ data
   function headers(extra = {}) {
@@ -106,15 +99,16 @@
     net: "Opslaan lukte niet. Probeer het later opnieuw.",
   };
 
-  // what one café scores in the current sort: vaasje price, or the cheapest €/l of the sizes we know
+  // a café's best deal: the size (vaasje/fluitje) with the lowest price per litre, so a cheap-looking fluitje
+  // doesn't beat a fair vaasje (user wish Dec 2026). Shown as the real price; "fl" marks a fluitje.
   function score(id) {
     const p = prices.get(id);
     if (!p) return null;
-    if (sort === "vaasje") return p.vaasje ? { value: p.vaasje.price, label: eur(p.vaasje.price), liter: perL(p.vaasje.price, "vaasje"), size: "vaasje" } : null;
     let best = null;
     for (const s of Object.keys(SIZES)) if (p[s]) {
       const l = perL(p[s].price, s);
-      if (!best || l < best.value) best = { value: l, label: `${eur(l).replace(",00", "")}/l`, liter: l, size: s };
+      if (!best || l < best.value) best = { value: l, liter: l, size: s, price: p[s].price,
+        label: eur(p[s].price) + (s === "fluitje" ? " fl" : "") };
     }
     return best;
   }
@@ -163,38 +157,27 @@
   // ------------------------------------------------------------ list
   function rows() {
     const q = query.toLowerCase();
-    let out = [...places.values()].filter((p) => !q || p.name.toLowerCase().includes(q))
-      .map((p) => ({ p, s: score(p.id), d: me ? dist(me, p) : null }));
+    let out = [...places.values()].filter((p) => !q || p.name.toLowerCase().includes(q)).map((p) => ({ p, s: score(p.id) }));
     if (!q) out = out.filter((r) => r.s);
-    if (me && !q) {
-      let near = out.filter((r) => r.d <= NEAR_M);
-      if (near.length < 5) near = out.filter((r) => r.d <= NEAR_M * 2);
-      out = near;
-    }
-    return out.sort((a, b) => (a.s ? a.s.value : 1e9) - (b.s ? b.s.value : 1e9) || (a.d ?? 0) - (b.d ?? 0)
-      || a.p.name.localeCompare(b.p.name, LOCALE));
+    return out.sort((a, b) => (a.s ? a.s.value : 1e9) - (b.s ? b.s.value : 1e9) || a.p.name.localeCompare(b.p.name, LOCALE));
   }
   function drawList() {
     const box = $("#pils-list");
     const list = rows();
-    box.replaceChildren();
-    const head = me && !query ? (EN ? `Cheapest within ${fmtDist(list.length && list.at(-1).d > NEAR_M ? NEAR_M * 2 : NEAR_M)}`
-      : `Goedkoopst binnen ${fmtDist(list.length && list.at(-1).d > NEAR_M ? NEAR_M * 2 : NEAR_M)}`)
-      : tr(sort === "liter" ? "Goedkoopst per liter" : "Goedkoopste vaasje");
-    box.append(el("h2", { class: "pl-head", text: head }));
+    box.replaceChildren(el("h2", { class: "pl-head", text: tr("Goedkoopste pils") }),
+      el("p", { class: "pl-note", text: tr("Een fluitje telt naar verhouding: 20 cl tegen 25 cl voor een vaasje.") }));
     if (!list.length) {
       box.append(el("p", { class: "pils-empty", text: tr(query ? "Geen café gevonden." :
-        ONLINE ? "Nog geen prijzen hier. Tik op een café op de kaart en voeg de eerste toe." : "Nog geen prijzen.") }));
+        ONLINE ? "Nog geen prijzen. Tik op + om de eerste toe te voegen." : "Nog geen prijzen.") }));
       return;
     }
     list.slice(0, 200).forEach((r, i) => {
       const p = prices.get(r.p.id) || {};
-      const sizeTxt = r.s ? (sort === "liter" ? `${SIZE_LABEL[r.s.size]} ${eur(p[r.s.size].price)}` : SIZE_LABEL.vaasje) : tr("nog geen prijs");
-      const meta = [sizeTxt, r.s && p[r.s.size] ? ago(p[r.s.size].last) : null, r.d != null ? fmtDist(r.d) : null].filter(Boolean).join(" · ");
+      const meta = r.s ? [SIZE_LABEL[r.s.size], ago(p[r.s.size].last)].join(" · ") : tr("nog geen prijs");
       box.append(el("button", { class: "pl-row", type: "button", onclick: () => openPlace(r.p.id) },
         el("span", { class: "pl-rank", text: r.s ? String(i + 1) : "" }),
         el("span", { class: "pl-main" }, el("b", { text: r.p.name }), el("small", { text: meta })),
-        r.s ? el("span", { class: `pl-price b${bucket(r.s.liter)}`, text: r.s.label }) : null));
+        r.s ? el("span", { class: `pl-price b${bucket(r.s.liter)}`, text: eur(r.s.price) }) : null));
     });
   }
 
@@ -220,13 +203,13 @@
       out.push(el("div", { class: "ps-row" + (hh ? " hh" : "") },
         el("span", { class: "ps-size", text: (hh ? tr("Happy hour") + " · " : "") + SIZE_LABEL[s] }),
         el("b", { class: "ps-price", text: eur(v.price) }),
-        el("small", { text: `${n} · ${tr("laatst")} ${ago(v.last)} · ${eur(perL(v.price, s)).replace(",00", "")}/l` }),
+        el("small", { text: `${n} · ${tr("laatst")} ${ago(v.last)}` }),
         ONLINE && !hh ? el("button", { class: "ps-ok", type: "button", text: tr("Klopt nog"),
           onclick: (e) => submit(id, { size: s, price: v.price, happy_hour: false, confirm: true }, e.currentTarget) }) : null));
     }
     return out;
   }
-  async function openPlace(id) {
+  async function openPlace(id, focusPrice = false) {
     const p = places.get(id);
     if (!p) return;
     if (map) map.panTo([p.lat, p.lng], { animate: true });
@@ -243,6 +226,7 @@
         : el("p", { class: "ps-none", text: tr("Nog geen prijs. Weet jij wat een vaasje hier kost?") }),
       ONLINE ? form(id) : el("p", { class: "ps-none", text: tr("Prijzen toevoegen kan binnenkort.") }),
       recent);
+    if (focusPrice) setTimeout(() => $("#pils-sheet .pf-price")?.focus(), 50);
     if (ONLINE) {
       try {
         const list = await api(`/pils_recent?place_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=6`);
@@ -296,7 +280,6 @@
   // ------------------------------------------------------------ add a café that is missing
   function setAddMode(on) {
     addMode = on;
-    $("#pils-add").setAttribute("aria-pressed", String(on));
     $("#pils-note").textContent = on ? tr("Tik op de kaart waar het café zit.") : "";
     $("#pils-note").hidden = !on;
     if (on && mode !== "map") setMode("map");
@@ -340,38 +323,31 @@
     if (m === "map" && map) requestAnimationFrame(() => map.invalidateSize());
     if (m === "list") drawList();
   }
-  function setSort(s) {
-    sort = s; store.set("pilsSort", s);
-    document.querySelectorAll("#pils-sort button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.sort === s)));
-    drawMarkers(); if (mode === "list") drawList();
-  }
-  function locate() {
-    const btn = $("#pils-near");
-    if (!("geolocation" in navigator)) { btn.textContent = tr("Locatie niet beschikbaar"); return; }
-    btn.setAttribute("aria-busy", "true");
-    navigator.geolocation.getCurrentPosition((pos) => {
-      btn.removeAttribute("aria-busy");
-      me = { lat: pos.coords.latitude, lng: pos.coords.longitude };       // stays in this page, never sent anywhere
-      btn.setAttribute("aria-pressed", "true");
-      if (meMarker) meMarker.remove();
-      if (map) {
-        meMarker = L.circleMarker([me.lat, me.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#2563eb", fillOpacity: 1 }).addTo(map);
-        map.setView([me.lat, me.lng], 15);
-      }
-      setMode("list");
-    }, () => { btn.removeAttribute("aria-busy"); btn.textContent = tr("Locatie geweigerd"); }, { enableHighAccuracy: true, timeout: 10000 });
+  // the + in the header: pick a café (search by name) and add a price, or put a missing café on the map
+  function openAdd() {
+    if (!ONLINE) { sheet(el("h2", { class: "ps-title", text: tr("Prijs toevoegen") }),
+      el("p", { class: "ps-none", text: tr("Prijzen toevoegen kan binnenkort.") })); return; }
+    const results = el("div", { class: "pa-results" });
+    const find = el("input", { class: "pf-brand", type: "search", placeholder: tr("Zoek café"), autocomplete: "off",
+      enterkeyhint: "search", oninput: () => {
+        const q = find.value.trim().toLowerCase();
+        const hits = q.length < 2 ? [] : [...places.values()].filter((p) => p.name.toLowerCase().includes(q))
+          .sort((a, b) => a.name.toLowerCase().indexOf(q) - b.name.toLowerCase().indexOf(q) || a.name.localeCompare(b.name, LOCALE)).slice(0, 12);
+        results.replaceChildren(...hits.map((p) => el("button", { class: "pl-row", type: "button", onclick: () => openPlace(p.id, true) },
+          el("span", { class: "pl-rank", text: "" }), el("span", { class: "pl-main" }, el("b", { text: p.name }),
+            el("small", { text: score(p.id) ? score(p.id).label : tr("nog geen prijs") })))));
+      } });
+    sheet(el("h2", { class: "ps-title", text: tr("Prijs toevoegen") }),
+      el("p", { class: "ps-sub", text: tr("Kies het café, of tik een café op de kaart aan.") }), find, results,
+      el("button", { class: "ps-ok pa-new", type: "button", text: tr("Café staat er niet bij? Zet het op de kaart"),
+        onclick: () => { closeSheet(); setAddMode(true); } }));
+    setTimeout(() => find.focus(), 50);
   }
   let bound = false;
   function bind() {
     if (bound) return;
     bound = true;
     $("#pils-mode").addEventListener("click", (e) => { const m = e.target.closest("button")?.dataset.mode; if (m) setMode(m); });
-    $("#pils-sort").addEventListener("click", (e) => { const s = e.target.closest("button")?.dataset.sort; if (s) setSort(s); });
-    $("#pils-near").addEventListener("click", () => {
-      if (me) { me = null; $("#pils-near").setAttribute("aria-pressed", "false"); if (meMarker) { meMarker.remove(); meMarker = null; } drawList(); return; }
-      locate();
-    });
-    $("#pils-add").addEventListener("click", () => setAddMode(!addMode));
     $("#pils-search").addEventListener("input", (e) => {
       query = e.target.value.trim();
       drawMarkers(); if (mode === "list") drawList();
@@ -381,12 +357,10 @@
       }
     });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeSheet(); setAddMode(false); } });
-    $("#pils-add").hidden = !ONLINE;
   }
 
   async function render() {
     bind();
-    setSort(sort);
     try { await load(); } catch (e) {
       console.error(e);
       $("#pils-note").hidden = false;
@@ -399,5 +373,5 @@
     requestAnimationFrame(() => map.invalidateSize());
   }
 
-  window.PilsMap = { render };
+  window.PilsMap = { render, add: () => { if (!$("#pils-sheet").hidden && addMode) return; setAddMode(false); openAdd(); } };
 })();

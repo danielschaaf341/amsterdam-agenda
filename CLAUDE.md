@@ -168,13 +168,15 @@ map was hardly used – it is kept on branch `bewaard/eventkaart-2026-12` to res
 links land here too; internal view id stays "map"). `app.js` lazy-loads Leaflet 1.9.4 + `site/pils/config.js` +
 `site/pils.js`. Agenda filters/search are hidden in this view. Details and setup: `pils/README.md`.
 - Cafés: `site/pils/places.json` (OSM amenity=bar|pub|biergarten with a name, seeded once by `pils/fetch_places.py`;
-  ODbL attribution) + cafés visitors add (Supabase `places`, long-press or "+ Café").
+  ODbL attribution) + cafés visitors add (Supabase `places`).
 - Prices: Supabase (`pils/schema.sql`): anyone may INSERT (no accounts), nobody may update/delete; the owner sets
   `hidden = true` afterwards. Sizes vaasje 25 cl (default) and fluitje 20 cl only – no pint (always cheaper per ml).
   Price € 1–15, happy-hour flag, optional brand, "Klopt nog" = a confirming report. Limits in a trigger: 20/hour per
   IP hash, same café+size once per 10 min, 5 new cafés/hour. Map/list show `pils_prices` = median (percentile_disc)
-  of the last 10 visible reports per café/size within 18 months. Sort "Vaasje" or "Per liter"; "In de buurt" uses
-  the phone's location only in the page. Colour buckets in €/l: < 12, 14, 16, 18, ≥ 18.
+  of the last 10 visible reports per café/size within 18 months. Ranking/colour use price per litre of the café's best
+  size (so a fluitje counts by volume) but show the real price ("fl" = fluitje); no per-litre toggle, no "nearby"
+  (user wish Dec 2026). Colour buckets in €/l: < 12, 14, 16, 18, ≥ 18. Adding = the "+" in the header (search a
+  café → price form; "Café staat er niet bij?" → tap the map; long-press works too).
 - `site/pils/config.js` holds the REST base + public anon key (safe to publish); empty = read-only cafés.
   The update workflow pings the API daily so the free project doesn't pause.
 - Visitor text (café names, brands) is only ever set with textContent.
