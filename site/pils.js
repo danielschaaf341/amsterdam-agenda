@@ -112,7 +112,8 @@
     }
     return best;
   }
-  const dotR = () => (map && map.getZoom() >= 15 ? 4 : 2.5);   // cafés without a price stay quiet until you zoom in
+  // cafés without a price: tiny and light (there are ~600), a bit bigger only when zoomed in; easy to tap via `tolerance`
+  const dotR = () => { const z = map ? map.getZoom() : 14; return z >= 17 ? 3.5 : z >= 16 ? 2.5 : z >= 14 ? 1.6 : 1; };
   const bucket = (liter) => BUCKETS.filter((b) => liter >= b).length;    // 0 cheap … 4 dear
 
   // ------------------------------------------------------------ map
@@ -141,7 +142,7 @@
     map = L.map(box, { zoomControl: false, attributionControl: false, tap: true }).setView(CENTER, 14);
     L.control.zoom({ position: "bottomright" }).addTo(map);
     baseLayer().addTo(map);
-    const canvas = L.canvas({ padding: 0.3 });
+    const canvas = L.canvas({ padding: 0.3, tolerance: 10 });
     dots = L.layerGroup().addTo(map);
     priced = L.layerGroup().addTo(map);
     dots.options.renderer = canvas;
@@ -159,8 +160,8 @@
       if (q && !p.name.toLowerCase().includes(q)) continue;
       const s = score(p.id);
       if (!s) {
-        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), weight: 1, color: "#fff",
-          fillColor: "#b3ada4", fillOpacity: 1 }).on("click", () => openPlace(p.id)).addTo(dots);
+        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), stroke: false,
+          fillColor: "#9c968d", fillOpacity: 0.55 }).on("click", () => openPlace(p.id)).addTo(dots);
         continue;
       }
       const icon = L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0],
