@@ -167,8 +167,10 @@ Crowd-sourced beer prices: "what does a vaasje cost in every café in Amsterdam"
 map was hardly used – it is kept on branch `bewaard/eventkaart-2026-12` to restore). `?view=pils` (old `?view=kaart`
 links land here too; internal view id stays "map"). `app.js` lazy-loads Leaflet 1.9.4 + `site/pils/config.js` +
 `site/pils.js`. Agenda filters/search are hidden in this view. Details and setup: `pils/README.md`.
-- Cafés: `site/pils/places.json` (OSM amenity=bar|pub|biergarten with a name, seeded once by `pils/fetch_places.py`;
-  ODbL attribution) + cafés visitors add (Supabase `places`).
+- Cafés: `site/pils/places.json` (~770; OSM amenity=bar|pub|biergarten|nightclub + craft=brewery with a name, plus
+  the agenda's own venues from venues.json – Pllek, Paradiso, … are often tagged restaurant/theatre in OSM – with
+  id "u-"+uuid5; seeded by `pils/fetch_places.py`, OSM addr:* → "addr"; ODbL attribution) + cafés visitors add
+  (Supabase `places`). The header button reads "+ Plek toevoegen".
 - Prices: Supabase (`pils/schema.sql`): anyone may INSERT (no accounts), nobody may update/delete; the owner sets
   `hidden = true` afterwards. Sizes vaasje 25 cl (default) and fluitje 20 cl only – no pint (always cheaper per ml).
   Price € 1–15, happy-hour flag, optional brand, "Klopt nog" = a confirming report. Limits in a trigger: 20/hour per

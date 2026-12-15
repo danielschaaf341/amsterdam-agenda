@@ -7,7 +7,7 @@ toevoegen (zonder account); niemand kan iets wijzigen of wissen. Jij modereert a
 
 | Onderdeel | Waar |
 |---|---|
-| Cafés (602 kroegen en bars) | `site/pils/places.json` – één keer uit OpenStreetMap gehaald met `python pils/fetch_places.py` (© OpenStreetMap-bijdragers, ODbL) |
+| Cafés (± 770) | `site/pils/places.json` – kroegen, bars, clubs en brouwerijen uit OpenStreetMap + alle podia uit de agenda (venues.json), gemaakt met `python pils/fetch_places.py` (© OpenStreetMap-bijdragers, ODbL) |
 | Cafés die bezoekers toevoegen | Supabase-tabel `places` |
 | Prijsmeldingen | Supabase-tabel `reports` (maat vaasje 25 cl of fluitje 20 cl, prijs € 1–15, happy hour, merk) |
 | Wat de app leest | views `pils_prices` (mediaan van de laatste 10 meldingen per café en maat, 18 maanden), `pils_recent`, `pils_places` |

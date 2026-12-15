@@ -14,6 +14,7 @@ const EN = LANG === "en";
 const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
   // Pils (Dec 2026)
+  "Plek toevoegen": "Add a place",
   "Vaasje 25 cl · een fluitje telt naar verhouding": "Vaasje 25 cl · a fluitje counts by volume",
   "adres onbekend": "address unknown",
   "Kaart van de Pils-tab:": "Map in the Beer tab:",

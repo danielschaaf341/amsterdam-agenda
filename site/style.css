@@ -838,3 +838,7 @@ html[data-view="map"] .foot { display: none; }   /* Pils: no agenda footer (subs
 .pl-row.podium .pl-price.b2 { color: var(--b2); } .pl-row.podium .pl-price.b3 { color: var(--b3); }
 .pl-row.podium .pl-price.b4 { color: var(--b4); }
 .pl-row.podium .pl-price { background: none !important; }
+/* the add button says what it does (user wish Dec 2026) */
+.pils-plus { width: auto; height: 36px; padding: 0 14px 0 10px; gap: 6px; display: inline-flex; align-items: center;
+  border-radius: 10px; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.pils-plus[hidden] { display: none; }
