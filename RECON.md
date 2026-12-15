@@ -68,6 +68,7 @@ Recon date: 2026-11-23. Build status updated after phase 2–4 (see "Status" col
 | Podium Mozaïek | `mozaiek` | JSON `/api/events` | ✅ |
 | W139 | `w139` | Events Calendar iCal | ✅ |
 | Plantage Dok | `plantagedok` | Events Calendar iCal; Dok Night dinners → food | ✅ |
+| Hartwig Proxy *(added Dec 2026)* | `hartwigproxy` | Inertia `data-page` JSON on /programme (dates) + item pages (`dateandtimedescription` → times); video room → series | ✅ ~10 req/run, no bot protection |
 | Framer Framed | `framerframed` | HTML (`_cards`); exhibitions → series | ✅ |
 | Perdu | `perdu` | HTML `div.event` (`_cards`) | ✅ |
 | Mediamatic | `mediamatic` | HTML list (`_cards`); daily tours skipped | ✅ |

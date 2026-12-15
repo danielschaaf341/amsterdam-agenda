@@ -511,3 +511,16 @@ def test_melkweg_snapshot_fallback(tmp_path, monkeypatch):
     snap.write_text(_json.dumps({"fetched": (_dt.now() - _td(days=4)).isoformat(), "events": [item]}))
     with pytest.raises(ValueError):
         melkweg.fetch(Empty(), FIXTURE_DATE)
+
+
+def test_hartwigproxy():
+    from scrapers import hartwigproxy
+    ev = hartwigproxy.parse(load_fixture("hartwigproxy"), FIXTURE_DATE)
+    supper = by_title(ev, "Stamppot supper & group singing")
+    assert supper.start == datetime(2026, 12, 19, 18, 0, tzinfo=TZ) and supper.end.hour == 21
+    assert supper.category == "food" and supper.venue == "Hartwig Proxy"
+    assert by_title(ev, "Proxy Plays 3").category == "talk"
+    tv = by_title(ev, "Tradition TV")
+    assert tv.kind == "series" and tv.end.date() == date(2026, 12, 24)
+    wrap = [e for e in ev if e.title == "Giftwrap & Glühwein"]
+    assert len(wrap) == 3 and all(e.start.hour == 13 and e.price == "gratis" for e in wrap)
