@@ -17,7 +17,7 @@
   let places = new Map();          // id -> {id, name, lat, lng, user?}
   let prices = new Map();          // id -> {vaasje?:{price,n,last}, fluitje?:…, hh: {vaasje?…}}
   let loaded = null, lastFetch = 0, addMode = false;
-  let mode = store.get("pilsMode2", "list");                // list ("Top") | map – Pils opens on the top list
+  let mode = store.get("pilsMode3", "map");                 // map | list ("Top") – Pils opens on the map (user wish Dec 2026)
   let query = "";
 
   const el = (tag, props = {}, ...kids) => {
@@ -363,7 +363,7 @@
 
   // ------------------------------------------------------------ toolbar
   function setMode(m) {
-    mode = m; store.set("pilsMode2", m);
+    mode = m; store.set("pilsMode3", m);
     document.querySelectorAll("#pils-mode button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
     $("#pils-map").hidden = m !== "map";
     $("#pils-list").hidden = m !== "list";
