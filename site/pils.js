@@ -17,7 +17,7 @@
   let places = new Map();          // id -> {id, name, lat, lng, user?}
   let prices = new Map();          // id -> {vaasje?:{price,n,last}, fluitje?:…, hh: {vaasje?…}}
   let loaded = null, lastFetch = 0, addMode = false;
-  let mode = store.get("pilsMode", "map");                  // map | list
+  let mode = store.get("pilsMode2", "list");                // list ("Top") | map – Pils opens on the top list
   let query = "";
 
   const el = (tag, props = {}, ...kids) => {
@@ -112,26 +112,42 @@
     }
     return best;
   }
+  const dotR = () => (map && map.getZoom() >= 15 ? 4 : 2.5);   // cafés without a price stay quiet until you zoom in
   const bucket = (liter) => BUCKETS.filter((b) => liter >= b).length;    // 0 cheap … 4 dear
 
   // ------------------------------------------------------------ map
-  const isDark = () => /dark/.test(getComputedStyle(document.documentElement).colorScheme || "");
+  // A calm, light base map in every theme (user wish Dec 2026): OpenFreeMap "positron" with soft blue water and
+  // green parks. Without WebGL/MapLibre: OSM raster tiles, softened with a CSS filter.
+  const TINT = { water: ["fill-color", "#b5dcf2"], waterway: ["line-color", "#b5dcf2"], park: ["fill-color", "#d6ecc9"],
+    landcover_wood: ["fill-color", "#cfe7c2"], background: ["background-color", "#f4f4f1"] };
+  function baseLayer() {
+    const gl = typeof L.maplibreGL === "function" && window.maplibregl && maplibregl.supported?.() !== false;
+    if (gl) {
+      const layer = L.maplibreGL({ style: "https://tiles.openfreemap.org/styles/positron", interactive: false,
+        attribution: "" });
+      layer.once("add", () => {
+        const m = layer.getMaplibreMap();
+        m.once("styledata", () => { for (const [id, [prop, color]] of Object.entries(TINT)) { try { m.setPaintProperty(id, prop, color); } catch { /* layer renamed */ } } });
+      });
+      return layer;
+    }
+    $("#pils-map").classList.add("raster");
+    return L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 });
+  }
   function initMap() {
     const box = $("#pils-map");
     box.replaceChildren();
-    box.classList.toggle("dark", isDark());
-    map = L.map(box, { zoomControl: true, tap: true }).setView(CENTER, 14);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' + (EN ? " contributors" : "-bijdragers"),
-    }).addTo(map);
+    // attribution is shown at the bottom of the Bewaard view instead of over the map (agreed with them, Dec 2026)
+    map = L.map(box, { zoomControl: false, attributionControl: false, tap: true }).setView(CENTER, 14);
+    L.control.zoom({ position: "bottomright" }).addTo(map);
+    baseLayer().addTo(map);
     const canvas = L.canvas({ padding: 0.3 });
     dots = L.layerGroup().addTo(map);
     priced = L.layerGroup().addTo(map);
     dots.options.renderer = canvas;
     map.on("click", (e) => { if (addMode) pickSpot(e.latlng); });
     map.on("contextmenu", (e) => pickSpot(e.latlng));                     // long press on phones
-    map.on("zoomend", () => box.classList.toggle("far", map.getZoom() < 14));
+    map.on("zoomend", () => { box.classList.toggle("far", map.getZoom() < 14); dots.eachLayer((d) => d.setRadius(dotR())); });
     box.classList.toggle("far", map.getZoom() < 14);
     window.addEventListener("resize", () => map && map.invalidateSize());
   }
@@ -143,8 +159,8 @@
       if (q && !p.name.toLowerCase().includes(q)) continue;
       const s = score(p.id);
       if (!s) {
-        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: 5, weight: 1.5, color: "#fff",
-          fillColor: "#8a847a", fillOpacity: 0.9 }).on("click", () => openPlace(p.id)).addTo(dots);
+        L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: dotR(), weight: 1, color: "#fff",
+          fillColor: "#b3ada4", fillOpacity: 1 }).on("click", () => openPlace(p.id)).addTo(dots);
         continue;
       }
       const icon = L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0],
@@ -161,24 +177,54 @@
     if (!q) out = out.filter((r) => r.s);
     return out.sort((a, b) => (a.s ? a.s.value : 1e9) - (b.s ? b.s.value : 1e9) || a.p.name.localeCompare(b.p.name, LOCALE));
   }
+  // "Top": the ten cheapest on a chalkboard, then what was just reported, then the rest (design B + D, Dec 2026)
+  let feed = [], feedAt = 0;
+  async function loadFeed() {
+    if (!ONLINE || Date.now() - feedAt < 60e3) return;
+    feedAt = Date.now();
+    try { feed = await api("/pils_recent?select=place_id,size,price,happy_hour,confirm,created_at&order=created_at.desc&limit=12"); }
+    catch { feed = []; }
+  }
+  const since = (iso) => {
+    const m = Math.round((Date.now() - new Date(iso)) / 60e3);
+    if (m < 60) return `${Math.max(m, 1)} min`;
+    if (m < 60 * 24) return `${Math.round(m / 60)} ${EN ? "h" : "uur"}`;
+    return ago(iso);
+  };
   function drawList() {
     const box = $("#pils-list");
     const list = rows();
-    box.replaceChildren(el("h2", { class: "pl-head", text: tr("Goedkoopste pils") }),
-      el("p", { class: "pl-note", text: tr("Een fluitje telt naar verhouding: 20 cl tegen 25 cl voor een vaasje.") }));
-    if (!list.length) {
-      box.append(el("p", { class: "pils-empty", text: tr(query ? "Geen café gevonden." :
-        ONLINE ? "Nog geen prijzen. Tik op + om de eerste toe te voegen." : "Nog geen prijzen.") }));
+    if (query) {                                            // searching: a plain list of matching cafés
+      box.replaceChildren(...(list.length ? list.slice(0, 60).map((r) => plainRow(r)) :
+        [el("p", { class: "pils-empty", text: tr("Geen café gevonden.") })]));
       return;
     }
-    list.slice(0, 200).forEach((r, i) => {
-      const p = prices.get(r.p.id) || {};
-      const meta = r.s ? [SIZE_LABEL[r.s.size], ago(p[r.s.size].last)].join(" · ") : tr("nog geen prijs");
-      box.append(el("button", { class: "pl-row", type: "button", onclick: () => openPlace(r.p.id) },
-        el("span", { class: "pl-rank", text: r.s ? String(i + 1) : "" }),
-        el("span", { class: "pl-main" }, el("b", { text: r.p.name }), el("small", { text: meta })),
-        r.s ? el("span", { class: `pl-price b${bucket(r.s.liter)}`, text: eur(r.s.price) }) : null));
-    });
+    const board = el("section", { class: "board", "aria-label": tr("Vandaag het goedkoopst") },
+      el("h2", { text: tr("Vandaag het goedkoopst") }), el("p", { class: "board-sub", text: tr("vaasje 25 cl · fluitje telt naar verhouding") }));
+    if (!list.length) board.append(el("p", { class: "board-empty", text: tr("Nog niets op het bord.") }),
+      el("p", { class: "board-sub", text: tr(ONLINE ? "Tik op + en zet de eerste prijs erop." : "Prijzen toevoegen kan binnenkort.") }));
+    list.slice(0, 10).forEach((r, i) => board.append(el("button", { class: "board-line" + (i === 0 ? " first" : ""), type: "button",
+      onclick: () => openPlace(r.p.id) },
+      el("span", { class: "bl-name", text: r.p.name }), el("span", { class: "bl-dots", "aria-hidden": "true" }),
+      el("span", { class: "bl-price", text: eur(r.s.price) }), r.s.size === "fluitje" ? el("span", { class: "bl-fl", text: "fl" }) : null)));
+    const parts = [board];
+    const recent = feed.filter((f) => places.has(f.place_id)).slice(0, 6);
+    if (recent.length) parts.push(el("h2", { class: "pl-head", text: tr("Net gemeld") }), el("div", { class: "pl-feed" },
+      ...recent.map((f) => el("button", { type: "button", class: "pf-item", onclick: () => openPlace(f.place_id) },
+        el("b", { class: "mono", text: eur(f.price) }),
+        el("span", { text: [places.get(f.place_id).name, SIZE_LABEL[f.size] || f.size, f.happy_hour ? tr("happy hour") : null,
+          f.confirm ? tr("bevestigd") : null].filter(Boolean).join(" · ") }),
+        el("small", { text: since(f.created_at) })))));
+    if (list.length > 10) parts.push(el("h2", { class: "pl-head", text: tr("Verder") }), ...list.slice(10, 200).map((r, i) => plainRow(r, i + 11)));
+    box.replaceChildren(...parts);
+  }
+  function plainRow(r, rank) {
+    const p = prices.get(r.p.id) || {};
+    const meta = r.s ? [SIZE_LABEL[r.s.size], ago(p[r.s.size].last)].join(" · ") : tr("nog geen prijs");
+    return el("button", { class: "pl-row", type: "button", onclick: () => openPlace(r.p.id) },
+      el("span", { class: "pl-rank", text: rank ? String(rank) : "" }),
+      el("span", { class: "pl-main" }, el("b", { text: r.p.name }), el("small", { text: meta })),
+      r.s ? el("span", { class: "pl-price", text: r.s.label }) : null);
   }
 
   // ------------------------------------------------------------ café sheet
@@ -269,6 +315,7 @@
       await post("reports", { place_id: id, ...body });
       say(tr(body.confirm ? "Bedankt, bevestigd" : "Bedankt, opgeslagen"));
       await refreshPlace(id).catch(() => {});
+      feedAt = 0; await loadFeed();
       drawMarkers(); if (mode === "list") drawList();
       setTimeout(() => openPlace(id), 900);
     } catch (e) {
@@ -316,12 +363,12 @@
 
   // ------------------------------------------------------------ toolbar
   function setMode(m) {
-    mode = m; store.set("pilsMode", m);
+    mode = m; store.set("pilsMode2", m);
     document.querySelectorAll("#pils-mode button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
     $("#pils-map").hidden = m !== "map";
     $("#pils-list").hidden = m !== "list";
     if (m === "map" && map) requestAnimationFrame(() => map.invalidateSize());
-    if (m === "list") drawList();
+    if (m === "list") { drawList(); loadFeed().then(() => mode === "list" && !query && drawList()); }
   }
   // the + in the header: pick a café (search by name) and add a price, or put a missing café on the map
   function openAdd() {

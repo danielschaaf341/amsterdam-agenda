@@ -759,3 +759,60 @@ html[data-view="map"] #summary, html[data-view="map"] #series, html[data-view="m
 .pa-results { margin: 8px 0; }
 .pa-new { width: 100%; margin-top: 8px; padding: 10px; }
 .pils-search { margin-top: 0; }
+
+/* Pils – direction A (unslop polish, Dec 2026): light calm base map in every theme, flat price tags whose
+   text carries the price colour, a small legend, colour only on the top 3 of the list, a smaller + */
+.pils-view { --b0: #1f7a46; --b1: #5b7d1f; --b2: #9a6b00; --b3: #b4531c; --b4: #b42f22; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pils-view {
+  --b0: #4cc38a; --b1: #a3c45a; --b2: #e3b341; --b3: #f08a4b; --b4: #ff7a63; } }
+.pils-map { background: #f4f4f1; }
+.pils-map.raster .leaflet-tile-pane { filter: saturate(.55) brightness(1.04) contrast(.92); }
+.pils-map .leaflet-container, .pils-map { color-scheme: light; }
+.pm { background: #fff; color: var(--b2); border: 0; border-radius: 8px; padding: 3px 7px; font-size: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 0 0 1px rgba(0,0,0,.06); }
+.pm.b0, .pm.b1, .pm.b2, .pm.b3, .pm.b4 { background: #fff; }
+.pm.b0 { color: #1f7a46; } .pm.b1 { color: #5b7d1f; } .pm.b2 { color: #9a6b00; } .pm.b3 { color: #b4531c; } .pm.b4 { color: #b42f22; }
+.pils-map.far .pm { font-size: 10px; padding: 1px 5px; }
+.pils-legend { display: flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 8px; background: rgba(255,255,255,.92);
+  box-shadow: 0 0 0 1px rgba(0,0,0,.06); font-size: 11px; color: #5e554a; }
+.pils-legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.pils-legend i.b0 { background: #1f7a46; } .pils-legend i.b1 { background: #5b7d1f; } .pils-legend i.b2 { background: #9a6b00; }
+.pils-legend i.b3 { background: #b4531c; } .pils-legend i.b4 { background: #b42f22; }
+.pl-price { background: none; color: var(--text); padding: 2px 0; }
+.pl-price.top { color: #fff; padding: 2px 8px; }
+.pl-price.top.b0 { background: var(--b0); } .pl-price.top.b1 { background: var(--b1); color: #fff; } .pl-price.top.b2 { background: var(--b2); color: #fff; }
+.pl-price.top.b3 { background: var(--b3); } .pl-price.top.b4 { background: var(--b4); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pl-price.top { color: #161513; } }
+.pils-plus { width: 36px; height: 36px; border-radius: 10px; }
+.pils-plus svg { width: 18px; height: 18px; }
+.ps-row { padding: 8px 12px; }
+.leaflet-control-zoom { border: 0 !important; box-shadow: 0 0 0 1px rgba(0,0,0,.08) !important; }
+
+/* Pils "Top" (design B + D, Dec 2026): chalkboard with the ten cheapest, then "Net gemeld", then the rest */
+.board { margin: 4px 0 8px; padding: 20px 18px 16px; border-radius: 14px; background-color: #26312b; color: #f1ede2;
+  box-shadow: inset 0 0 0 6px #5b4632, inset 0 0 0 7px rgba(0,0,0,.25);
+  background-image: radial-gradient(rgba(255,255,255,.04) 1px, transparent 1px); background-size: 3px 3px; }
+.board h2 { font: 600 32px/1 Caveat, cursive; margin: 0 0 4px; text-align: center; letter-spacing: 0; }
+.board-sub { text-align: center; color: #c9c4b5; font-size: 13px; margin: 0 0 12px; }
+.board-empty { text-align: center; font: 600 24px/1.2 Caveat, cursive; margin: 16px 0 4px; }
+.board-line { display: flex; align-items: baseline; gap: 6px; width: 100%; padding: 7px 0; border: 0; background: none;
+  color: inherit; font-size: 16px; text-align: left; }
+.bl-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.bl-dots { flex: 1; min-width: 16px; border-bottom: 2px dotted rgba(241,237,226,.35); transform: translateY(-4px); }
+.bl-price { font: 600 17px "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.bl-fl { font-size: 11px; color: #c9c4b5; margin-left: -2px; }
+.board-line.first .bl-name, .board-line.first .bl-price { color: #ffd27a; }
+.board-line:focus-visible { outline: 2px solid #ffd27a; outline-offset: 2px; border-radius: 4px; }
+.pl-feed { border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+.pf-item { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: baseline; width: 100%; padding: 10px 12px;
+  border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--text); text-align: left; font-size: 14px; }
+.pf-item:last-child { border-bottom: 0; }
+.pf-item span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pf-item small { color: var(--muted); font-size: 12px; }
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.pils-list .pl-head { margin-top: 20px; }
+.map-credits { margin: 24px 0 8px; font-size: .78rem; color: var(--muted); line-height: 1.5; }
+.map-credits[hidden] { display: none; }
+.map-credits a { color: inherit; }
+.pils-legend { display: none; }
+html[data-view="map"] .foot { display: none; }   /* Pils: no agenda footer (subscribe / updated / sources), user wish Dec 2026 */

@@ -14,6 +14,19 @@ const EN = LANG === "en";
 const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
   // Pils (Dec 2026)
+  "Kaart van de Pils-tab:": "Map in the Beer tab:",
+  "OpenStreetMap-bijdragers": "OpenStreetMap contributors",
+  "Cafés: OpenStreetMap; prijzen: bezoekers van deze site.": "Bars: OpenStreetMap; prices: visitors of this site.",
+  "Top": "Top",
+  "Vandaag het goedkoopst": "Cheapest today",
+  "vaasje 25 cl · fluitje telt naar verhouding": "vaasje 25 cl · a fluitje counts by volume",
+  "Net gemeld": "Just reported",
+  "Verder": "More",
+  "Nog niets op het bord.": "Nothing on the board yet.",
+  "Tik op + en zet de eerste prijs erop.": "Tap + and put the first price up.",
+  "geleden": "ago",
+  "goedkoop": "cheap",
+  "duur": "dear",
   "Goedkoopste pils": "Cheapest beer",
   "Een fluitje telt naar verhouding: 20 cl tegen 25 cl voor een vaasje.": "A fluitje counts by volume: 20 cl against 25 cl for a vaasje.",
   "Nog geen prijzen. Tik op + om de eerste toe te voegen.": "No prices yet. Tap + to add the first one.",
@@ -594,6 +607,7 @@ function renderChrome() {
   box.hidden = !box.childElementCount || state.view === "saved" || state.view === "map";
   $("#filter-tab").hidden = $("#search-btn").hidden = state.view === "map";   // agenda filters don't apply to Pils
   $("#pils-plus").hidden = state.view !== "map";
+  $("#map-credits").hidden = state.view !== "saved";   // map attribution lives here, not over the map (agreed with them, Dec 2026)
   const done = $("#fs-done");
   if (state.view === "map") done.textContent = tr("Toon op de kaart");
   else { const c = visibleCount(); done.textContent = `${EN ? "Show" : "Toon"} ${c} event${c === 1 ? "" : "s"}`; }
@@ -658,7 +672,11 @@ function syncURL() {
 const CDN = "https://cdnjs.cloudflare.com/ajax/libs/";
 const MAP_ASSETS = [
   ["css", CDN + "leaflet/1.9.4/leaflet.css", "sha512-Zcn6bjR/8RZbLEpLIeOwNtzREBAJnUKESxces60Mpoj+2okopSAcSUIUOseddDm0cxnGQzxIR7vJgsLZbdLE3w=="],
+  ["css", CDN + "maplibre-gl/4.7.1/maplibre-gl.css", "sha512-6AYkNPc8EvA9WwC0CvbRQHWpK1zV1+QeW+lVBfYqN2zTfG9IfWMRMyUDOw6GdF5US0poI/C/pz8tkiL+nfmYHg=="],
   ["js", CDN + "leaflet/1.9.4/leaflet.js", "sha512-BwHfrr4c9kmRkLw6iXFdzcdWV/PGkVgiIyIWLLlTSXzWQzxuSg4DiQUCpauz/EWjgk5TYQqX/kvn9pG1NpYfqg=="],
+  // calm light base map: OpenFreeMap vector tiles (no key) drawn by MapLibre inside Leaflet; pils.js falls back to OSM raster
+  ["js", CDN + "maplibre-gl/4.7.1/maplibre-gl.js", "sha512-x8Bt/82VRs91xVTqHDpQ1t8c4qit3QCRbo9BVqnUsyw5yKqzvL4BAgcz7R34BDCiCwx9ypXPTnxPaNnazQz1ag==", true],
+  ["js", "vendor/leaflet-maplibre-gl.js", null, true],
   ["js", "pils/config.js", null],
   ["js", "pils.js", null],
 ];
@@ -675,8 +693,9 @@ function loadAsset([kind, url, sri]) {
 function renderMapView() {
   if (!mapReady) {
     // scripts in order (leaflet before markercluster before map.js), styles in parallel
-    mapReady = Promise.all(MAP_ASSETS.filter((a) => a[0] === "css").map(loadAsset))
-      .then(() => MAP_ASSETS.filter((a) => a[0] === "js").reduce((p, a) => p.then(() => loadAsset(a)), Promise.resolve()));
+    mapReady = Promise.all(MAP_ASSETS.filter((a) => a[0] === "css").map((a) => loadAsset(a).catch(() => {})))
+      .then(() => MAP_ASSETS.filter((a) => a[0] === "js").reduce((p, a) => p.then(() => loadAsset(a)
+        .catch((err) => { if (!a[3]) throw err; console.warn(err); })), Promise.resolve()));   // a[3]: optional
     mapReady.catch((err) => {
       console.error(err);
       $("#pils-map").innerHTML = `<p class="map-loading">${tr("Kon de kaart niet laden. Probeer het later opnieuw.")}</p>`;
