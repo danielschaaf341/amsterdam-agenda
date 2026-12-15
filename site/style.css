@@ -816,3 +816,6 @@ html[data-view="map"] #summary, html[data-view="map"] #series, html[data-view="m
 .map-credits a { color: inherit; }
 .pils-legend { display: none; }
 html[data-view="map"] .foot { display: none; }   /* Pils: no agenda footer (subscribe / updated / sources), user wish Dec 2026 */
+/* price tags a bit bigger and the same size when zoomed out (user wish Dec 2026) */
+.pm { font-size: 14px; padding: 4px 8px; font-weight: 600; }
+.pils-map.far .pm { font-size: 13px; padding: 3px 7px; }
