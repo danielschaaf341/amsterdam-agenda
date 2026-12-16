@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:32:42+01:00",
+ "generated": "2026-12-16T11:45:43+01:00",
  "window_days": 42,
  "count": 1103,
  "events": [
@@ -584,7 +584,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-16T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -4549,6 +4549,7 @@
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/906cfb09-50bd-4d2b-82ce-aaf59b1a22ba/nusantara-beat-header.jpg",
    "kind": "event",
+   "subtitle": "support: Total Joy",
    "source": "melkweg",
    "added": "2026-12-02"
   },
