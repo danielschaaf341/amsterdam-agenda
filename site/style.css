@@ -1025,3 +1025,18 @@ html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0
 .pils-all input:checked + i::after { left: 19px; }
 .pils-all input:focus-visible + i { outline: 2px solid var(--text); outline-offset: 2px; }
 .pils-all:has(input:checked) { color: var(--text); }
+
+/* Pils notes (Dec 2026): latest note as a quote under the price, the others in a small list; asked for after saving */
+.ps-notes[hidden] { display: none; }
+.ps-tip { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: var(--chip); font-size: .92rem; line-height: 1.4; }
+.ps-tip small { display: block; color: var(--muted); font-size: .8rem; margin-top: 3px; }
+.ps-more-notes { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+.ps-more-notes h3 { margin: 0 0 6px; font-size: .9rem; }
+.ps-more-notes p { margin: 0 0 6px; font-size: .9rem; }
+.ps-more-notes small { color: var(--muted); }
+.pf-note { width: 100%; min-height: 76px; border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; font: inherit; font-size: 16px;
+  background: var(--card); color: var(--text); resize: none; }
+.pf-note:focus { border-color: var(--text); outline: none; }
+.pf-count { margin: -4px 0 0; text-align: right; font-size: 12px; color: var(--muted); }
+.pf-hint { margin: -6px 0 0; color: var(--muted); font-size: .85rem; }
+.pils-sheet .pils-form .ps-acts { margin-top: 2px; }
