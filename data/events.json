@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:43:28+01:00",
+ "generated": "2026-12-16T08:10:53+01:00",
  "window_days": 42,
  "count": 1103,
  "events": [
@@ -269,21 +269,6 @@
    "kind": "event",
    "subtitle": "Esther Dune / Dexon / Dj Blue Elephant",
    "source": "melkweg",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "nachbar-111711308",
-   "title": "PRISMA",
-   "venue": "Nachbar",
-   "start": "2026-12-15T23:59:00+01:00",
-   "url": "https://nachbar.stager.co/shop/nachbar/events/111711308",
-   "category": "club",
-   "end": "2026-12-16T05:00:00+01:00",
-   "status": "normal",
-   "price": "€ 4,25",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/2701/ticketShopLogo/blue-1d99.png",
-   "kind": "event",
-   "source": "nachbar",
    "added": "2026-12-02"
   },
   {
@@ -5088,6 +5073,21 @@
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
+  },
+  {
+   "id": "kriterion-48cebce5dd0c",
+   "title": "Sneak Preview",
+   "venue": "Kriterion",
+   "start": "2026-12-22T21:00:00+01:00",
+   "url": "https://www.filmvandaag.nl/film/98609-sneak-preview",
+   "category": "film",
+   "end": "2026-12-22T21:15:00+01:00",
+   "status": "normal",
+   "image": "https://static.filmvandaag.nl/covers/98000/98609.jpg?width=1200&aspect_ratio=1%3A0.525",
+   "kind": "event",
+   "subtitle": "De Sneak Preview is een verrassingsvoorstelling. Een voorpremière speciaal voor alle echte filmfanaten. Er wordt altijd een film vertoond di",
+   "source": "kriterion",
+   "added": "2026-12-16"
   },
   {
    "id": "jazzin-2439e89276bb",
