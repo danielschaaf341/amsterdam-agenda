@@ -314,7 +314,7 @@
         "aria-checked": String(s === size), text: `${SIZE_LABEL[s]} ${SIZES[s] / 10} cl`,
         onclick: (e) => { size = s; store.set("pilsSize", s);
           chips.querySelectorAll("button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.size === s))); } })));
-    const price = el("input", { class: "pf-price", type: "text", inputmode: "decimal", placeholder: "3,60",
+    const price = el("input", { class: "pf-price", type: "text", inputmode: "decimal",
       "aria-label": tr("Prijs in euro"), autocomplete: "off", maxlength: "6" });
     const hh = el("input", { type: "checkbox" });
     const brand = el("input", { class: "pf-brand", type: "text", maxlength: "30", placeholder: tr("Merk (optioneel)"), autocomplete: "off" });
