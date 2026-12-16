@@ -930,7 +930,7 @@ function bind() {
 // ---------------------------------------------------------------- one-time "what's new" card (Dec 2026: the Pils tab)
 // Shown once to everyone who opens the app after this update (remembered in localStorage); the Pils tab keeps a small
 // dot until it has been opened once. To announce something new later: change ANNOUNCE and the texts.
-const ANNOUNCE = "pils-2026-12";
+const ANNOUNCE = "pils-2026-12b";   // "b": also shown to people who opened the app straight on the Pils tab
 function markPilsSeen() {
   store.set("pilsVisited", true);
   document.querySelector('.tabbar button[data-view="map"]')?.classList.remove("is-new");
@@ -938,7 +938,6 @@ function markPilsSeen() {
 function announce() {
   const tab = document.querySelector('.tabbar button[data-view="map"]');
   if (!store.get("pilsVisited", false) && tab) tab.classList.add("is-new");
-  if (state.view === "map") { markPilsSeen(); store.set("announce", ANNOUNCE); return; }
   if (store.get("announce", "") === ANNOUNCE) return;
   const box = document.createElement("div");
   box.className = "announce";
@@ -951,7 +950,13 @@ function announce() {
   const go = document.createElement("button"); go.className = "announce-go"; go.textContent = tr("Naar de kaart");
   const later = document.createElement("button"); later.className = "announce-later"; later.textContent = tr("Later");
   const close = () => { store.set("announce", ANNOUNCE); box.classList.remove("in"); setTimeout(() => box.remove(), 250); };
-  go.addEventListener("click", () => { close(); state.view = "map"; store.set("view", "map"); render(); window.scrollTo({ top: 0 }); });
+  const onPils = state.view === "map";                // already on Pils: the button opens "add a price" instead
+  if (onPils) go.textContent = tr("Prijs toevoegen");
+  go.addEventListener("click", () => {
+    close();
+    if (onPils) { $("#pils-plus").click(); return; }
+    state.view = "map"; store.set("view", "map"); render(); window.scrollTo({ top: 0 });
+  });
   later.addEventListener("click", close);
   row.append(later, go);
   box.append(h, t, row);

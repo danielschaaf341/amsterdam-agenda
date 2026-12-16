@@ -872,3 +872,5 @@ html[data-view="map"] .foot { display: none; }   /* Pils: no agenda footer (subs
 .announce-later { background: none; color: var(--text); }
 .announce-go { background: var(--text); color: var(--bg); border-color: var(--text) !important; }
 @media (min-width: 900px) { .announce { bottom: 96px; } }
+/* the "+ Plek toevoegen" button keeps its text in every design (Programma's .icon-btn width made it a 36px square) */
+html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0 10px; }
