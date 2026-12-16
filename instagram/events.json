@@ -432,15 +432,15 @@
   },
   {
    "id": "18084523676378456-2026-12-17",
-   "venue": "Taste Before You Waste",
-   "title": "Taste Before You Waste: vroeg kerstdiner (laatste voor de pauze)",
-   "subtitle": "vegan diner van geredde voedseloverschotten · pay what you can",
-   "start": "2026-12-17T17:30",
-   "end": "2026-12-17T19:00",
+   "venue": "Dynamo Dapperhuis",
+   "title": "Taste Before You Waste: kerstdiner",
+   "subtitle": "geroosterde groenten, lasagne, limoncello-tiramisu · aanmelden 020 46 20 360",
+   "start": "2026-12-17T17:00",
+   "end": null,
    "category": "food",
-   "price": "pay what you can",
+   "price": "op donatie (€ 5–15)",
    "status": "normal",
-   "url": "https://www.instagram.com/p/DgYRkB7tl1o/",
+   "url": "https://www.instagram.com/p/Dg-TEfiNvJq/",
    "added": "2026-12-03"
   },
   {
@@ -897,6 +897,45 @@
    "status": "normal",
    "url": "https://www.instagram.com/p/Dg19LgJtlXP/",
    "added": "2026-12-13"
+  },
+  {
+   "id": "boomchicago-politically-incorrect-20261220",
+   "venue": "Boom Chicago",
+   "title": "Politically Incorrect met Pep & Greg",
+   "subtitle": "politieke comedy, pubquiz en terugblik op Amerika in 2026",
+   "start": "2026-12-20",
+   "end": null,
+   "category": "theatre",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dg-g5hxjMMc/",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "shelter-kerst-20261225",
+   "venue": "Shelter",
+   "title": "Kerst bij Shelter",
+   "subtitle": "holiday clubnacht",
+   "start": "2026-12-25",
+   "end": null,
+   "category": "club",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dg-Rd0MAxY2/",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "shelter-kerst-20261226",
+   "venue": "Shelter",
+   "title": "Kerst bij Shelter",
+   "subtitle": "holiday clubnacht",
+   "start": "2026-12-26",
+   "end": null,
+   "category": "club",
+   "price": null,
+   "status": "normal",
+   "url": "https://www.instagram.com/p/Dg-Rd0MAxY2/",
+   "added": "2026-12-16"
   }
  ]
 }
