@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:37:56+01:00",
+ "generated": "2026-12-16T09:54:39+01:00",
  "window_days": 42,
  "count": 1104,
  "events": [
@@ -15056,6 +15056,20 @@
    "added": "2026-12-15"
   },
   {
+   "id": "richel-13158",
+   "title": "Open BAK",
+   "venue": "Theater De Richel",
+   "start": "2027-01-26T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/open-bak-28/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
+   "source": "richel",
+   "added": "2026-12-16"
+  },
+  {
    "id": "melkweg-28304",
    "title": "Stephen Lynch",
    "venue": "Melkweg",
@@ -15152,19 +15166,6 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470809/270126-LIJF-976c.png",
    "kind": "event",
    "source": "splendor",
-   "added": "2026-12-16"
-  },
-  {
-   "id": "richel-13158",
-   "title": "Open BAK",
-   "venue": "Theater De Richel",
-   "start": "2027-01-26T20:15:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/open-bak-28/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
-   "source": "richel",
    "added": "2026-12-16"
   },
   {
