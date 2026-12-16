@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:12:32+01:00",
+ "generated": "2026-12-16T10:23:30+01:00",
  "window_days": 42,
  "count": 1104,
  "events": [
@@ -9368,7 +9368,7 @@
    "url": "https://carre.nl/voorstelling/rufus-wainwright-metropole-orkest",
    "category": "music",
    "end": "2027-01-09T00:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "subtitle": "Wainwright Does Weill",
    "source": "carre",
