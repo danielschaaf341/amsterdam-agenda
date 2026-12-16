@@ -15,7 +15,11 @@ const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
   // Pils (Dec 2026)
   "Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.": "New in the app: a map with the price of a beer all over Amsterdam. Know one? Put it on the map.",
-  "Naar de kaart": "Open the map",
+  "Naar de kaart": "Open the map", "Overslaan": "Skip", "Buurtcafé": "Local pub", "Bruin café": "Brown café", "Café op de hoek": "Corner bar", "Terug": "Back", "Volgende": "Next", "Aan de slag": "Let's go",
+  "Op de kaart zie je wat een vaasje kost, in heel Amsterdam.": "The map shows what a beer costs, all over Amsterdam.",
+  "Tik op een prijs": "Tap a price", "Je ziet het café. Klopt de prijs nog? Eén tik.": "You see the café. Price still right? One tap.",
+  "Weet jij een prijs?": "Know a price?", "Tik op een café, of op Plek toevoegen bovenin.": "Tap a café, or Add a place at the top.",
+  "De goedkoopste op een rij": "The cheapest, in a row", "Kijk onder Top. Groen is goedkoop, rood is duur.": "Look under Top. Green is cheap, red is pricey.",
   "Nieuw: Pils": "New: Beer",
   "Wat kost een vaasje in jouw kroeg? Op de nieuwe Pils-kaart zie je waar het bier het goedkoopst is, en vul je zelf prijzen aan. Samen maken we hem compleet.": "What does a beer cost at your local? The new Beer map shows where it's cheapest in Amsterdam, and you can add prices yourself. Let's fill it in together.",
   "Bekijk Pils": "Open Beer",
@@ -928,39 +932,72 @@ function bind() {
   }
 }
 
-// ---------------------------------------------------------------- one-time "what's new" card (Dec 2026: the Pils tab)
+// ---------------------------------------------------------------- one-time "what's new" tour (Dec 2026: the Pils tab)
 // Shown once to everyone who opens the app after this update (remembered in localStorage); the Pils tab keeps a small
-// dot until it has been opened once. To announce something new later: change ANNOUNCE and the texts.
-const ANNOUNCE = "pils-2026-12b";   // "b": also shown to people who opened the app straight on the Pils tab
+// dot until it has been opened once. Four short cards with a small picture each, tap "Volgende" or swipe (user wish
+// Dec 2026: show how it works, but little to read). To announce something new later: change ANNOUNCE and TOUR.
+const ANNOUNCE = "pils-tour-1";
 function markPilsSeen() {
   store.set("pilsVisited", true);
   document.querySelector('.tabbar button[data-view="map"]')?.classList.remove("is-new");
 }
+// pictures are our own fixed markup (no visitor text), built with tr() for the language
+const tag = (cls, text) => `<span class="tt-tag ${cls}">${text}</span>`;
+const TOUR = [
+  { h: "Goedkoop bier vind je hier", t: "Op de kaart zie je wat een vaasje kost, in heel Amsterdam.",
+    pic: () => `<div class="tt-map"><i class="tt-canal"></i><i class="tt-canal two"></i>
+      ${tag("g a", "€ 2,80")}${tag("y b", "€ 3,50")}${tag("r c", "€ 4,60")}${tag("o d", "€ 3,90")}<i class="tt-dot e"></i><i class="tt-dot f"></i><i class="tt-dot g2"></i></div>` },
+  { h: "Tik op een prijs", t: "Je ziet het café. Klopt de prijs nog? Eén tik.",
+    pic: () => `<div class="tt-map short">${tag("y b sel", "€ 3,50")}<i class="tt-finger"></i></div>
+      <div class="tt-sheet"><b class="tt-big">€ 3,50</b><span class="tt-small">${tr("Vaasje").toLowerCase()} · Heineken</span>
+      <div class="tt-btns"><span class="tt-beer">${tr("Klopt nog")} ✓</span><span class="tt-out">${tr("Andere prijs")}</span></div></div>` },
+  { h: "Weet jij een prijs?", t: "Tik op een café, of op Plek toevoegen bovenin.",
+    pic: () => `<div class="tt-top"><span class="tt-plus">+ ${tr("Plek toevoegen")}</span></div>
+      <div class="tt-sheet"><div class="tt-field">€ <b>3,70</b><i class="tt-caret"></i></div><span class="tt-beer wide">${tr("Opslaan")}</span></div>` },
+  { h: "De goedkoopste op een rij", t: "Kijk onder Top. Groen is goedkoop, rood is duur.",
+    pic: () => `<div class="tt-seg"><span>${tr("Kaart")}</span><span class="on">${tr("Top")}</span></div>
+      <ol class="tt-list"><li><span>${tr("Buurtcafé")}</span>${tag("g", "€ 2,60")}</li><li><span>${tr("Bruin café")}</span>${tag("g", "€ 2,90")}</li>
+      <li><span>${tr("Café op de hoek")}</span>${tag("y", "€ 3,40")}</li></ol>` },
+];
 function announce() {
   const tab = document.querySelector('.tabbar button[data-view="map"]');
   if (!store.get("pilsVisited", false) && tab) tab.classList.add("is-new");
   if (store.get("announce", "") === ANNOUNCE) return;
+  const onPils = state.view === "map";
+  let i = 0;
   const box = document.createElement("div");
-  box.className = "announce";
+  box.className = "announce tour";
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-labelledby", "announce-title");
-  const h = document.createElement("h2"); h.id = "announce-title"; h.textContent = tr("Goedkoop bier vind je hier");
-  const t = document.createElement("p");
-  t.textContent = tr("Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.");
-  const row = document.createElement("div"); row.className = "announce-actions";
-  const go = document.createElement("button"); go.className = "announce-go"; go.textContent = tr("Naar de kaart");
-  const later = document.createElement("button"); later.className = "announce-later"; later.textContent = tr("Later");
+  box.innerHTML = `<div class="tour-pic" aria-hidden="true"></div><h2 id="announce-title"></h2><p></p>
+    <div class="tour-foot"><div class="tour-dots">${TOUR.map(() => "<i></i>").join("")}</div>
+    <div class="announce-actions"><button class="announce-later" type="button"></button><button class="announce-go" type="button"></button></div></div>`;
+  const [pic, h, t, later, go] = ["tour-pic", "announce-title", "", "announce-later", "announce-go"].map((c, k) =>
+    k === 1 ? box.querySelector("h2") : k === 2 ? box.querySelector("p") : box.querySelector("." + c));
+  const show = (n) => {
+    i = Math.max(0, Math.min(TOUR.length - 1, n));
+    const step = TOUR[i];
+    pic.innerHTML = step.pic();
+    h.textContent = tr(step.h); t.textContent = tr(step.t);
+    box.querySelectorAll(".tour-dots i").forEach((d, k) => d.classList.toggle("on", k === i));
+    later.textContent = i === 0 ? tr("Overslaan") : tr("Terug");
+    go.textContent = i < TOUR.length - 1 ? tr("Volgende") : onPils ? tr("Aan de slag") : tr("Naar de kaart");
+  };
   const close = () => { store.set("announce", ANNOUNCE); box.classList.remove("in"); setTimeout(() => box.remove(), 250); };
-  const onPils = state.view === "map";                // already on Pils: the button opens "add a price" instead
-  if (onPils) go.textContent = tr("Prijs toevoegen");
   go.addEventListener("click", () => {
+    if (i < TOUR.length - 1) return show(i + 1);
     close();
-    if (onPils) { $("#pils-plus").click(); return; }
-    state.view = "map"; store.set("view", "map"); render(); window.scrollTo({ top: 0 });
+    if (!onPils) { state.view = "map"; store.set("view", "map"); render(); window.scrollTo({ top: 0 }); }
   });
-  later.addEventListener("click", close);
-  row.append(later, go);
-  box.append(h, t, row);
+  later.addEventListener("click", () => (i === 0 ? close() : show(i - 1)));
+  let x0 = null;                                       // swipe left/right
+  box.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1));
+  });
+  show(0);
   document.body.append(box);
   requestAnimationFrame(() => box.classList.add("in"));
 }
