@@ -383,12 +383,12 @@
     let list = [];
     try { list = await api(`/pils_notes?place_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=10`); } catch { return; }
     if (!list.length) return;
-    const by = (n) => [n.name ? "— " + n.name : null, ago(n.created_at)].filter(Boolean).join(" · ");
-    tip.replaceChildren(el("blockquote", { class: "ps-tip" }, el("span", { text: `“${list[0].body}”` }), el("small", { text: by(list[0]) })));
+    const by = (n) => (n.name ? "— " + n.name : "");                  // no date (user wish Dec 2026)
+    tip.replaceChildren(el("blockquote", { class: "ps-tip" }, el("span", { text: `“${list[0].body}”` }), by(list[0]) ? el("small", { text: by(list[0]) }) : null));
     tip.hidden = false;
     if (list.length > 1) {
       recent.before(el("div", { class: "ps-more-notes" }, el("h3", { text: tr("Meer notities") }),
-        ...list.slice(1).map((n) => el("p", {}, el("span", { text: `“${n.body}”` }), el("small", { text: " " + by(n) })))));
+        ...list.slice(1).map((n) => el("p", {}, el("span", { text: `“${n.body}”` }), by(n) ? el("small", { text: " " + by(n) }) : null))));
     }
   }
   // after a saved price: "Notitie achterlaten?" and then "Je naam erbij?" – both may be skipped (user wish Dec 2026)
@@ -398,7 +398,7 @@
       el("div", { class: "ps-name" }, el("h2", { class: "ps-title", text: p ? p.name : "" }), el("p", { class: "ps-sub", text: tr("Bedankt! Je prijs staat erop.") })),
       el("div", { class: "ps-icons" }, iconBtn("close", tr("Sluiten"), { onclick: closeSheet })));
     const body = el("textarea", { class: "pf-note", maxlength: "140", rows: "3",
-      placeholder: tr("Een tip voor anderen, bijv. terras, darts, alleen pinnen"),
+      placeholder: "I got absolutely plastered here",                 // the user's own example text, same in both languages
       oninput: () => { count.textContent = `${body.value.length} / 140`; next.disabled = body.value.trim().length < 2; } });
     const count = el("p", { class: "pf-count", text: "0 / 140" });
     const msg = el("p", { class: "pf-msg", role: "status" });

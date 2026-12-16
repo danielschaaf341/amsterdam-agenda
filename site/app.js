@@ -67,7 +67,7 @@ const EN_TEXT = {
   "meldingen": "reports",
   "laatst": "last",
   "Klopt nog": "Still right", "Alle cafés": "All cafés", "Meer notities": "More notes", "Bedankt! Je prijs staat erop.": "Thanks! Your price is on the map.",
-  "Een tip voor anderen, bijv. terras, darts, alleen pinnen": "A tip for others, e.g. terrace, darts, card only", "Verder": "Next",
+  "Verder": "Next",
   "Notitie achterlaten?": "Leave a note?", "Nee, klaar": "No, done", "Je naam of bijnaam": "Your name or nickname",
   "Bedankt voor je tip!": "Thanks for the tip!", "Plaatsen": "Post", "Je naam erbij?": "Add your name?", "Mag leeg blijven.": "Optional.",
   "Anoniem": "Anonymous", "Links kunnen niet in een notitie.": "Links can't go in a note.", "Andere prijs": "Different price", "Nu": "Now", "voor een": "for a", "Wat betaalde je?": "What did you pay?",
