@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T14:46:10+01:00",
+ "generated": "2026-12-16T14:58:07+01:00",
  "window_days": 42,
- "count": 1109,
+ "count": 1110,
  "events": [
   {
    "id": "eye-1633828",
@@ -1113,7 +1113,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-17T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -12966,6 +12966,19 @@
    "added": "2026-12-09"
   },
   {
+   "id": "perdu-2d9a04e529cc",
+   "title": "AI-schaamte en het vuur van Prometheus",
+   "venue": "Perdu",
+   "start": "2027-01-19T20:00:00+01:00",
+   "url": "https://tickets.voordemensen.nl/perdu/iframes/1654",
+   "category": "talk",
+   "status": "normal",
+   "price": "€13,50",
+   "kind": "event",
+   "source": "perdu",
+   "added": "2026-12-16"
+  },
+  {
    "id": "concertgebouw-2f61498d30fe",
    "title": "Canto ostinato op vier vleugels en orgel door Jeroen van Veen & Friends",
    "venue": "Het Concertgebouw",
@@ -13502,7 +13515,7 @@
    "title": "Beginnings jan 2027",
    "venue": "Frascati",
    "start": "2027-01-21T20:00:00+01:00",
-   "url": "https://www.frascatitheater.nl/nl/agenda/beginnings-jan-2027-double-bill-l3yc",
+   "url": "https://www.frascatitheater.nl/nl/agenda/beginnings-jan-2027-l3yc",
    "category": "theatre",
    "status": "normal",
    "image": "https://img.frascatitheater.nl/tM6xdQfsA35WkYA9bz3VGi0-e7wM-LAG3s23_N2o74s/c:1592:899/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTU3MF9vcmlnLnBuZw",
@@ -13928,7 +13941,7 @@
    "title": "Beginnings jan 2027",
    "venue": "Frascati",
    "start": "2027-01-22T20:00:00+01:00",
-   "url": "https://www.frascatitheater.nl/nl/agenda/beginnings-jan-2027-double-bill-l3yc",
+   "url": "https://www.frascatitheater.nl/nl/agenda/beginnings-jan-2027-l3yc",
    "category": "theatre",
    "status": "normal",
    "image": "https://img.frascatitheater.nl/tM6xdQfsA35WkYA9bz3VGi0-e7wM-LAG3s23_N2o74s/c:1592:899/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTU3MF9vcmlnLnBuZw",
@@ -14372,7 +14385,7 @@
    "title": "Beginnings jan 2027",
    "venue": "Frascati",
    "start": "2027-01-23T20:00:00+01:00",
-   "url": "https://www.frascatitheater.nl/nl/agenda/beginnings-jan-2027-double-bill-l3yc",
+   "url": "https://www.frascatitheater.nl/nl/agenda/beginnings-jan-2027-l3yc",
    "category": "theatre",
    "status": "normal",
    "image": "https://img.frascatitheater.nl/tM6xdQfsA35WkYA9bz3VGi0-e7wM-LAG3s23_N2o74s/c:1592:899/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTU3MF9vcmlnLnBuZw",
