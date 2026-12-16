@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T00:58:18+01:00",
+ "generated": "2026-12-16T04:43:28+01:00",
  "window_days": 42,
- "count": 1101,
+ "count": 1103,
  "events": [
   {
    "id": "eye-1633828",
@@ -257,64 +257,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "filmhallen-9b24bc9e5e29",
-   "title": "Nineties bij Filmhallen",
-   "venue": "Filmhallen",
-   "start": "2026-12-15T18:40:00+01:00",
-   "url": "https://filmhallen.nl/agenda/",
-   "category": "film",
-   "end": "2026-12-30T21:15:00+01:00",
-   "status": "normal",
-   "kind": "series",
-   "subtitle": "20 films: Apollo 13, Conte d’hiver, Eyes Wide Shut, Ghost Dog: The Way of the Samurai, Good Will Hunting, Groundhog Day …",
-   "source": "filmhallen",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "bitterzoet-9032a086-00b4-45e4-b985-6e9eb2d04515",
-   "title": "Jollygood Coffeeshop 1 Year Anniversary",
-   "venue": "Bitterzoet",
-   "start": "2026-12-15T19:00:00+01:00",
-   "url": "https://bitterzoet.weticket.io/jollygood-coffeeshop-1-year-anniversary",
-   "category": "music",
-   "end": "2026-12-16T01:00:00+01:00",
-   "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/jollygood-coffeeshop-1-year-anniversary__by_bitterzoet__cover_photo-01a2329b-a5c4-7a39-b0dc-7501a096ae0e.jpeg",
-   "kind": "event",
-   "source": "bitterzoet",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "filmhallen-874c60b9c486",
-   "title": "Dune: Part Three (Preview)",
-   "venue": "Filmhallen",
-   "start": "2026-12-15T21:00:00+01:00",
-   "url": "https://filmhallen.nl/films/dune-part-three/",
-   "category": "film",
-   "end": "2026-12-23T21:00:00+01:00",
-   "status": "normal",
-   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
-   "kind": "series",
-   "subtitle": "Zaal 1",
-   "source": "filmhallen",
-   "added": "2026-12-03"
-  },
-  {
-   "id": "themovies-e53590481f32",
-   "title": "Dune: Part Three (Preview)",
-   "venue": "The Movies",
-   "start": "2026-12-15T21:00:00+01:00",
-   "url": "https://themovies.nl/films/dune-part-three/",
-   "category": "film",
-   "end": "2026-12-23T21:00:00+01:00",
-   "status": "normal",
-   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
-   "kind": "series",
-   "subtitle": "Zaal 1",
-   "source": "themovies",
-   "added": "2026-12-03"
-  },
-  {
    "id": "melkweg-28609",
    "title": "Techno Tuesday: Esther Dune",
    "venue": "Melkweg",
@@ -499,6 +441,20 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "filmhallen-9b24bc9e5e29",
+   "title": "Nineties bij Filmhallen",
+   "venue": "Filmhallen",
+   "start": "2026-12-16T18:45:00+01:00",
+   "url": "https://filmhallen.nl/agenda/",
+   "category": "film",
+   "end": "2026-12-30T21:15:00+01:00",
+   "status": "normal",
+   "kind": "series",
+   "subtitle": "19 films: Apollo 13, Conte d’hiver, Eyes Wide Shut, Ghost Dog: The Way of the Samurai, Good Will Hunting, Groundhog Day …",
+   "source": "filmhallen",
+   "added": "2026-12-02"
   },
   {
    "id": "melkweg-28665",
@@ -921,6 +877,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "filmhallen-874c60b9c486",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "Filmhallen",
+   "start": "2026-12-16T21:00:00+01:00",
+   "url": "https://filmhallen.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-23T21:00:00+01:00",
+   "status": "normal",
+   "image": "https://filmhallen.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "series",
+   "subtitle": "Zaal 1",
+   "source": "filmhallen",
+   "added": "2026-12-03"
+  },
+  {
    "id": "jazzin-206b98973b17",
    "title": "Jazz | Benjamin Herman, Miguel Rodriguez, Thomas Pol & Alexia Harpa",
    "venue": "Sociëteit de Kring",
@@ -931,6 +902,21 @@
    "kind": "event",
    "source": "jazzin",
    "added": "2026-12-06"
+  },
+  {
+   "id": "themovies-e53590481f32",
+   "title": "Dune: Part Three (Preview)",
+   "venue": "The Movies",
+   "start": "2026-12-16T21:00:00+01:00",
+   "url": "https://themovies.nl/films/dune-part-three/",
+   "category": "film",
+   "end": "2026-12-23T21:00:00+01:00",
+   "status": "normal",
+   "image": "https://themovies.nl/content/uploads/sites/4/2026/07/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-400x600.jpg",
+   "kind": "series",
+   "subtitle": "Zaal 2",
+   "source": "themovies",
+   "added": "2026-12-03"
   },
   {
    "id": "bourbonstreet-7bb01f73c1b3",
@@ -987,17 +973,16 @@
   },
   {
    "id": "instagram-18084523676378456-2026-12-17",
-   "title": "Taste Before You Waste: vroeg kerstdiner (laatste voor de pauze)",
-   "venue": "Taste Before You Waste",
-   "start": "2026-12-17T17:30:00+01:00",
-   "url": "https://www.instagram.com/p/DgYRkB7tl1o/",
+   "title": "Taste Before You Waste: kerstdiner",
+   "venue": "Dynamo Dapperhuis",
+   "start": "2026-12-17T17:00:00+01:00",
+   "url": "https://www.instagram.com/p/Dg-TEfiNvJq/",
    "category": "food",
-   "end": "2026-12-17T19:00:00+01:00",
    "status": "normal",
-   "price": "pay what you can",
+   "price": "op donatie (€ 5–15)",
    "kind": "event",
    "free": true,
-   "subtitle": "vegan diner van geredde voedseloverschotten · pay what you can",
+   "subtitle": "geroosterde groenten, lasagne, limoncello-tiramisu · aanmelden 020 46 20 360",
    "source": "instagram",
    "added": "2026-12-03"
   },
@@ -3537,6 +3522,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "instagram-5a15772ff05b",
+   "title": "Politically Incorrect met Pep & Greg",
+   "venue": "Boom Chicago",
+   "start": "2026-12-20T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/Dg-g5hxjMMc/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "politieke comedy, pubquiz en terugblik op Amerika in 2026",
+   "source": "instagram",
+   "added": "2026-12-16"
+  },
+  {
    "id": "instagram-18096886025171092-2026-12-20",
    "title": "Ciranda w/ Mr Mendel",
    "venue": "Doka",
@@ -5736,6 +5735,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "instagram-shelter-kerst-20261225",
+   "title": "Kerst bij Shelter",
+   "venue": "Shelter",
+   "start": "2026-12-25T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/Dg-Rd0MAxY2/",
+   "category": "club",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "holiday clubnacht",
+   "source": "instagram",
+   "added": "2026-12-16"
+  },
+  {
    "id": "concertgebouw-f543ebfcb1b9",
    "title": "Concertgebouworkest Kerstmatinee met Klaus Mäkelä",
    "venue": "Het Concertgebouw",
@@ -5916,6 +5929,20 @@
    "added": "2026-12-10"
   },
   {
+   "id": "instagram-shelter-kerst-20261226",
+   "title": "Kerst bij Shelter",
+   "venue": "Shelter",
+   "start": "2026-12-26T00:00:00+01:00",
+   "url": "https://www.instagram.com/p/Dg-Rd0MAxY2/",
+   "category": "club",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "holiday clubnacht",
+   "source": "instagram",
+   "added": "2026-12-16"
+  },
+  {
    "id": "jazzin-9eb1e973abc2",
    "title": "Kerstconcert 26 dec Lidy Blijdorp en Simon Adda Reys.",
    "venue": "Salon de IJzerstaven",
@@ -5935,7 +5962,7 @@
    "url": "https://splendor.stager.co/shop/default/events/111716347",
    "category": "music",
    "end": "2026-12-26T15:15:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "price": "€ 10,00–€ 20,00",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1459918/261226-kerstconcert-953e.JPG",
    "kind": "event",
@@ -15023,7 +15050,7 @@
    "venue": "Melkweg",
    "start": "2027-01-26T19:00:00+01:00",
    "url": "https://www.melkweg.nl/nl/agenda/stephen-lynch-26-01-2027",
-   "category": "music",
+   "category": "theatre",
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/dd28dd46-179a-43ad-8cb7-cea2ec05ecd1/Stephen-Lynch-Headshot.jpg",
    "kind": "event",
@@ -15063,7 +15090,7 @@
    "venue": "Paradiso",
    "start": "2027-01-26T19:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/food-for-funk-the-reunion/2960983",
-   "category": "food",
+   "category": "music",
    "status": "normal",
    "image": "https://assets.paradiso.nl/images/transforms/event/_100x100_crop_center-center_none/Header_FFF_Wake-Up_1920x960.jpg",
    "kind": "event",
