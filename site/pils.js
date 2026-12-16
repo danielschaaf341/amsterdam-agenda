@@ -270,6 +270,7 @@
     const s = $("#pils-sheet");
     kids = kids.filter((k) => k != null && k !== false);
     const own = kids[0]?.classList?.contains("ps-head");       // the café sheet brings its own close button
+    s.classList.remove("pricing");
     s.replaceChildren(...(own ? [] : [el("button", { class: "ms-close", type: "button", "aria-label": tr("Sluiten"), text: "×", onclick: closeSheet })]), ...kids);
     s.hidden = false;
     s.scrollTop = 0;
@@ -353,6 +354,7 @@
           onclick: (e) => submit(id, { size: main.size, price: main.price, happy_hour: false, confirm: true }, e.currentTarget) }),
         el("button", { class: "ps-alt", type: "button", text: tr("Andere prijs"), onclick: () => {
           hero.hidden = true; acts.hidden = true; if (extra) extra.hidden = true;
+          $("#pils-sheet").classList.add("pricing");             // only the form while typing: it fits above the keyboard
           sub.textContent = `${tr("Nu")} ${eur(main.price)} ${tr("voor een")} ${SIZE_LABEL[main.size].toLowerCase()}`;
           f.hidden = false; f.querySelector(".pf-price").focus();
           requestAnimationFrame(() => focusMap(p));
@@ -363,7 +365,7 @@
       ONLINE ? f : el("p", { class: "ps-none", text: tr("Prijzen toevoegen kan binnenkort.") }), recent);
     requestAnimationFrame(() => focusMap(p));
     setTimeout(() => focusMap(p), 400);                     // again once a map move (shared link, search) has settled
-    if (focusPrice && f) { if (!f.hidden) setTimeout(() => f.querySelector(".pf-price").focus(), 50); else acts.querySelector(".ps-alt").click(); }
+    if (focusPrice && f) { if (!f.hidden) f.querySelector(".pf-price").focus(); else acts.querySelector(".ps-alt").click(); }
     if (ONLINE) {
       try {
         if (notesOn) loadNotes(id, tip, recent);
@@ -400,7 +402,8 @@
     const head = el("div", { class: "ps-head" },
       el("div", { class: "ps-name" }, el("h2", { class: "ps-title", text: p ? p.name : "" }), el("p", { class: "ps-sub", text: tr("Bedankt! Je prijs staat erop.") })),
       el("div", { class: "ps-icons" }, iconBtn("close", tr("Sluiten"), { onclick: closeSheet })));
-    const body = el("textarea", { class: "pf-note", maxlength: "140", rows: "3",
+    const body = el("textarea", { class: "pf-note", maxlength: "140", rows: "3", enterkeyhint: "next",
+      onkeydown: (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (!next.disabled) askName(); } },
       placeholder: "I got absolutely plastered here",                 // the user's own example text, same in both languages
       oninput: () => { count.textContent = `${body.value.length} / 140`; next.disabled = body.value.trim().length < 2; } });
     const count = el("p", { class: "pf-count", text: "0 / 140" });
@@ -410,7 +413,8 @@
       el("div", { class: "ps-acts" }, el("button", { class: "ps-alt", type: "button", text: tr("Nee, klaar"), onclick: closeSheet }), next), msg));
     function askName() {
       const name = el("input", { class: "pf-brand", type: "text", maxlength: "30", autocomplete: "nickname",
-        placeholder: tr("Je naam of bijnaam"), value: store.get("pilsName", "") });
+        placeholder: tr("Je naam of bijnaam"), value: store.get("pilsName", ""), enterkeyhint: "send",
+        onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); send(true, go); } } });
       const send = async (withName, btn) => {
         if (btn.disabled) return;
         btn.disabled = true;
@@ -427,9 +431,10 @@
         el("blockquote", { class: "ps-tip" }, el("span", { text: `“${body.value.trim()}”` })),
         el("h3", { text: tr("Je naam erbij?") }), el("p", { class: "pf-hint", text: tr("Mag leeg blijven.") }), name,
         el("div", { class: "ps-acts" }, el("button", { class: "ps-alt", type: "button", text: tr("Anoniem"), onclick: (e) => send(false, e.currentTarget) }), go), msg));
-      setTimeout(() => name.focus(), 50);
+      // focus within the same tap: iOS only keeps the keyboard up (and opens it) for a focus inside the user's gesture
+      name.focus({ preventScroll: true });
     }
-    setTimeout(() => body.focus(), 50);
+    body.focus({ preventScroll: true });
   }
   function form(id, main) {
     let size = main ? main.size : store.get("pilsSize", "vaasje");
@@ -441,10 +446,10 @@
           seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.size === s))); } })));
     const valid = () => { const v = Number(price.value.replace(/[€\s]/g, "").replace(",", ".")); return v >= 1 && v <= 15 ? v : null; };
     const price = el("input", { class: "pf-price", type: "text", inputmode: "decimal", "aria-label": tr("Prijs in euro"),
-      autocomplete: "off", maxlength: "6", oninput: () => { btn.disabled = valid() === null; msg.textContent = ""; } });
+      autocomplete: "off", maxlength: "6", enterkeyhint: "done", oninput: () => { btn.disabled = valid() === null; msg.textContent = ""; } });
     const hhBtn = el("button", { class: "pf-chip", type: "button", "aria-pressed": "false", text: tr("Happy hour"),
       onclick: () => { hh = !hh; hhBtn.setAttribute("aria-pressed", String(hh)); } });
-    const brand = el("input", { class: "pf-brand", type: "text", maxlength: "30", placeholder: tr("Merk, bijv. Heineken"), autocomplete: "off", hidden: true });
+    const brand = el("input", { class: "pf-brand", type: "text", maxlength: "30", placeholder: tr("Merk, bijv. Heineken"), autocomplete: "off", enterkeyhint: "done", hidden: true });
     const brandBtn = el("button", { class: "pf-chip", type: "button", text: "+ " + tr("Merk"),
       onclick: () => { brandBtn.hidden = true; brand.hidden = false; brand.focus(); } });
     const msg = el("p", { class: "pf-msg", role: "status" });
@@ -462,6 +467,7 @@
   async function submit(id, body, btn, msg) {
     if (btn.disabled) return;
     btn.disabled = true;
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     const say = (t) => { if (msg) msg.textContent = t; else btn.textContent = t; };
     try {
       await post("reports", { place_id: id, ...body });
@@ -515,7 +521,8 @@
     setAddMode(false);
     if (pickMarker) pickMarker.remove();
     pickMarker = L.circleMarker(ll, { radius: 9, color: "#b8432c", weight: 3, fillOpacity: 0.2 }).addTo(map);
-    const name = el("input", { class: "pf-brand", type: "text", maxlength: "60", placeholder: tr("Naam van het café"), required: true });
+    const name = el("input", { class: "pf-brand", type: "text", maxlength: "60", placeholder: tr("Naam van het café"), required: true,
+      enterkeyhint: "done", autocomplete: "off" });
     const msg = el("p", { class: "pf-msg", role: "status" });
     const btn = el("button", { class: "pf-go", type: "submit", text: tr("Café toevoegen") });
     sheet(el("h2", { class: "ps-title", text: tr("Nieuw café") }),
@@ -537,7 +544,7 @@
           btn.disabled = false;
         }
       } }, name, btn, msg));
-    setTimeout(() => name.focus(), 50);
+    name.focus();
   }
 
   // ------------------------------------------------------------ toolbar
@@ -568,7 +575,7 @@
       el("p", { class: "ps-sub", text: tr("Kies het café, of tik een café op de kaart aan.") }), find, results,
       el("button", { class: "ps-ok pa-new", type: "button", text: tr("Café staat er niet bij? Zet het op de kaart"),
         onclick: () => { closeSheet(); setAddMode(true); } }));
-    setTimeout(() => find.focus(), 50);
+    find.focus();
   }
   let bound = false;
   function bind() {
@@ -578,6 +585,8 @@
     const all = $("#pils-all");
     all.checked = showAll;
     all.addEventListener("change", () => { showAll = all.checked; store.set("pilsAll", showAll); drawMarkers(); });
+    // Enter in the café search: close the keyboard so the map with the hits is visible
+    $("#pils-search").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); e.target.blur(); } });
     $("#pils-search").addEventListener("input", (e) => {
       query = e.target.value.trim();
       drawMarkers(); if (mode === "list") drawList();

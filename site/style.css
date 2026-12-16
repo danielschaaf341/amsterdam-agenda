@@ -1052,3 +1052,7 @@ html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0
 html.kb-open .map-sheet, html.kb-open .filter-sheet { bottom: var(--kb, 0px); max-height: calc(var(--vvh, 60vh) - 16px);
   padding-bottom: 12px; }
 html.kb-open .tabbar { visibility: hidden; }
+@media (max-width: 899px) { .map-sheet { transition: bottom .2s ease, max-height .2s ease; }
+  .filter-sheet { transition: transform .18s ease-out, bottom .2s ease; } }
+.pils-sheet.pricing .ps-notes, .pils-sheet.pricing .ps-more-notes, .pils-sheet.pricing .ps-recent { display: none; }
+.pils-sheet > input.pf-brand { display: block; width: 100%; }
