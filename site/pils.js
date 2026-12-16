@@ -22,6 +22,7 @@
   let loaded = null, lastFetch = 0, addMode = false;
   let mode = store.get("pilsMode3", "map");                 // map | list ("Top") – Pils opens on the map (user wish Dec 2026)
   let query = "";
+  let showAll = store.get("pilsAll", false);                // "Alle cafés" switch: grey dots for cafés without a price (off = only prices, user wish Dec 2026)
 
   const el = (tag, props = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -170,7 +171,8 @@
     for (const p of places.values()) {
       if (q && !p.name.toLowerCase().includes(q)) continue;
       const s = score(p.id);
-      if (!s && !q) {                  // cafés without a price: a quiet grey dot, as in the first version (user wish Dec 2026)
+      if (!s && !q) {                  // cafés without a price: a quiet grey dot, only with the "Alle cafés" switch on
+        if (!showAll) continue;
         L.circleMarker([p.lat, p.lng], { renderer: dots.options.renderer, radius: 4.5, weight: 1.5, color: "#fff",
           fillColor: "#9c958b", fillOpacity: 0.9 }).on("click", () => openPlace(p.id)).addTo(dots);
         continue;
@@ -484,7 +486,8 @@
     document.querySelectorAll("#pils-mode button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
     $("#pils-map").hidden = m !== "map";
     $("#pils-list").hidden = m !== "list";
-    $("#pils-search").hidden = m !== "map";                  // the top list has no search bar (user wish Dec 2026)
+    $("#pils-search").hidden = m !== "map";
+    $("#pils-all-wrap").hidden = m !== "map";                  // the top list has no search bar (user wish Dec 2026)
     if (m === "list" && query) { query = ""; $("#pils-search").value = ""; drawMarkers(); }
     if (m === "map" && map) requestAnimationFrame(() => map.invalidateSize());
     if (m === "list") { drawList(); loadFeed().then(() => mode === "list" && !query && drawList()); }
@@ -512,6 +515,9 @@
     if (bound) return;
     bound = true;
     $("#pils-mode").addEventListener("click", (e) => { const m = e.target.closest("button")?.dataset.mode; if (m) setMode(m); });
+    const all = $("#pils-all");
+    all.checked = showAll;
+    all.addEventListener("change", () => { showAll = all.checked; store.set("pilsAll", showAll); drawMarkers(); });
     $("#pils-search").addEventListener("input", (e) => {
       query = e.target.value.trim();
       drawMarkers(); if (mode === "list") drawList();

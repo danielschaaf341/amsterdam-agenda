@@ -1013,3 +1013,15 @@ html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0
 @keyframes cheersL { 0%, 70%, 100% { transform: rotate(-16deg) translate(6px, 2px); } 80% { transform: rotate(-6deg) translate(12px, 0); } }
 @keyframes cheersR { 0%, 70%, 100% { transform: rotate(16deg) translate(-6px, 2px); } 80% { transform: rotate(6deg) translate(-12px, 0); } }
 @media (prefers-reduced-motion: reduce) { .intro-beers svg { animation: none !important; } }
+
+/* "Alle cafés" switch next to Kaart/Top: on = grey dots for cafés without a price (Dec 2026) */
+.pils-all { margin-left: auto; display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; cursor: pointer; user-select: none; }
+.pils-all[hidden] { display: none; }
+.pils-all input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pils-all i { width: 42px; height: 26px; border-radius: 13px; background: var(--line); position: relative; transition: background .2s; flex: none; }
+.pils-all i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: left .2s; }
+.pils-all input:checked + i { background: #e8b84a; }
+.pils-all input:checked + i::after { left: 19px; }
+.pils-all input:focus-visible + i { outline: 2px solid var(--text); outline-offset: 2px; }
+.pils-all:has(input:checked) { color: var(--text); }
