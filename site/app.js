@@ -17,7 +17,7 @@ const EN_TEXT = {
   "Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.": "New in the app: a map with the price of a beer all over Amsterdam. Know one? Put it on the map.",
   "Naar de kaart": "Open the map", "Overslaan": "Skip", "Buurtcafé": "Local pub", "Bruin café": "Brown café", "Café op de hoek": "Corner bar", "Terug": "Back", "Volgende": "Next", "Aan de slag": "Let's go",
   "De kaart": "The map", "Elk prijskaartje is wat een vaasje daar kost.": "Each price tag is what a beer costs there.",
-  "Nieuw": "New", "Laat zien": "Show me", "Tik op Pils": "Tap Pils", "Een kaart met de prijs van een vaasje in heel Amsterdam. Alleen samen vullen we de kaart.": "A map with the price of a beer all over Amsterdam. Only together can we fill it.",
+  "Nieuw": "New", "Laat zien": "Show me", "Tik op Pils": "Tap Pils", "Een kaart met de prijs van een vaasje in heel Amsterdam. Laten we de kaart samen vullen!": "A map with the price of a beer all over Amsterdam. Let's fill it in together!",
   "Tik op een prijs": "Tap a price", "Je ziet het café. Klopt de prijs nog? Eén tik.": "You see the café. Price still right? One tap.",
   "Weet jij een prijs?": "Know a price?", "Tik op een café, of op Plek toevoegen bovenin.": "Tap a café, or Add a place at the top.",
   "De goedkoopste op een rij": "The cheapest, in a row", "Kijk onder Top. Groen is goedkoop, rood is duur.": "Look under Top. Green is cheap, red is pricey.",
@@ -978,7 +978,7 @@ function announce() {
     <div class="announce-actions"><button class="announce-later" type="button"></button><button class="announce-go" type="button"></button></div>`;
   box.querySelector(".intro-new").textContent = tr("Nieuw");
   box.querySelector("h2").textContent = tr("Goedkoop bier vind je hier");
-  box.querySelector("p").textContent = tr("Een kaart met de prijs van een vaasje in heel Amsterdam. Alleen samen vullen we de kaart.");
+  box.querySelector("p").textContent = tr("Een kaart met de prijs van een vaasje in heel Amsterdam. Laten we de kaart samen vullen!");
   const later = box.querySelector(".announce-later"), go = box.querySelector(".announce-go");
   later.textContent = tr("Later"); go.textContent = tr("Laat zien");
   const hide = () => { box.classList.remove("in"); setTimeout(() => box.remove(), 250); };
