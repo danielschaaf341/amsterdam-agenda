@@ -17,7 +17,7 @@ const EN_TEXT = {
   "Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.": "New in the app: a map with the price of a beer all over Amsterdam. Know one? Put it on the map.",
   "Naar de kaart": "Open the map", "Overslaan": "Skip", "Buurtcafé": "Local pub", "Bruin café": "Brown café", "Café op de hoek": "Corner bar", "Terug": "Back", "Volgende": "Next", "Aan de slag": "Let's go",
   "De kaart": "The map", "Elk prijskaartje is wat een vaasje daar kost.": "Each price tag is what a beer costs there.",
-  "Nieuw": "New", "Laat zien": "Show me", "Tik op Pils": "Tap Pils", "Een kaart met de prijs van een vaasje in heel Amsterdam.": "A map with the price of a beer all over Amsterdam.",
+  "Nieuw": "New", "Laat zien": "Show me", "Tik op Pils": "Tap Pils", "Een kaart met de prijs van een vaasje in heel Amsterdam. Alleen samen vullen we de kaart.": "A map with the price of a beer all over Amsterdam. Only together can we fill it.",
   "Tik op een prijs": "Tap a price", "Je ziet het café. Klopt de prijs nog? Eén tik.": "You see the café. Price still right? One tap.",
   "Weet jij een prijs?": "Know a price?", "Tik op een café, of op Plek toevoegen bovenin.": "Tap a café, or Add a place at the top.",
   "De goedkoopste op een rij": "The cheapest, in a row", "Kijk onder Top. Groen is goedkoop, rood is duur.": "Look under Top. Green is cheap, red is pricey.",
@@ -970,11 +970,15 @@ function announce() {
   box.className = "announce intro";
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-labelledby", "announce-title");
-  box.innerHTML = `<span class="intro-new"></span><h2 id="announce-title"></h2><p></p>
+  const beer = `<svg viewBox="0 0 32 40" aria-hidden="true"><path d="M5 11h22l-2.6 25.2a2 2 0 0 1-2 1.8H9.6a2 2 0 0 1-2-1.8z" fill="#e8a325"/>
+    <path d="M5 11h22l-.5 5H5.5z" fill="#f3c35a" opacity=".7"/><path d="M9 16v17M14 16v18" stroke="#fff" stroke-width="1.4" opacity=".45" stroke-linecap="round"/>
+    <path d="M4 12c-1.6-2.6.4-6 3.4-5.6C8.6 3 12.6 2.2 15 4.6c2.2-2.6 6.6-2.4 8 .6 3-.6 5.6 2.2 4.4 5.2C26.6 13 4.8 13.6 4 12z" fill="#fffaf0" stroke="#e9dcc0" stroke-width="1"/>
+    <path d="M5 11h22l-2.6 25.2a2 2 0 0 1-2 1.8H9.6a2 2 0 0 1-2-1.8z" fill="none" stroke="#c9861a" stroke-width="1.2"/></svg>`;
+  box.innerHTML = `<div class="intro-top"><span class="intro-new"></span><span class="intro-beers">${beer}${beer}${beer}</span></div><h2 id="announce-title"></h2><p></p>
     <div class="announce-actions"><button class="announce-later" type="button"></button><button class="announce-go" type="button"></button></div>`;
   box.querySelector(".intro-new").textContent = tr("Nieuw");
   box.querySelector("h2").textContent = tr("Goedkoop bier vind je hier");
-  box.querySelector("p").textContent = tr("Een kaart met de prijs van een vaasje in heel Amsterdam.");
+  box.querySelector("p").textContent = tr("Een kaart met de prijs van een vaasje in heel Amsterdam. Alleen samen vullen we de kaart.");
   const later = box.querySelector(".announce-later"), go = box.querySelector(".announce-go");
   later.textContent = tr("Later"); go.textContent = tr("Laat zien");
   const hide = () => { box.classList.remove("in"); setTimeout(() => box.remove(), 250); };
