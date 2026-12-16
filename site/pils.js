@@ -9,6 +9,8 @@
   const API = (CFG.api || "").replace(/\/$/, "");
   const ONLINE = Boolean(API);
   const CENTER = [52.3702, 4.8952];
+  // the map stays on Amsterdam (all cafés lie within 52.29–52.42 N, 4.79–5.04 E) plus a margin (user wish Dec 2026)
+  const BOUNDS = [[52.26, 4.70], [52.45, 5.12]];
   const SIZES = { vaasje: 250, fluitje: 200 };              // ml; no pint (always cheaper per ml, user wish Dec 2026)
   const SIZE_LABEL = { vaasje: tr("Vaasje"), fluitje: tr("Fluitje") };
   const BUCKETS = [12, 14, 16, 18];                         // €/l: vaasje € 3,00 · 3,50 · 4,00 · 4,50
@@ -147,7 +149,8 @@
     const box = $("#pils-map");
     box.replaceChildren();
     // attribution is shown at the bottom of the Bewaard view instead of over the map (agreed with them, Dec 2026)
-    map = L.map(box, { zoomControl: false, attributionControl: false, tap: true }).setView(CENTER, 14);
+    map = L.map(box, { zoomControl: false, attributionControl: false, tap: true,
+      maxBounds: BOUNDS, maxBoundsViscosity: 1, minZoom: 11 }).setView(CENTER, 14);
     const where = L.control({ position: "bottomright" });
     where.onAdd = () => {
       const b = el("button", { type: "button", class: "pils-locate", "aria-label": tr("Waar ben ik?"), title: tr("Waar ben ik?") });
