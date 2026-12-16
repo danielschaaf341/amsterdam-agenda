@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:54:39+01:00",
+ "generated": "2026-12-16T10:12:32+01:00",
  "window_days": 42,
  "count": 1104,
  "events": [
@@ -278,7 +278,7 @@
    "start": "2026-12-16T12:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/46170139-gratis-lunchconcert-winnaar-dutch-classical-talent",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "price": "gratis",
    "kind": "event",
    "free": true,
@@ -11213,7 +11213,7 @@
   },
   {
    "id": "paradiso-2962834",
-   "title": "DIP - CLUB KIDS Presents: LUXTURA",
+   "title": "DIP - CLUB KIDS Presents:LUXTURA",
    "venue": "Paradiso",
    "start": "2027-01-14T23:59:00+01:00",
    "url": "https://www.paradiso.nl/programma/dip-club-kids-presentsluxtura/2962834",
@@ -15056,20 +15056,6 @@
    "added": "2026-12-15"
   },
   {
-   "id": "richel-13158",
-   "title": "Open BAK",
-   "venue": "Theater De Richel",
-   "start": "2027-01-26T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/open-bak-28/",
-   "category": "theatre",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
-   "source": "richel",
-   "added": "2026-12-16"
-  },
-  {
    "id": "melkweg-28304",
    "title": "Stephen Lynch",
    "venue": "Melkweg",
@@ -15166,6 +15152,19 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470809/270126-LIJF-976c.png",
    "kind": "event",
    "source": "splendor",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "richel-13158",
+   "title": "Open BAK",
+   "venue": "Theater De Richel",
+   "start": "2027-01-26T20:15:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/open-bak-28/",
+   "category": "theatre",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Cabaret, Kleinkunst, Muziek, Poëzie, Theater",
+   "source": "richel",
    "added": "2026-12-16"
   },
   {
