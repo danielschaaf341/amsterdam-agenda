@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T14:04:49+01:00",
+ "generated": "2026-12-16T14:46:10+01:00",
  "window_days": 42,
- "count": 1106,
+ "count": 1109,
  "events": [
   {
    "id": "eye-1633828",
@@ -1338,6 +1338,21 @@
    "subtitle": "Expressieve trompettist uit Lissabon ontmoet vrijzinnige spelers uit New York. ‘Freshness through freedom’ (Jazzword). · Impro Focus",
    "source": "bimhuis",
    "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-c629635f0aab",
+   "title": "Shorter Notice",
+   "venue": "Cafe Quelle",
+   "start": "2026-12-17T20:30:00+01:00",
+   "url": "https://www.cafequelle.nl/",
+   "category": "jazz",
+   "end": "2026-12-17T23:59:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "jazzin",
+   "added": "2026-12-16"
   },
   {
    "id": "jazzin-dddca5d398ae",
@@ -4494,7 +4509,7 @@
    "start": "2026-12-21T15:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800942-familieconcert-let-it-snow-4",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -4812,7 +4827,7 @@
    "start": "2026-12-22T11:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800944-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -5419,6 +5434,18 @@
    "subtitle": "En verbied vogels om te fluiten",
    "source": "kleinekomedie",
    "added": "2026-12-02"
+  },
+  {
+   "id": "concertgebouw-609d031942d0",
+   "title": "Concertgebouworkest en Klaus Mäkelä spelen Mozart en Tsjaikovski",
+   "venue": "Het Concertgebouw",
+   "start": "2026-12-23T20:15:00+01:00",
+   "url": "https://www.concertgebouw.nl/concerten/45892416-concertgebouworkest-en-klaus-makela-spelen-mozart-en-tsjaikovski",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "source": "concertgebouw",
+   "added": "2026-12-16"
   },
   {
    "id": "jazzin-1e5fbabfc338",
@@ -9370,7 +9397,7 @@
    "url": "https://carre.nl/voorstelling/rufus-wainwright-metropole-orkest",
    "category": "music",
    "end": "2027-01-09T00:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "subtitle": "Wainwright Does Weill",
    "source": "carre",
@@ -14972,6 +14999,18 @@
    "subtitle": "Ziel & Zalig",
    "source": "kleinekomedie",
    "added": "2026-12-14"
+  },
+  {
+   "id": "concertgebouw-d2a3e0761f02",
+   "title": "Tbilisi Symphony Orchestra: Vakhtang Kakhidze’s Requiem",
+   "venue": "Het Concertgebouw",
+   "start": "2027-01-24T20:15:00+01:00",
+   "url": "https://www.concertgebouw.nl/concerten/46173574-tbilisi-symphony-orchestra-vakhtang-kakhidzes-requiem",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "source": "concertgebouw",
+   "added": "2026-12-16"
   },
   {
    "id": "muziekgebouw-15460-202701242015",
