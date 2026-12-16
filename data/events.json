@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T18:02:10+01:00",
+ "generated": "2026-12-16T22:33:01+01:00",
  "window_days": 42,
- "count": 1111,
+ "count": 1103,
  "events": [
   {
    "id": "eye-1633828",
@@ -55,20 +55,6 @@
    "url": "https://framerframed.nl/exposities/life-after-love/",
    "category": "other",
    "end": "2027-01-17T23:00:00+01:00",
-   "status": "normal",
-   "kind": "series",
-   "all_day": true,
-   "source": "framerframed",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "framerframed-dc70287a9079",
-   "title": "Tentoonstelling Framer Framed Noord: Reenactment or Filming with a Migrant Camera",
-   "venue": "Framer Framed",
-   "start": "2026-11-13T00:00:00+01:00",
-   "url": "https://framerframed.nl/exposities/tentoonstelling-framer-framed-noord-reenactment-or-filming-with-a-migrant-camera/",
-   "category": "other",
-   "end": "2026-12-16T23:00:00+01:00",
    "status": "normal",
    "kind": "series",
    "all_day": true,
@@ -257,34 +243,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "joesgarage-f897b2bf5ef8",
-   "title": "Joe's Salon",
-   "venue": "Joe's Garage",
-   "start": "2026-12-16T15:00:00+01:00",
-   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-16/joes-salon",
-   "category": "food",
-   "status": "normal",
-   "price": "op donatie",
-   "kind": "weekly",
-   "free": true,
-   "subtitle": "Elke wo 15:00",
-   "source": "joesgarage",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "joesgarage-6a5a02f8b097",
-   "title": "Arab Spring class",
-   "venue": "Joe's Garage",
-   "start": "2026-12-16T16:00:00+01:00",
-   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-16/arab-spring-class",
-   "category": "other",
-   "end": "2026-12-16T18:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "joesgarage",
-   "added": "2026-12-02"
-  },
-  {
    "id": "filmhallen-210616",
    "title": "Fleabag (National Theatre Live)",
    "venue": "Filmhallen",
@@ -411,19 +369,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "mezrab-4830",
-   "title": "Open Stage Storytelling Night",
-   "venue": "Mezrab",
-   "start": "2026-12-16T19:00:00+01:00",
-   "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/",
-   "category": "talk",
-   "end": "2026-12-16T21:30:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "mezrab",
-   "added": "2026-12-02"
-  },
-  {
    "id": "amsterdamalternative-23653",
    "title": "Zine Nite Amsterdam",
    "venue": "Nieuwland",
@@ -508,20 +453,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "zwijger-do-they-know-its-christmas",
-   "title": "Special: Do They Know It’s Christmas?",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-16T19:30:00+01:00",
-   "url": "https://dezwijger.nl/programma/do-they-know-its-christmas",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-2.04.42-PM.jpeg",
-   "kind": "event",
-   "subtitle": "Wat veranderde Live Aid voor de mensen in Ethiopië? In gesprek naar aanleiding van de podcast van NPO DOCS en NTR 'Do They Know It's Christmas?'. · IJzaal PDZ",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
    "id": "paradiso-2886959",
    "title": "IDA",
    "venue": "Paradiso",
@@ -578,21 +509,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "bijlmerparktheater-1736-202612162000",
-   "title": "Mijn moeder is een mens (10+)",
-   "venue": "Bijlmer Parktheater",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://www.bijlmerparktheater.nl/agenda/mijn-moeder-is-een-mens-10-1s8q",
-   "category": "theatre",
-   "status": "normal",
-   "price": "€ 9,50–€ 12,00",
-   "image": "https://img.bijlmerparktheater.nl/cdQtwRF_XiFbGgMUSwpKZQk8EChenflhOCUYmprE3hM/c:6720:3798:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cuYmlqbG1lcnBhcmt0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxMDY2OV9vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Sabrina NaberMacnack en Eigen Werk Theaterteam",
-   "source": "bijlmerparktheater",
-   "added": "2026-12-02"
-  },
-  {
    "id": "jazzin-01f214baf280",
    "title": "Muurbloem Jazz Jam Session",
    "venue": "Café de Muurbloem",
@@ -622,32 +538,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "comedycafe-10003423-1797451200-1797458400",
-   "title": "Esther's Time of the Month - Live Comedy Podcast met gast",
-   "venue": "Comedy Café",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://www.comedycafe.nl/agenda/esthers-time-of-the-month-live-comedy-podcast-met-gast-3/",
-   "category": "theatre",
-   "end": "2026-12-16T22:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "comedycafe",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "comedycafe-10003575-1797451200-1797458400",
-   "title": "Rogier Bak - Back To The Future",
-   "venue": "Comedy Café",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://www.comedycafe.nl/agenda/rogier-bak-back-to-the-future-2/",
-   "category": "theatre",
-   "end": "2026-12-16T22:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "comedycafe",
-   "added": "2026-12-02"
-  },
-  {
    "id": "maloemelo-3935-1797451200-1797472800",
    "title": "Herres op woensdag",
    "venue": "Maloe Melo",
@@ -673,35 +563,6 @@
    "kind": "event",
    "subtitle": "We Love Shakespeare Ensemble",
    "source": "amsterdamalternative",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "zwijger-wat-houdt-ons-tegen",
-   "title": "HUMAN x PdZ: Wat houdt ons tegen?",
-   "venue": "Pakhuis de Zwijger",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://dezwijger.nl/programma/wat-houdt-ons-tegen",
-   "category": "talk",
-   "status": "normal",
-   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/11/VPRO_WHOT_Uitsnede-v3_Geen-titel-scaled.jpg",
-   "kind": "event",
-   "subtitle": "Na bijna 50 afleveringen van de enige enige journalistieke klimaatserie op TV maken we met denkers en de makers zelf de balans op: wat houdt ons tegen? Hoe bereik je de ander? En welke rol spelen emoties hierin? · Grote Zaal PDZ",
-   "source": "zwijger",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "splendor-111725315",
-   "title": "Silent Night",
-   "venue": "Splendor",
-   "start": "2026-12-16T20:00:00+01:00",
-   "url": "https://splendor.stager.co/shop/default/events/111725315",
-   "category": "music",
-   "end": "2026-12-16T22:00:00+01:00",
-   "status": "normal",
-   "price": "€ 10,00–€ 20,00",
-   "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1468886/261216-duo-Hartig-Broekhans-LR-by-Claudia-Hansen-duo-b905.jpeg",
-   "kind": "event",
-   "source": "splendor",
    "added": "2026-12-02"
   },
   {
@@ -736,32 +597,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "concertgebouw-19d0d984ad66",
-   "title": "Violist Ava Bahari speelt Poulenc en Sarasate",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-16T20:15:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/42778350-violist-ava-bahari-speelt-poulenc-en-sarasate",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "muziekgebouw-15490-202612162015",
-   "title": "Winnaar Koningin Elisabethwedstrijd 2025",
-   "venue": "Muziekgebouw aan 't IJ",
-   "start": "2026-12-16T20:15:00+01:00",
-   "url": "https://www.muziekgebouw.nl/nl/agenda/winnaar-koningin-elisabethwedstrijd-2025-ml75",
-   "category": "music",
-   "status": "normal",
-   "image": "https://img.muziekgebouw.nl/gXIXI8Mocifoi8xJDM_dIflRgFDiyoe6NWOFAKrCoTc/c:4000:2263:nowe:0:232/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjMwM19vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Nikola Meeuwsen",
-   "source": "muziekgebouw",
-   "added": "2026-12-02"
-  },
-  {
    "id": "paradiso-2905454",
    "title": "Jungle by Night",
    "venue": "Paradiso",
@@ -773,21 +608,6 @@
    "kind": "event",
    "subtitle": "Amsterdams instrumentaal collectief",
    "source": "paradiso",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "bellevue-5985-202612162030",
-   "title": "L O S",
-   "venue": "Theater Bellevue",
-   "start": "2026-12-16T20:30:00+01:00",
-   "url": "https://www.theaterbellevue.nl/agenda/l-o-s-s3gv",
-   "category": "theatre",
-   "status": "normal",
-   "price": "€ 21,00",
-   "image": "https://img.theaterbellevue.nl/i30fQL94oq2Ig5X9Hdr5HwPY0V6kX5fNCq-mYpEqSCY/c:1191:673:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMTcwMV9vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Rory de Groot/Mezrab House of Creation · première",
-   "source": "bellevue",
    "added": "2026-12-02"
   },
   {
@@ -1403,7 +1223,7 @@
    "url": "https://depijp.rialtofilm.nl/nl/films/you-can-see-everything",
    "category": "film",
    "end": "2026-12-17T23:35:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://depijp.rialtofilm.nl/prod/media/you-can-see-everything-poster.jpg?guid=f55e2962-831e-4074-b1d6-aa730bed53b5",
    "kind": "event",
    "source": "rialto",
@@ -1959,7 +1779,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/magnificat-163z",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://img.muziekgebouw.nl/gb8FOIrq5Nf7G9fGrC6POh5LguREJIVhgvDHu7hKPIQ/c:8069:4560:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDI5Nl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nederlandse Bachvereniging",
@@ -5289,6 +5109,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "joesgarage-f897b2bf5ef8",
+   "title": "Joe's Salon",
+   "venue": "Joe's Garage",
+   "start": "2026-12-23T15:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-23/joes-salon",
+   "category": "food",
+   "status": "normal",
+   "price": "op donatie",
+   "kind": "weekly",
+   "free": true,
+   "subtitle": "Elke wo 15:00",
+   "source": "joesgarage",
+   "added": "2026-12-02"
+  },
+  {
    "id": "amsterdamalternative-22572",
    "title": "Lolobaki (2+ tot 100)",
    "venue": "Plein Theater",
@@ -5397,6 +5232,21 @@
    "kind": "event",
    "source": "vrankrijk",
    "added": "2026-12-02"
+  },
+  {
+   "id": "jazzin-3372e7e1a471",
+   "title": "Muurbloem Jazz Jam",
+   "venue": "Café de Muurbloem",
+   "start": "2026-12-23T20:00:00+01:00",
+   "url": "https://www.cafedemuurbloem.nl/#live",
+   "category": "jazz",
+   "end": "2026-12-23T23:59:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "jazzin",
+   "added": "2026-12-16"
   },
   {
    "id": "jazzin-3d0913d2e4c6",
@@ -7295,6 +7145,21 @@
    "added": "2026-12-02"
   },
   {
+   "id": "jazzin-430c3cd532ae",
+   "title": "Muurbloem Jazz Jam",
+   "venue": "Café de Muurbloem",
+   "start": "2026-12-30T20:00:00+01:00",
+   "url": "https://www.cafedemuurbloem.nl/#live",
+   "category": "jazz",
+   "end": "2026-12-30T23:59:00+01:00",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "source": "jazzin",
+   "added": "2026-12-16"
+  },
+  {
    "id": "qfactory-9b5d1db5-16c8-4962-9a4f-752e3d4cd87c",
    "title": "Q-Factory presents DiscQ - Disco Dance Classics",
    "venue": "Q-Factory",
@@ -8690,7 +8555,7 @@
    "start": "2027-01-05T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45939256-master-of-film-music-ennio-morricone",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -8944,7 +8809,7 @@
    "start": "2027-01-06T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45939255-master-of-film-music-ennio-morricone",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -10452,6 +10317,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "comedycafe-10003727-1799697600-1799704800",
+   "title": "Open Mic in het Nederlands",
+   "venue": "Comedy Café",
+   "start": "2027-01-11T20:00:00+01:00",
+   "url": "https://www.comedycafe.nl/agenda/open-mic-in-het-nederlands/",
+   "category": "theatre",
+   "end": "2027-01-11T22:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "comedycafe",
+   "added": "2026-12-16"
+  },
+  {
    "id": "nieuweanita-9716",
    "title": "Cinemanita",
    "venue": "De Nieuwe Anita",
@@ -10611,7 +10489,8 @@
    "url": "https://www.dekleinekomedie.nl/agenda/micha-wertheim-f7tn",
    "category": "theatre",
    "end": "2027-01-16T20:15:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
+   "price": "€ 29,00",
    "image": "https://img.dekleinekomedie.nl/R0p3Cyv0euKXjMQhyasFEno3_gaU2AnmMZfA3zEm7XU/c:2362:1335:nowe:0:1044/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNjk5N19vcmlnLmpwZw",
    "kind": "series",
    "subtitle": "Micha Wertheim voor iedereen - reprise",
@@ -10814,6 +10693,19 @@
    "subtitle": "concert nationaal",
    "source": "carre",
    "added": "2026-12-03"
+  },
+  {
+   "id": "comedycafe-10003764-1799870400-1799877600",
+   "title": "Dam Qui Rit Comedy Club - French night",
+   "venue": "Comedy Café",
+   "start": "2027-01-13T20:00:00+01:00",
+   "url": "https://www.comedycafe.nl/agenda/dam-qui-rit-comedy-club-french-night-6/",
+   "category": "theatre",
+   "end": "2027-01-13T22:00:00+01:00",
+   "status": "normal",
+   "kind": "event",
+   "source": "comedycafe",
+   "added": "2026-12-16"
   },
   {
    "id": "frascati-3295-202701132000",
@@ -11578,21 +11470,6 @@
    "kind": "event",
    "subtitle": "Nazanin Taheri · Theaterzaal",
    "source": "mozaiek",
-   "added": "2026-12-05"
-  },
-  {
-   "id": "ita-906",
-   "title": "The Current",
-   "venue": "Stadsschouwburg (ITA)",
-   "start": "2027-01-15T20:30:00+01:00",
-   "url": "https://ita.nl/nl/voorstellingen/the-current",
-   "category": "theatre",
-   "end": "2027-01-15T22:00:00+01:00",
-   "status": "sold_out",
-   "image": "https://media.ita.nl/media/the_current_socials_d3__3840-x-21609.jpg?guid=07ea1343-745c-4204-a82c-5366a3c52b32",
-   "kind": "event",
-   "subtitle": "Club Guy & Roni / Boris Acket / HIIIT · Dans",
-   "source": "ita",
    "added": "2026-12-05"
   },
   {
@@ -15246,6 +15123,18 @@
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/32/eventpublicationitem/1470809/270126-LIJF-976c.png",
    "kind": "event",
    "source": "splendor",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "concertgebouw-acc3e7117da1",
+   "title": "Close-up Concertgebouworkest: Musique de scène",
+   "venue": "Het Concertgebouw",
+   "start": "2027-01-26T20:15:00+01:00",
+   "url": "https://www.concertgebouw.nl/concerten/43353325-close-up-concertgebouworkest-musique-de-scene",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "source": "concertgebouw",
    "added": "2026-12-16"
   },
   {
