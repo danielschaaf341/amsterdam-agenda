@@ -1040,3 +1040,11 @@ html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0
 .pf-count { margin: -4px 0 0; text-align: right; font-size: 12px; color: var(--muted); }
 .pf-hint { margin: -6px 0 0; color: var(--muted); font-size: .85rem; }
 .pils-sheet .pils-form .ps-acts { margin-top: 2px; }
+
+/* iOS viewport fix (app.js fixViewport): keep bottom bars on the real screen edge after the keyboard closes,
+   and let the café sheet rest exactly on the tab bar */
+@media (max-width: 899px) {
+  .tabbar { bottom: calc(-1 * var(--kb-gap, 0px)); }
+  .filter-sheet { bottom: calc(-1 * var(--kb-gap, 0px)); }
+  .map-sheet { bottom: calc(var(--tabbar-h, calc(66px + env(safe-area-inset-bottom))) - 1px - var(--kb-gap, 0px)); }
+}

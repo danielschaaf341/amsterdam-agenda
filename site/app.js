@@ -1084,3 +1084,27 @@ async function load() {
 }
 
 load();
+
+// ---------------------------------------------------------------- iOS viewport fix
+// After the keyboard closes, iOS (above all the installed app) sometimes keeps the layout viewport short, so the
+// fixed tab bar floats mid-screen with the page showing below it. --kb-gap pushes the bottom bars back down to the
+// real screen edge; --tabbar-h lets the café sheet sit exactly on top of the tab bar (no strip of map between).
+(function fixViewport() {
+  const vv = window.visualViewport, root = document.documentElement, tb = document.querySelector(".tabbar");
+  const set = () => {
+    const gap = vv && vv.scale <= 1.01 ? Math.max(0, Math.round(vv.height + vv.offsetTop - window.innerHeight)) : 0;
+    root.style.setProperty("--kb-gap", gap + "px");
+    if (tb && tb.offsetHeight) root.style.setProperty("--tabbar-h", tb.offsetHeight + "px");
+  };
+  if (vv) { vv.addEventListener("resize", set); vv.addEventListener("scroll", set); }
+  window.addEventListener("resize", set);
+  window.addEventListener("orientationchange", () => setTimeout(set, 300));
+  document.addEventListener("focusout", (e) => {
+    if (!e.target.matches || !e.target.matches("input, textarea")) return;
+    // nudge iOS into restoring the full viewport, then measure again
+    setTimeout(() => { window.scrollTo(window.scrollX, window.scrollY); set(); }, 100);
+    setTimeout(set, 500);
+  });
+  if (tb && window.ResizeObserver) new ResizeObserver(set).observe(tb);
+  set();
+})();
