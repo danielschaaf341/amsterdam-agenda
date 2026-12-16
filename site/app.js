@@ -14,6 +14,8 @@ const EN = LANG === "en";
 const LOCALE = EN ? "en-GB" : "nl-NL";
 const EN_TEXT = {
   // Pils (Dec 2026)
+  "Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.": "New in the app: a map with the price of a beer all over Amsterdam. Know one? Put it on the map.",
+  "Naar de kaart": "Open the map",
   "Nieuw: Pils": "New: Beer",
   "Wat kost een vaasje in jouw kroeg? Op de nieuwe Pils-kaart zie je waar het bier het goedkoopst is, en vul je zelf prijzen aan. Samen maken we hem compleet.": "What does a beer cost at your local? The new Beer map shows where it's cheapest in Amsterdam, and you can add prices yourself. Let's fill it in together.",
   "Bekijk Pils": "Open Beer",
@@ -942,11 +944,11 @@ function announce() {
   box.className = "announce";
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-labelledby", "announce-title");
-  const h = document.createElement("h2"); h.id = "announce-title"; h.textContent = tr("Nieuw: Pils");
+  const h = document.createElement("h2"); h.id = "announce-title"; h.textContent = tr("Goedkoop bier vind je hier");
   const t = document.createElement("p");
-  t.textContent = tr("Wat kost een vaasje in jouw kroeg? Op de nieuwe Pils-kaart zie je waar het bier het goedkoopst is, en vul je zelf prijzen aan. Samen maken we hem compleet.");
+  t.textContent = tr("Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.");
   const row = document.createElement("div"); row.className = "announce-actions";
-  const go = document.createElement("button"); go.className = "announce-go"; go.textContent = tr("Bekijk Pils");
+  const go = document.createElement("button"); go.className = "announce-go"; go.textContent = tr("Naar de kaart");
   const later = document.createElement("button"); later.className = "announce-later"; later.textContent = tr("Later");
   const close = () => { store.set("announce", ANNOUNCE); box.classList.remove("in"); setTimeout(() => box.remove(), 250); };
   go.addEventListener("click", () => { close(); state.view = "map"; store.set("view", "map"); render(); window.scrollTo({ top: 0 }); });
