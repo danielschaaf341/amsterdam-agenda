@@ -610,5 +610,10 @@
     }
   }
 
-  window.PilsMap = { render, add: () => { if (!$("#pils-sheet").hidden && addMode) return; setAddMode(false); openAdd(); } };
+  // background warm-up (app.js preloadPils): cafés + prices, and the map style into the HTTP cache
+  function preload() {
+    load().catch(() => {});
+    if (window.maplibregl) fetch("https://tiles.openfreemap.org/styles/positron").catch(() => {});
+  }
+  window.PilsMap = { render, preload, add: () => { if (!$("#pils-sheet").hidden && addMode) return; setAddMode(false); openAdd(); } };
 })();

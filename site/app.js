@@ -715,7 +715,7 @@ function loadAsset([kind, url, sri]) {
     document.head.append(el);
   });
 }
-function renderMapView() {
+function loadMapAssets() {
   if (!mapReady) {
     // scripts in order (leaflet before markercluster before map.js), styles in parallel
     mapReady = Promise.all(MAP_ASSETS.filter((a) => a[0] === "css").map((a) => loadAsset(a).catch(() => {})))
@@ -727,7 +727,17 @@ function renderMapView() {
       mapReady = null;
     });
   }
-  mapReady.then(() => window.PilsMap && window.PilsMap.render()).catch(() => {});
+  return mapReady;
+}
+function renderMapView() {
+  loadMapAssets().then(() => window.PilsMap && window.PilsMap.render()).catch(() => {});
+}
+// Warm Pils up in the background once the agenda is on screen (user wish Dec 2026): the map scripts, cafés, prices
+// and map style are then ready by the time someone taps the Pils tab. Skipped with data saver on.
+function preloadPils() {
+  if (navigator.connection && navigator.connection.saveData) return;
+  const go = () => { if (!mapReady) loadMapAssets().then(() => window.PilsMap && window.PilsMap.preload && window.PilsMap.preload()).catch(() => {}); };
+  setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(go, { timeout: 3000 }) : go()), 1500);
 }
 
 function renderStatus(status, generated) {
@@ -1081,6 +1091,7 @@ async function load() {
   renderVenues();
   render();
   setTimeout(announce, 700);
+  preloadPils();
 }
 
 load();
