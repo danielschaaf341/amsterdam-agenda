@@ -16,7 +16,8 @@ const EN_TEXT = {
   // Pils (Dec 2026)
   "Nieuw in de app: een kaart met de prijs van een vaasje in heel Amsterdam. Weet jij er een? Zet hem erop.": "New in the app: a map with the price of a beer all over Amsterdam. Know one? Put it on the map.",
   "Naar de kaart": "Open the map", "Overslaan": "Skip", "Buurtcafé": "Local pub", "Bruin café": "Brown café", "Café op de hoek": "Corner bar", "Terug": "Back", "Volgende": "Next", "Aan de slag": "Let's go",
-  "Op de kaart zie je wat een vaasje kost, in heel Amsterdam.": "The map shows what a beer costs, all over Amsterdam.",
+  "De kaart": "The map", "Elk prijskaartje is wat een vaasje daar kost.": "Each price tag is what a beer costs there.",
+  "Nieuw": "New", "Laat zien": "Show me", "Tik op Pils": "Tap Pils", "Een kaart met de prijs van een vaasje in heel Amsterdam.": "A map with the price of a beer all over Amsterdam.",
   "Tik op een prijs": "Tap a price", "Je ziet het café. Klopt de prijs nog? Eén tik.": "You see the café. Price still right? One tap.",
   "Weet jij een prijs?": "Know a price?", "Tik op een café, of op Plek toevoegen bovenin.": "Tap a café, or Add a place at the top.",
   "De goedkoopste op een rij": "The cheapest, in a row", "Kijk onder Top. Groen is goedkoop, rood is duur.": "Look under Top. Green is cheap, red is pricey.",
@@ -936,7 +937,7 @@ function bind() {
 // Shown once to everyone who opens the app after this update (remembered in localStorage); the Pils tab keeps a small
 // dot until it has been opened once. Four short cards with a small picture each, tap "Volgende" or swipe (user wish
 // Dec 2026: show how it works, but little to read). To announce something new later: change ANNOUNCE and TOUR.
-const ANNOUNCE = "pils-tour-1";
+const ANNOUNCE = "pils-tour-2";   // "2": NIEUW card + spotlight on the Pils tab first
 function markPilsSeen() {
   store.set("pilsVisited", true);
   document.querySelector('.tabbar button[data-view="map"]')?.classList.remove("is-new");
@@ -944,7 +945,7 @@ function markPilsSeen() {
 // pictures are our own fixed markup (no visitor text), built with tr() for the language
 const tag = (cls, text) => `<span class="tt-tag ${cls}">${text}</span>`;
 const TOUR = [
-  { h: "Goedkoop bier vind je hier", t: "Op de kaart zie je wat een vaasje kost, in heel Amsterdam.",
+  { h: "De kaart", t: "Elk prijskaartje is wat een vaasje daar kost.",
     pic: () => `<div class="tt-map"><i class="tt-canal"></i><i class="tt-canal two"></i>
       ${tag("g a", "€ 2,80")}${tag("y b", "€ 3,50")}${tag("r c", "€ 4,60")}${tag("o d", "€ 3,90")}<i class="tt-dot e"></i><i class="tt-dot f"></i><i class="tt-dot g2"></i></div>` },
   { h: "Tik op een prijs", t: "Je ziet het café. Klopt de prijs nog? Eén tik.",
@@ -959,21 +960,67 @@ const TOUR = [
       <ol class="tt-list"><li><span>${tr("Buurtcafé")}</span>${tag("g", "€ 2,60")}</li><li><span>${tr("Bruin café")}</span>${tag("g", "€ 2,90")}</li>
       <li><span>${tr("Café op de hoek")}</span>${tag("y", "€ 3,40")}</li></ol>` },
 ];
+// step 1: a card with a big NIEUW; "Laat zien" puts a spotlight on the Pils tab; tapping it opens the map, where the
+// tour cards explain the buttons (user wish Dec 2026). Already on Pils: the tour starts right away.
 function announce() {
   const tab = document.querySelector('.tabbar button[data-view="map"]');
   if (!store.get("pilsVisited", false) && tab) tab.classList.add("is-new");
   if (store.get("announce", "") === ANNOUNCE) return;
+  const box = document.createElement("div");
+  box.className = "announce intro";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-labelledby", "announce-title");
+  box.innerHTML = `<span class="intro-new"></span><h2 id="announce-title"></h2><p></p>
+    <div class="announce-actions"><button class="announce-later" type="button"></button><button class="announce-go" type="button"></button></div>`;
+  box.querySelector(".intro-new").textContent = tr("Nieuw");
+  box.querySelector("h2").textContent = tr("Goedkoop bier vind je hier");
+  box.querySelector("p").textContent = tr("Een kaart met de prijs van een vaasje in heel Amsterdam.");
+  const later = box.querySelector(".announce-later"), go = box.querySelector(".announce-go");
+  later.textContent = tr("Later"); go.textContent = tr("Laat zien");
+  const hide = () => { box.classList.remove("in"); setTimeout(() => box.remove(), 250); };
+  later.addEventListener("click", () => { store.set("announce", ANNOUNCE); hide(); });
+  go.addEventListener("click", () => { hide(); if (state.view === "map" || !tab) startTour(); else spotlight(tab); });
+  document.body.append(box);
+  requestAnimationFrame(() => box.classList.add("in"));
+}
+// step 2: dim everything except the Pils tab, with a pulsing ring and "Tik op Pils"
+function spotlight(tab) {
+  const layer = document.createElement("div");
+  layer.className = "spot";
+  layer.innerHTML = `<div class="spot-ring"></div><div class="spot-bubble"></div>`;
+  layer.querySelector(".spot-bubble").textContent = tr("Tik op Pils");
+  const place = () => {
+    const r = tab.getBoundingClientRect(), pad = 6;
+    Object.assign(layer.querySelector(".spot-ring").style, { left: r.left - pad + "px", top: r.top - pad + "px",
+      width: r.width + pad * 2 + "px", height: r.height + pad * 2 + "px" });
+    const bub = layer.querySelector(".spot-bubble");
+    bub.style.left = r.left + r.width / 2 + "px";
+    bub.style.bottom = window.innerHeight - r.top + 18 + "px";
+  };
+  place();
+  window.addEventListener("resize", place);
+  layer.addEventListener("click", () => {             // anywhere: the tab is what we point at, and there is no other way out
+    window.removeEventListener("resize", place);
+    layer.remove();
+    tab.click();
+    setTimeout(startTour, 700);                      // let the map appear first
+  });
+  document.body.append(layer);
+  requestAnimationFrame(() => layer.classList.add("in"));
+}
+// step 3: four short cards on the map, tap "Volgende" or swipe
+function startTour() {
   const onPils = state.view === "map";
   let i = 0;
   const box = document.createElement("div");
   box.className = "announce tour";
   box.setAttribute("role", "dialog");
-  box.setAttribute("aria-labelledby", "announce-title");
-  box.innerHTML = `<div class="tour-pic" aria-hidden="true"></div><h2 id="announce-title"></h2><p></p>
+  box.setAttribute("aria-labelledby", "tour-title");
+  box.innerHTML = `<div class="tour-pic" aria-hidden="true"></div><h2 id="tour-title"></h2><p></p>
     <div class="tour-foot"><div class="tour-dots">${TOUR.map(() => "<i></i>").join("")}</div>
     <div class="announce-actions"><button class="announce-later" type="button"></button><button class="announce-go" type="button"></button></div></div>`;
-  const [pic, h, t, later, go] = ["tour-pic", "announce-title", "", "announce-later", "announce-go"].map((c, k) =>
-    k === 1 ? box.querySelector("h2") : k === 2 ? box.querySelector("p") : box.querySelector("." + c));
+  const pic = box.querySelector(".tour-pic"), h = box.querySelector("h2"), t = box.querySelector("p");
+  const later = box.querySelector(".announce-later"), go = box.querySelector(".announce-go");
   const show = (n) => {
     i = Math.max(0, Math.min(TOUR.length - 1, n));
     const step = TOUR[i];

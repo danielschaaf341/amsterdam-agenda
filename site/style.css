@@ -982,3 +982,24 @@ html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0
 .tt-list li span { flex: 1; }
 .tt-list .tt-tag { position: static; box-shadow: none; padding: 0; }
 @media (prefers-reduced-motion: reduce) { .tt-finger, .tt-plus, .tt-caret { animation: none; } }
+
+/* Pils intro (Dec 2026): card with a big NIEUW, then a spotlight on the Pils tab, then the tour on the map */
+.announce.intro { padding: 18px 18px 14px; max-width: 420px; margin: 0 auto; }
+@media (min-width: 900px) { .announce.intro { left: 50%; right: auto; width: 400px; transform: translate(-50%, 12px); }
+  .announce.intro.in { transform: translate(-50%, 0); } }
+.intro-new { display: inline-block; background: #f6e7c1; color: #5c4100; font-weight: 800; font-size: 22px; letter-spacing: .06em;
+  text-transform: uppercase; padding: 6px 14px 5px; border-radius: 10px; margin-bottom: 10px; transform: rotate(-2deg); }
+.announce.intro h2 { font-size: 22px; }
+.announce.intro .announce-go, .tour .announce-go { background: #f6e7c1; color: #5c4100; border-color: #f6e7c1 !important; }
+.spot { position: fixed; inset: 0; z-index: 1150; cursor: pointer; opacity: 0; transition: opacity .25s; }
+.spot.in { opacity: 1; }
+.spot-ring { position: fixed; border-radius: 16px; box-shadow: 0 0 0 9999px rgba(20, 16, 12, .6); pointer-events: none; }
+.spot-ring::after { content: ""; position: absolute; inset: -4px; border-radius: 20px; border: 3px solid #f6e7c1;
+  animation: spotPulse 1.3s ease-out infinite; }
+@keyframes spotPulse { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.35); opacity: 0; } }
+.spot-bubble { position: fixed; transform: translateX(-50%); background: #f6e7c1; color: #5c4100; font-weight: 700; font-size: 18px;
+  padding: 10px 16px; border-radius: 14px; white-space: nowrap; animation: spotBob 1.3s ease-in-out infinite; }
+.spot-bubble::after { content: ""; position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%);
+  border: 9px solid transparent; border-top-color: #f6e7c1; border-bottom: 0; }
+@keyframes spotBob { 50% { transform: translate(-50%, -6px); } }
+@media (prefers-reduced-motion: reduce) { .spot-ring::after, .spot-bubble { animation: none; } }
