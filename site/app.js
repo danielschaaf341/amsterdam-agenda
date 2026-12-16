@@ -19,7 +19,7 @@ const EN_TEXT = {
   "Op de kaart zie je wat een vaasje kost, in heel Amsterdam.": "The map shows what a beer costs, all over Amsterdam.",
   "Tik op een prijs": "Tap a price", "Je ziet het café. Klopt de prijs nog? Eén tik.": "You see the café. Price still right? One tap.",
   "Weet jij een prijs?": "Know a price?", "Tik op een café, of op Plek toevoegen bovenin.": "Tap a café, or Add a place at the top.",
-  "De goedkoopste op een rij": "The cheapest, in a row", "Tik bovenaan op Top.": "Tap Top at the top.",
+  "De goedkoopste op een rij": "The cheapest, in a row", "Kijk onder Top. Groen is goedkoop, rood is duur.": "Look under Top. Green is cheap, red is pricey.",
   "Nieuw: Pils": "New: Beer",
   "Wat kost een vaasje in jouw kroeg? Op de nieuwe Pils-kaart zie je waar het bier het goedkoopst is, en vul je zelf prijzen aan. Samen maken we hem compleet.": "What does a beer cost at your local? The new Beer map shows where it's cheapest in Amsterdam, and you can add prices yourself. Let's fill it in together.",
   "Bekijk Pils": "Open Beer",
@@ -954,7 +954,7 @@ const TOUR = [
   { h: "Weet jij een prijs?", t: "Tik op een café, of op Plek toevoegen bovenin.",
     pic: () => `<div class="tt-top"><span class="tt-plus">+ ${tr("Plek toevoegen")}</span></div>
       <div class="tt-sheet"><div class="tt-field">€ <b>3,70</b><i class="tt-caret"></i></div><span class="tt-beer wide">${tr("Opslaan")}</span></div>` },
-  { h: "De goedkoopste op een rij", t: "Tik bovenaan op Top.",
+  { h: "De goedkoopste op een rij", t: "Kijk onder Top. Groen is goedkoop, rood is duur.",
     pic: () => `<div class="tt-seg"><span>${tr("Kaart")}</span><span class="on">${tr("Top")}</span></div>
       <ol class="tt-list"><li><span>${tr("Buurtcafé")}</span>${tag("g", "€ 2,60")}</li><li><span>${tr("Bruin café")}</span>${tag("g", "€ 2,90")}</li>
       <li><span>${tr("Café op de hoek")}</span>${tag("y", "€ 3,40")}</li></ol>` },
