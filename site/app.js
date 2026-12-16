@@ -1105,6 +1105,12 @@ load();
   const set = () => {
     const gap = vv && vv.scale <= 1.01 ? Math.max(0, Math.round(vv.height + vv.offsetTop - window.innerHeight)) : 0;
     root.style.setProperty("--kb-gap", gap + "px");
+    // keyboard open: lift the bottom sheets above it and fit them in the visible part, so you see what you type
+    const kb = vv && vv.scale <= 1.01 ? Math.max(0, Math.round(window.innerHeight - vv.height - vv.offsetTop)) : 0;
+    const typing = kb > 80 && document.activeElement && document.activeElement.matches("input, textarea");
+    root.classList.toggle("kb-open", !!typing);
+    root.style.setProperty("--kb", (typing ? kb : 0) + "px");
+    if (vv) root.style.setProperty("--vvh", Math.round(vv.height) + "px");
     if (tb && tb.offsetHeight) root.style.setProperty("--tabbar-h", tb.offsetHeight + "px");
   };
   if (vv) { vv.addEventListener("resize", set); vv.addEventListener("scroll", set); }
@@ -1115,6 +1121,13 @@ load();
     // nudge iOS into restoring the full viewport, then measure again
     setTimeout(() => { window.scrollTo(window.scrollX, window.scrollY); set(); }, 100);
     setTimeout(set, 500);
+  });
+  // focusing a field in a sheet: once the keyboard is up, scroll that field into view inside the sheet
+  document.addEventListener("focusin", (e) => {
+    const t = e.target;
+    if (!t.matches || !t.matches("input:not([type=checkbox]), textarea") || !t.closest(".map-sheet, .filter-sheet")) return;
+    setTimeout(set, 50);
+    setTimeout(() => { set(); t.scrollIntoView({ block: "center", behavior: "smooth" }); }, 350);
   });
   if (tb && window.ResizeObserver) new ResizeObserver(set).observe(tb);
   set();

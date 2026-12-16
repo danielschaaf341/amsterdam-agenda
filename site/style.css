@@ -1048,3 +1048,7 @@ html[data-design] .top .pils-plus { width: auto; min-width: 0; padding: 0 14px 0
   .filter-sheet { bottom: calc(-1 * var(--kb-gap, 0px)); }
   .map-sheet { bottom: calc(var(--tabbar-h, calc(66px + env(safe-area-inset-bottom))) - 1px - var(--kb-gap, 0px)); }
 }
+/* keyboard open (app.js fixViewport): sheets sit right on top of the keyboard and fit in what is still visible */
+html.kb-open .map-sheet, html.kb-open .filter-sheet { bottom: var(--kb, 0px); max-height: calc(var(--vvh, 60vh) - 16px);
+  padding-bottom: 12px; }
+html.kb-open .tabbar { visibility: hidden; }

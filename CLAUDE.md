@@ -182,6 +182,8 @@ links land here too; internal view id stays "map"). `app.js` lazy-loads Leaflet 
 - `site/pils/config.js` holds the REST base + public anon key (safe to publish); empty = read-only cafés.
   The update workflow pings the API daily so the free project doesn't pause.
 - Visitor text (café names, brands) is only ever set with textContent.
+- Typing on phones (app.js `fixViewport`): while the keyboard is open (`html.kb-open`, `--kb`, `--vvh` from visualViewport)
+  the café/filter sheets sit on top of the keyboard and the focused field scrolls into view; the tab bar hides.
 - Design (Dec 2026, unslop direction A + B/D): calm light base map in every theme = OpenFreeMap "positron" vector
   tiles drawn by MapLibre GL 4.7.1 inside Leaflet (`site/vendor/leaflet-maplibre-gl.js`, vendored) with blue water /
   green parks, locked to Amsterdam + margin (`BOUNDS` in pils.js, minZoom 11; user wish Dec 2026); fallback OSM raster with a CSS filter. Flat white price tags, price text in the bucket colour, no legend; cafés without a price are quiet grey
