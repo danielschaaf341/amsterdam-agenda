@@ -20,6 +20,7 @@
   let places = new Map();          // id -> {id, name, lat, lng, user?}
   let prices = new Map();          // id -> {vaasje?:{price,n,last}, fluitje?:…, hh: {vaasje?…}}
   let loaded = null, lastFetch = 0, addMode = false;
+  let notesOn = false;             // true once the `notes` table exists in Supabase (pils/notes.sql)
   let mode = store.get("pilsMode3", "map");                 // map | list ("Top") – Pils opens on the map (user wish Dec 2026)
   let query = "";
   let showAll = store.get("pilsAll", false);                // "Alle cafés" switch: grey dots for cafés without a price (off = only prices, user wish Dec 2026)
@@ -70,10 +71,12 @@
         for (const p of seed.places) places.set(p.id, p);
       }
       if (ONLINE) {
-        const [extra, rows] = await Promise.all([
+        const [extra, rows, notesProbe] = await Promise.all([
           api("/pils_places?select=id,name,lat,lng").catch(() => []),
           api("/pils_prices?select=place_id,size,happy_hour,price,n,last_at"),
+          api("/pils_notes?select=place_id&limit=1").then(() => true, () => false),
         ]);
+        notesOn = notesProbe;
         for (const p of extra) places.set(p.id, { ...p, user: true });
         prices = new Map(); addPrices(rows);
       }
@@ -94,13 +97,15 @@
     if (res.ok) return;
     let msg = "";
     try { msg = (await res.json()).message || ""; } catch { /* not json */ }
-    throw new Error(/rate_limit/.test(msg) ? "rate" : /duplicate/.test(msg) ? "dup" : /check constraint/.test(msg) ? "check" : "net");
+    throw new Error(/rate_limit/.test(msg) ? "rate" : /duplicate/.test(msg) ? "dup" : /\blink\b/.test(msg) ? "link"
+      : /check constraint/.test(msg) ? "check" : "net");
   }
   const ERR = {
     rate: "Even rustig aan: te veel meldingen vanaf dit netwerk. Probeer het over een uur nog eens.",
     dup: "Deze prijs heb je net al gemeld.",
     check: "Die prijs kan niet kloppen (tussen € 1 en € 15).",
     net: "Opslaan lukte niet. Probeer het later opnieuw.",
+    link: "Links kunnen niet in een notitie.",
   };
 
   // a café's best deal: the size (vaasje/fluitje) with the lowest price per litre, so a cheap-looking fluitje
@@ -325,6 +330,7 @@
         iconBtn("share", tr("Delen"), { onclick: () => shareCafe(p) }),
         iconBtn("close", tr("Sluiten"), { onclick: closeSheet })));
     const recent = el("details", { class: "ps-recent", hidden: true });
+    const tip = el("div", { class: "ps-notes", hidden: true });          // A: latest note under the price, B: the others below
     let hero = null, acts = null, extra = null, sizeLine = null;
     if (main) {
       const old = isOld(main.last);
@@ -350,13 +356,14 @@
         } }));
       f.hidden = true;
     }
-    sheet(head, hero, extra, acts,
+    sheet(head, hero, extra, tip, acts,
       ONLINE ? f : el("p", { class: "ps-none", text: tr("Prijzen toevoegen kan binnenkort.") }), recent);
     requestAnimationFrame(() => focusMap(p));
     setTimeout(() => focusMap(p), 400);                     // again once a map move (shared link, search) has settled
     if (focusPrice && f) { if (!f.hidden) setTimeout(() => f.querySelector(".pf-price").focus(), 50); else acts.querySelector(".ps-alt").click(); }
     if (ONLINE) {
       try {
+        if (notesOn) loadNotes(id, tip, recent);
         const list = await api(`/pils_recent?place_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=8`);
         if (main && sizeLine) {             // brand of the latest report that names one, instead of "25 cl" (user wish Dec 2026)
           const b = list.find((r) => r.brand && r.size === main.size && !r.happy_hour)?.brand;
@@ -370,6 +377,56 @@
         }
       } catch { /* sheet still works without the history */ }
     }
+  }
+  // notes (Dec 2026): the latest one as a quote under the price, older ones in a small list above "Laatste meldingen"
+  async function loadNotes(id, tip, recent) {
+    let list = [];
+    try { list = await api(`/pils_notes?place_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=10`); } catch { return; }
+    if (!list.length) return;
+    const by = (n) => (n.name ? "— " + n.name : "");                  // no date (user wish Dec 2026)
+    tip.replaceChildren(el("blockquote", { class: "ps-tip" }, el("span", { text: `“${list[0].body}”` }), by(list[0]) ? el("small", { text: by(list[0]) }) : null));
+    tip.hidden = false;
+    if (list.length > 1) {
+      recent.before(el("div", { class: "ps-more-notes" }, el("h3", { text: tr("Meer notities") }),
+        ...list.slice(1).map((n) => el("p", {}, el("span", { text: `“${n.body}”` }), by(n) ? el("small", { text: " " + by(n) }) : null))));
+    }
+  }
+  // after a saved price: "Notitie achterlaten?" and then "Je naam erbij?" – both may be skipped (user wish Dec 2026)
+  function askNote(id) {
+    const p = places.get(id);
+    const head = el("div", { class: "ps-head" },
+      el("div", { class: "ps-name" }, el("h2", { class: "ps-title", text: p ? p.name : "" }), el("p", { class: "ps-sub", text: tr("Bedankt! Je prijs staat erop.") })),
+      el("div", { class: "ps-icons" }, iconBtn("close", tr("Sluiten"), { onclick: closeSheet })));
+    const body = el("textarea", { class: "pf-note", maxlength: "140", rows: "3",
+      placeholder: "I got absolutely plastered here",                 // the user's own example text, same in both languages
+      oninput: () => { count.textContent = `${body.value.length} / 140`; next.disabled = body.value.trim().length < 2; } });
+    const count = el("p", { class: "pf-count", text: "0 / 140" });
+    const msg = el("p", { class: "pf-msg", role: "status" });
+    const next = el("button", { class: "ps-go", type: "button", text: tr("Verder"), disabled: true, onclick: () => askName() });
+    sheet(head, el("div", { class: "pils-form" }, el("h3", { text: tr("Notitie achterlaten?") }), body, count,
+      el("div", { class: "ps-acts" }, el("button", { class: "ps-alt", type: "button", text: tr("Nee, klaar"), onclick: closeSheet }), next), msg));
+    function askName() {
+      const name = el("input", { class: "pf-brand", type: "text", maxlength: "30", autocomplete: "nickname",
+        placeholder: tr("Je naam of bijnaam"), value: store.get("pilsName", "") });
+      const send = async (withName, btn) => {
+        if (btn.disabled) return;
+        btn.disabled = true;
+        const n = withName ? name.value.trim() : "";
+        if (withName) store.set("pilsName", n);
+        try {
+          await post("notes", { place_id: id, body: body.value.trim(), name: n || null });
+          closeSheet();
+          toast(tr("Bedankt voor je tip!"));
+        } catch (e) { msg.textContent = tr(ERR[e.message] || ERR.net); btn.disabled = false; }
+      };
+      const go = el("button", { class: "ps-go", type: "button", text: tr("Plaatsen"), onclick: (e) => send(true, e.currentTarget) });
+      sheet(head, el("div", { class: "pils-form" },
+        el("blockquote", { class: "ps-tip" }, el("span", { text: `“${body.value.trim()}”` })),
+        el("h3", { text: tr("Je naam erbij?") }), el("p", { class: "pf-hint", text: tr("Mag leeg blijven.") }), name,
+        el("div", { class: "ps-acts" }, el("button", { class: "ps-alt", type: "button", text: tr("Anoniem"), onclick: (e) => send(false, e.currentTarget) }), go), msg));
+      setTimeout(() => name.focus(), 50);
+    }
+    setTimeout(() => body.focus(), 50);
   }
   function form(id, main) {
     let size = main ? main.size : store.get("pilsSize", "vaasje");
@@ -410,10 +467,10 @@
       feedAt = 0; await loadFeed();
       flashId = id;                                          // the café's price tag lights up for a moment
       drawMarkers(); if (mode === "list") drawList();
-      closeSheet();
       const p = places.get(id);
-      if (map && p && mode === "map") map.setView([p.lat, p.lng], Math.max(map.getZoom(), 15));
-      toast(tr(body.confirm ? "Bedankt! Je hebt de prijs bevestigd." : "Bedankt! Je prijs staat op de kaart."));
+      if (notesOn) askNote(id); else closeSheet();
+      if (map && p && mode === "map") { map.setView([p.lat, p.lng], Math.max(map.getZoom(), 15)); if (notesOn) setTimeout(() => focusMap(p), 300); }
+      if (!notesOn) toast(tr(body.confirm ? "Bedankt! Je hebt de prijs bevestigd." : "Bedankt! Je prijs staat op de kaart."));
       setTimeout(() => { flashId = null; drawMarkers(); }, 4000);
     } catch (e) {
       say(tr(ERR[e.message] || ERR.net));
