@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T08:10:53+01:00",
+ "generated": "2026-12-16T09:25:06+01:00",
  "window_days": 42,
- "count": 1103,
+ "count": 1104,
  "events": [
   {
    "id": "eye-1633828",
@@ -254,21 +254,6 @@
    "kind": "weekly",
    "subtitle": "Elke vr, za 18:00 · Café Gilde",
    "source": "ot301",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "melkweg-28609",
-   "title": "Techno Tuesday: Esther Dune",
-   "venue": "Melkweg",
-   "start": "2026-12-15T23:30:00+01:00",
-   "url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-esther-dune-15-12-2026",
-   "category": "club",
-   "end": "2026-12-16T05:00:00+01:00",
-   "status": "normal",
-   "image": "https://assets.melkweg.nl/eventpages/470ce48c-82f6-47b8-bae3-e7084b00ca8e/techno-tuesday-maart-header-(2).jpg",
-   "kind": "event",
-   "subtitle": "Esther Dune / Dexon / Dj Blue Elephant",
-   "source": "melkweg",
    "added": "2026-12-02"
   },
   {
@@ -614,7 +599,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-16T23:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -4940,6 +4925,19 @@
    "added": "2026-12-02"
   },
   {
+   "id": "mollichaoot-1579fbe54dcb",
+   "title": "Vegan Voku and Free Market",
+   "venue": "Molli Chaoot",
+   "start": "2026-12-22T18:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/molli-chaoot/2026-12-22/vegan-voku-and-free-market",
+   "category": "food",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke di 18:00",
+   "source": "mollichaoot",
+   "added": "2026-12-16"
+  },
+  {
    "id": "debalie-123689",
    "title": "Tokio Expres: misdaadliteratuur tussen Oost en West",
    "venue": "De Balie",
@@ -6958,6 +6956,19 @@
    "kind": "event",
    "source": "mezrab",
    "added": "2026-12-02"
+  },
+  {
+   "id": "mollichaoot-4cd6bc86a868",
+   "title": "Molli's Mixed Media Mashup - Ocean Nights",
+   "venue": "Molli Chaoot",
+   "start": "2026-12-29T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/molli-chaoot/2026-12-29/mollis-mixed-media-mashup-ocean-nights",
+   "category": "other",
+   "status": "normal",
+   "kind": "weekly",
+   "subtitle": "Elke di 19:00",
+   "source": "mollichaoot",
+   "added": "2026-12-16"
   },
   {
    "id": "paradiso-2905984",
