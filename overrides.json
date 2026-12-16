@@ -1,6 +1,6 @@
 {
  "_help": "Corrections per event id, applied by run.py after every scrape (see QA.md). Fields: title, subtitle, category, status, kind, price, venue, url, or \"hide\": true. Always add \"why\" (and \"by\": \"qa YYYY-MM-DD\" or \"hand\"). Systematic errors belong in the scraper, not here.",
- "_last_review": "2026-12-15",
+ "_last_review": "2026-12-16",
  "events": {
   "jazzin-9a73f684b603": {
    "category": "music",
@@ -1119,6 +1119,22 @@
    "by": "qa 2026-12-15",
    "was": {
     "hide": false
+   }
+  },
+  "paradiso-2960983": {
+   "category": "music",
+   "why": "'Food for Funk' is een funk/soulband (reünieconcert), geen eten",
+   "by": "qa 2026-12-16",
+   "was": {
+    "category": "food"
+   }
+  },
+  "melkweg-28304": {
+   "category": "theatre",
+   "why": "Stephen Lynch is een (muzikale) comedian – comedyshow",
+   "by": "qa 2026-12-16",
+   "was": {
+    "category": "music"
    }
   }
  }

@@ -863,6 +863,13 @@
    "address": "Parnassusweg 213, 1077 DG Amsterdam",
    "source": "eigen site → osm:adres",
    "note": "tijdelijke ruimte van Hartwig Art Foundation tot het Hartwig Museum (2028)"
+  },
+  "Dynamo Dapperhuis": {
+   "lat": 52.3633776,
+   "lng": 4.9309839,
+   "address": "1e van Swindenstraat 511, Amsterdam",
+   "source": "osm:straat",
+   "note": "straatniveau"
   }
  },
  "aliases": {
@@ -872,7 +879,8 @@
   "De Boule de Boule": "De Boule De Boule",
   "Tolhuis, t.o. pont van Amsterdam Noord": "Tolhuistuin",
   "Bajesdorp - GROND": "GROND",
-  "Muziekgebouw": "Muziekgebouw aan 't IJ"
+  "Muziekgebouw": "Muziekgebouw aan 't IJ",
+  "Skatecafe": "Skatecafé"
  },
  "not_on_map": {
   "ADM Noord – 't Groene Veld": "adres onbekend",
@@ -893,6 +901,7 @@
   "Jazzcafé NieuweMeer AALSMEER": "buiten Amsterdam (Aalsmeer)",
   "The Swap Shop": "adres onbekend (Amsterdam Alternative-pagina noemt geen adres)",
   "The Tunnel & Co.": "adres onbekend (alleen een Instagram-account, geen adres te vinden)",
-  "Helicopter": "Amsterdam Alternative-locatie; adres niet te vinden op AA-pagina (OSM kent alleen de Helicopterstraat, niet bevestigd) – 2026-12-14"
+  "Helicopter": "Amsterdam Alternative-locatie; adres niet te vinden op AA-pagina (OSM kent alleen de Helicopterstraat, niet bevestigd) – 2026-12-14",
+  "Zena": "jazzin-locatie; adres onbekend (geen treffer in OSM) – 2026-12-16"
  }
 }
