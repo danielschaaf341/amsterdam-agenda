@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T12:08:02+01:00",
+ "generated": "2026-12-16T14:04:49+01:00",
  "window_days": 42,
- "count": 1105,
+ "count": 1106,
  "events": [
   {
    "id": "eye-1633828",
@@ -254,34 +254,6 @@
    "kind": "weekly",
    "subtitle": "Elke vr, za 18:00 · Café Gilde",
    "source": "ot301",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "concertgebouw-1affd6b8c4b2",
-   "title": "Gratis Lunchconcert: Winnaar Dutch Classical Talent",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-16T12:30:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/46170139-gratis-lunchconcert-winnaar-dutch-classical-talent",
-   "category": "music",
-   "status": "sold_out",
-   "price": "gratis",
-   "kind": "event",
-   "free": true,
-   "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "muziekgebouw-15714-202612161230",
-   "title": "Score Collective",
-   "venue": "Muziekgebouw aan 't IJ",
-   "start": "2026-12-16T12:30:00+01:00",
-   "url": "https://www.muziekgebouw.nl/nl/agenda/score-collective-qvm5",
-   "category": "music",
-   "status": "normal",
-   "image": "https://img.muziekgebouw.nl/sFIy_qgu7DE7pmOHSwezMBRgYK0rzX5AuLAECKT60hw/c:2048:1157:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTY3N19vcmlnLmpwZw",
-   "kind": "event",
-   "subtitle": "Lunchconcert i.s.m. Conservatorium van Amsterdam",
-   "source": "muziekgebouw",
    "added": "2026-12-02"
   },
   {
@@ -795,7 +767,7 @@
    "start": "2026-12-16T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/winnaar-koningin-elisabethwedstrijd-2025-ml75",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/gXIXI8Mocifoi8xJDM_dIflRgFDiyoe6NWOFAKrCoTc/c:4000:2263:nowe:0:232/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjMwM19vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nikola Meeuwsen",
@@ -1961,7 +1933,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43714216-christmas-classics-at-the-movies",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -2615,6 +2587,7 @@
    "status": "normal",
    "price": "€ 15",
    "kind": "event",
+   "subtitle": "goatmother (live), Maroïn, mul/ANNA, Pala10, saroo (live), silver pearl, teben, Touching Feelings",
    "source": "amsterdamalternative",
    "added": "2026-12-02"
   },
@@ -4368,7 +4341,7 @@
    "start": "2026-12-20T20:30:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/our-love-began-here-and-here-it-will-end-16cy",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://img.muziekgebouw.nl/OCXbhJuY3ofvKX-6y4efWeGW0tlAfHXrIE4tMOhm0DA/c:7008:3961:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NjI4MF9vcmlnLkpQRw",
    "kind": "event",
    "subtitle": "Dimitra Sofroniou",
@@ -4569,6 +4542,18 @@
    "added": "2026-12-02"
   },
   {
+   "id": "joesgarage-a0d9f0d72327",
+   "title": "Voku for covering medical expenses affecting our comrade",
+   "venue": "Joe's Garage",
+   "start": "2026-12-21T19:00:00+01:00",
+   "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-21/voku-covering-medical-expenses-affecting-our-comrade",
+   "category": "food",
+   "status": "normal",
+   "kind": "event",
+   "source": "joesgarage",
+   "added": "2026-12-16"
+  },
+  {
    "id": "melkweg-27985",
    "title": "Nusantara Beat",
    "venue": "Melkweg",
@@ -4632,7 +4617,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-21T23:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -5436,18 +5421,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "concertgebouw-609d031942d0",
-   "title": "Concertgebouworkest en Klaus Mäkelä spelen Mozart en Tsjaikovski",
-   "venue": "Het Concertgebouw",
-   "start": "2026-12-23T20:15:00+01:00",
-   "url": "https://www.concertgebouw.nl/concerten/45892416-concertgebouworkest-en-klaus-makela-spelen-mozart-en-tsjaikovski",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "source": "concertgebouw",
-   "added": "2026-12-02"
-  },
-  {
    "id": "jazzin-1e5fbabfc338",
    "title": "Jazz | Timothy Banchet",
    "venue": "Sociëteit de Kring",
@@ -5885,6 +5858,20 @@
    "added": "2026-12-06"
   },
   {
+   "id": "garagenoord-70e86a96-6923-40f7-b840-9d4c9af14f8f",
+   "title": "Yalda w/ Jooon",
+   "venue": "Garage Noord",
+   "start": "2026-12-25T23:00:00+01:00",
+   "url": "https://garagenoord.weticket.io/yalda-w-jooon",
+   "category": "club",
+   "end": "2026-12-26T05:30:00+01:00",
+   "status": "normal",
+   "image": "https://weticket.ams3.digitaloceanspaces.com/event/yalda-w-jooon__by_garagenoord__cover_photo-01a2794b-66c1-75ae-892e-8f8585b33392.jpg",
+   "kind": "event",
+   "source": "garagenoord",
+   "added": "2026-12-02"
+  },
+  {
    "id": "bitterzoet-edd4c1cc-4cd9-4832-80fd-c03686babb4a",
    "title": "FIDIGYALDEM",
    "venue": "Bitterzoet",
@@ -5896,20 +5883,6 @@
    "image": "https://weticket.ams3.digitaloceanspaces.com/event/fidigyaldem-2__by_bitterzoet__cover_photo-01a2192b-bd0b-73fb-970b-8a76d927aa8d.jpeg",
    "kind": "event",
    "source": "bitterzoet",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "garagenoord-70e86a96-6923-40f7-b840-9d4c9af14f8f",
-   "title": "Yalda w/ Jooon",
-   "venue": "Garage Noord",
-   "start": "2026-12-25T23:30:00+01:00",
-   "url": "https://garagenoord.weticket.io/yalda-w-jooon",
-   "category": "club",
-   "end": "2026-12-26T06:00:00+01:00",
-   "status": "normal",
-   "image": "https://weticket.ams3.digitaloceanspaces.com/event/yalda-w-jooon__by_garagenoord__cover_photo-01a2794b-66c1-75ae-892e-8f8585b33392.jpg",
-   "kind": "event",
-   "source": "garagenoord",
    "added": "2026-12-02"
   },
   {
@@ -8259,7 +8232,7 @@
    "start": "2027-01-03T11:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -8297,7 +8270,7 @@
    "start": "2027-01-03T12:00:00+01:00",
    "url": "https://ticketshop.ticketmatic.com/podium_mozaiek/shop/event/551909248528",
    "category": "theatre",
-   "end": "2027-01-03T15:00:00+01:00",
+   "end": "2027-01-03T13:30:00+01:00",
    "status": "normal",
    "kind": "event",
    "subtitle": "Amsterdamse Jeugd Theaterschool (AJTS) · Studio 1",
@@ -8811,6 +8784,20 @@
    "kind": "event",
    "source": "mezrab",
    "added": "2026-12-02"
+  },
+  {
+   "id": "felixmeritis-13909",
+   "title": "Through Our Lens",
+   "venue": "Felix Meritis",
+   "start": "2027-01-06T19:30:00+01:00",
+   "url": "https://felixmeritis.nl/programma/through-our-lens/",
+   "category": "talk",
+   "status": "normal",
+   "image": "https://felixmeritis.nl/wp-content/uploads/2026/12/FM-Korte-film-screening-Website-1080x1080-72ppi3-1024x1024.png",
+   "kind": "event",
+   "subtitle": "Maak kennis met een nieuwe generatie documentairemakers. Tijdens Through Our Lens presenteren Bloem Sundi, Iris Laren en Gabriël Stevens hun korte documentaires",
+   "source": "felixmeritis",
+   "added": "2026-12-16"
   },
   {
    "id": "ita-2097",
@@ -10488,7 +10475,7 @@
    "start": "2027-01-11T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/45838790-amsterdam-sinfonietta-huub-van-der-lubbe",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -10589,6 +10576,20 @@
    "subtitle": "With Isabella Weber – In defense of affordability, dignity and democracy. · Grote Zaal PDZ",
    "source": "zwijger",
    "added": "2026-12-09"
+  },
+  {
+   "id": "zwijger-care-for-the-night",
+   "title": "Talk of the Night 6: Care for the Night",
+   "venue": "Pakhuis de Zwijger",
+   "start": "2027-01-12T20:00:00+01:00",
+   "url": "https://dezwijger.nl/programma/care-for-the-night",
+   "category": "talk",
+   "status": "normal",
+   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/12/IMG_0332-scaled.jpg",
+   "kind": "event",
+   "subtitle": "A hands-on evening on wellbeing and prevention in nightlife culture, with a training by 113 Zelfmoordpreventie. This program also includes more information on Night Care Network. · Studio PDZ",
+   "source": "zwijger",
+   "added": "2026-12-16"
   },
   {
    "id": "bellevue-5833-202701122000",
@@ -15152,6 +15153,20 @@
    "kind": "event",
    "subtitle": "Met Alexander Klöpping, Wietse Hage en Jeroen Wollaars",
    "source": "rodehoed",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "zwijger-voor-wie-is-de-nederlandse-natuur",
+   "title": "Special: Voor wie is de Nederlandse natuur?",
+   "venue": "Pakhuis de Zwijger",
+   "start": "2027-01-26T20:00:00+01:00",
+   "url": "https://dezwijger.nl/programma/voor-wie-is-de-nederlandse-natuur",
+   "category": "talk",
+   "status": "sold_out",
+   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/12/Gert-Jan-Kole-CC-BY-NC-ND.jpg",
+   "kind": "event",
+   "subtitle": "We hebben de mond vol van biodiversiteit en natuurinclusief, maar hoe zit het eigenlijk met de menselijke diversiteit en inclusie in de Nederlandse natuurwereld? · Studio PDZ",
+   "source": "zwijger",
    "added": "2026-12-16"
   },
   {
