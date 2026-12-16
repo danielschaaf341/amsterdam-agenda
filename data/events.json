@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T10:23:30+01:00",
+ "generated": "2026-12-16T11:32:42+01:00",
  "window_days": 42,
- "count": 1104,
+ "count": 1103,
  "events": [
   {
    "id": "eye-1633828",
@@ -257,28 +257,13 @@
    "added": "2026-12-02"
   },
   {
-   "id": "muziekgebouw-15739-202612161045",
-   "title": "Rondleiding",
-   "venue": "Muziekgebouw aan 't IJ",
-   "start": "2026-12-16T10:45:00+01:00",
-   "url": "https://www.muziekgebouw.nl/nl/agenda/rondleiding-nwvm",
-   "category": "other",
-   "status": "normal",
-   "image": "https://img.muziekgebouw.nl/zPqMFTXQmitj9K7YLsf3px6ZpXCII-XDZuHpNd6BBKg/c:2000:1130:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4MzkzOV9vcmlnLmpwZw",
-   "kind": "event",
-   "free": true,
-   "subtitle": "+ gratis lunchconcert",
-   "source": "muziekgebouw",
-   "added": "2026-12-02"
-  },
-  {
    "id": "concertgebouw-1affd6b8c4b2",
    "title": "Gratis Lunchconcert: Winnaar Dutch Classical Talent",
    "venue": "Het Concertgebouw",
    "start": "2026-12-16T12:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/46170139-gratis-lunchconcert-winnaar-dutch-classical-talent",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "price": "gratis",
    "kind": "event",
    "free": true,
@@ -1575,6 +1560,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "richel-15829",
+   "title": "A Merry Musings Christmas",
+   "venue": "Theater De Richel",
+   "start": "2026-12-18T00:00:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/a-merry-musings-christmas/",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "all_day": true,
+   "subtitle": "Muziek",
+   "source": "richel",
+   "added": "2026-12-13"
+  },
+  {
    "id": "jazzin-639aadc7a13a",
    "title": "Vrijdag Jazz",
    "venue": "Openbare Bibliotheek Amsterdam",
@@ -1790,19 +1789,6 @@
    "kind": "event",
    "source": "skatecafe",
    "added": "2026-12-12"
-  },
-  {
-   "id": "richel-15829",
-   "title": "A Merry Musings Christmas",
-   "venue": "Theater De Richel",
-   "start": "2026-12-18T19:30:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/a-merry-musings-christmas/",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "subtitle": "Muziek",
-   "source": "richel",
-   "added": "2026-12-13"
   },
   {
    "id": "amsterdamalternative-22979",
@@ -2610,7 +2596,7 @@
    "start": "2026-12-19T14:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43931230-kerstmatinee-sing-along-met-loes-luca",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -9368,7 +9354,7 @@
    "url": "https://carre.nl/voorstelling/rufus-wainwright-metropole-orkest",
    "category": "music",
    "end": "2027-01-09T00:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "subtitle": "Wainwright Does Weill",
    "source": "carre",
