@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T11:45:43+01:00",
+ "generated": "2026-12-16T12:08:02+01:00",
  "window_days": 42,
- "count": 1103,
+ "count": 1105,
  "events": [
   {
    "id": "eye-1633828",
@@ -942,6 +942,21 @@
    "added": "2026-12-03"
   },
   {
+   "id": "amsterdamalternative-23827",
+   "title": "Centre of Attention: MOVE programme",
+   "venue": "Buurtwerkplaats Noorderhof",
+   "start": "2026-12-17T18:00:00+01:00",
+   "url": "https://amsterdamalternative.nl/agenda/23827",
+   "category": "other",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "subtitle": "A bike tour and workshop with Alexander Petrounine & film screening: Reimagining Territory, by Ambra Elefante & Thor Kristjansson",
+   "source": "amsterdamalternative",
+   "added": "2026-12-16"
+  },
+  {
    "id": "plantagedok-12192-1797530400-1797548400",
    "title": "Dok Night - SYMBIOPSYCHOTAXICINEMA presented by Jeffrey Babcock",
    "venue": "Plantage Dok",
@@ -1560,20 +1575,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "richel-15829",
-   "title": "A Merry Musings Christmas",
-   "venue": "Theater De Richel",
-   "start": "2026-12-18T00:00:00+01:00",
-   "url": "https://theaterderichel.nl/evenementen/a-merry-musings-christmas/",
-   "category": "music",
-   "status": "normal",
-   "kind": "event",
-   "all_day": true,
-   "subtitle": "Muziek",
-   "source": "richel",
-   "added": "2026-12-13"
-  },
-  {
    "id": "jazzin-639aadc7a13a",
    "title": "Vrijdag Jazz",
    "venue": "Openbare Bibliotheek Amsterdam",
@@ -1791,6 +1792,19 @@
    "added": "2026-12-12"
   },
   {
+   "id": "richel-15829",
+   "title": "A Merry Musings Christmas",
+   "venue": "Theater De Richel",
+   "start": "2026-12-18T19:30:00+01:00",
+   "url": "https://theaterderichel.nl/evenementen/a-merry-musings-christmas/",
+   "category": "music",
+   "status": "normal",
+   "kind": "event",
+   "subtitle": "Muziek",
+   "source": "richel",
+   "added": "2026-12-13"
+  },
+  {
    "id": "amsterdamalternative-22979",
    "title": "10 JAAR KERST MET STIPPENLIFT",
    "venue": "Cinetol",
@@ -1947,7 +1961,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/43714216-christmas-classics-at-the-movies",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -2546,6 +2560,21 @@
    "subtitle": "George Tobal Producties & Theater de Krakeling · VOORSTELLING MET RANDPROGRAMMA",
    "source": "bijlmerparktheater",
    "added": "2026-12-02"
+  },
+  {
+   "id": "amsterdamalternative-23828",
+   "title": "Centre of Attention: MOVE programme",
+   "venue": "Buurtwerkplaats Noorderhof",
+   "start": "2026-12-19T14:00:00+01:00",
+   "url": "https://amsterdamalternative.nl/agenda/23828",
+   "category": "other",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "subtitle": "Tea-serving performance piece by Asuka Kondo",
+   "source": "amsterdamalternative",
+   "added": "2026-12-16"
   },
   {
    "id": "instagram-18142655059720682",
@@ -4549,7 +4578,6 @@
    "status": "normal",
    "image": "https://assets.melkweg.nl/eventpages/906cfb09-50bd-4d2b-82ce-aaf59b1a22ba/nusantara-beat-header.jpg",
    "kind": "event",
-   "subtitle": "support: Total Joy",
    "source": "melkweg",
    "added": "2026-12-02"
   },
@@ -7762,7 +7790,7 @@
    "id": "garagenoord-70b83455-2c73-4669-95f3-5f80a12d3efa",
    "title": "GN NYE",
    "venue": "Garage Noord",
-   "start": "2027-01-01T03:00:00+01:00",
+   "start": "2027-01-01T02:00:00+01:00",
    "url": "https://garagenoord.weticket.io/gn-nye",
    "category": "club",
    "end": "2027-01-01T12:00:00+01:00",
@@ -10027,7 +10055,7 @@
    "category": "club",
    "end": "2027-01-10T07:00:00+01:00",
    "status": "normal",
-   "price": "€ 18,00–€ 22,00",
+   "price": "€ 18,00–€ 25,00",
    "image": "https://stager-prod.s3.eu-west-1.amazonaws.com/images/46/eventpublicationitem/1466199/2027-01-09-c1a1.jpg",
    "kind": "event",
    "source": "radion",
