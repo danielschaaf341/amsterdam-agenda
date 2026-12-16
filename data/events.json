@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T14:58:07+01:00",
+ "generated": "2026-12-16T18:02:10+01:00",
  "window_days": 42,
- "count": 1110,
+ "count": 1111,
  "events": [
   {
    "id": "eye-1633828",
@@ -282,19 +282,6 @@
    "status": "normal",
    "kind": "event",
    "source": "joesgarage",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "w139-44027-1797436800-1797444000",
-   "title": "Fantastical Cataloguing Workshop #3",
-   "venue": "W139",
-   "start": "2026-12-16T16:00:00+01:00",
-   "url": "https://w139.nl/event/fantastical-cataloguing-workshop-with-dark-and-stormy-3/",
-   "category": "other",
-   "end": "2026-12-16T18:00:00+01:00",
-   "status": "normal",
-   "kind": "event",
-   "source": "w139",
    "added": "2026-12-02"
   },
   {
@@ -1972,7 +1959,7 @@
    "start": "2026-12-18T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/magnificat-163z",
    "category": "music",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.muziekgebouw.nl/gb8FOIrq5Nf7G9fGrC6POh5LguREJIVhgvDHu7hKPIQ/c:8069:4560:fp:0.5:0.33/s:690:390:1/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NDI5Nl9vcmlnLmpwZw",
    "kind": "event",
    "subtitle": "Nederlandse Bachvereniging",
@@ -4006,6 +3993,20 @@
    "added": "2026-12-02"
   },
   {
+   "id": "rialto-series-rialto-docupodium",
+   "title": "Rialto Docupodium",
+   "venue": "Rialto De Pijp",
+   "start": "2026-12-20T16:00:00+01:00",
+   "url": "https://depijp.rialtofilm.nl/nl/specials/rialto-docupodium",
+   "category": "film",
+   "status": "normal",
+   "image": "https://depijp.rialtofilm.nl/prod/media/tristan-forever_st_5_sd-low.png?guid=344119e6-42ec-4b44-8015-ddd7c7206651",
+   "kind": "series",
+   "subtitle": "2 films: Hoelang nog, Tristan Forever",
+   "source": "rialto",
+   "added": "2026-12-16"
+  },
+  {
    "id": "rialto-3138",
    "title": "Tristan Forever (Met nagesprek)",
    "venue": "Rialto De Pijp",
@@ -4016,6 +4017,7 @@
    "status": "normal",
    "image": "https://depijp.rialtofilm.nl/prod/media/tristan-forever-poster.jpg?guid=df49ec45-21c7-4fe4-bf9d-d8b76375f98c",
    "kind": "event",
+   "subtitle": "Rialto Docupodium",
    "source": "rialto",
    "added": "2026-12-09"
   },
@@ -4275,7 +4277,7 @@
    "start": "2026-12-20T20:00:00+01:00",
    "url": "https://www.frascatitheater.nl/nl/agenda/midwintercircus-sg7p",
    "category": "theatre",
-   "status": "sold_out",
+   "status": "normal",
    "price": "€ 20,00",
    "image": "https://img.frascatitheater.nl/ChL05udEkVUwatZXWPSoGKmGv9mTAGZQFSoDf0vjygQ/c:1910:1080/s:690:390:1/format:png/aHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTQ2NV9vcmlnLnBuZw",
    "kind": "event",
@@ -4632,7 +4634,7 @@
    "url": "https://ita.nl/nl/voorstellingen/de-kopenhagen-trilogie",
    "category": "theatre",
    "end": "2026-12-21T23:00:00+01:00",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://media.ita.nl/media/roel-van-berckelaer-1321.jpg?guid=26a369e3-26bf-42ee-ab8e-2387ca608c67",
    "kind": "event",
    "subtitle": "ITA / Eline Arbo · Theater",
@@ -4785,7 +4787,7 @@
    "start": "2026-12-22T09:30:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/44800943-peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -5353,6 +5355,21 @@
    "kind": "event",
    "source": "mezrab",
    "added": "2026-12-02"
+  },
+  {
+   "id": "ot301-23830",
+   "title": "Drawn Together",
+   "venue": "OT301",
+   "start": "2026-12-23T19:00:00+01:00",
+   "url": "https://www.ot301.nl/agenda/23830",
+   "category": "other",
+   "status": "normal",
+   "price": "gratis",
+   "kind": "event",
+   "free": true,
+   "subtitle": "Café Gilde",
+   "source": "ot301",
+   "added": "2026-12-16"
   },
   {
    "id": "paradiso-2888834",
@@ -7312,7 +7329,7 @@
    "start": "2026-12-30T20:15:00+01:00",
    "url": "https://www.muziekgebouw.nl/nl/agenda/maar-wat-er-ook-gebeurt-er-klinkt-muziek-165d",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "image": "https://img.muziekgebouw.nl/UAb1jkarMzpTWid6fizEMwTTK5xhKJk-ztCu_BVe4Xs/c:1386:783:nowe:0:60/s:690:390:1/format:png/aHR0cHM6Ly93d3cubXV6aWVrZ2Vib3V3Lm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWc4NTI5OV9vcmlnLnBuZw",
    "kind": "event",
    "subtitle": "Olga Zuiderhoek + Gerard Bouwhuis",
@@ -7414,23 +7431,6 @@
    "all_day": true,
    "subtitle": "Haarlemmerweg 8",
    "source": "westergas",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "tolhuistuin-502a15959f08",
-   "title": "COUNTER GAZE METROSCOPE EXPO",
-   "venue": "Tolhuistuin",
-   "start": "2026-12-31T12:00:00+01:00",
-   "url": "https://tolhuistuin.nl/evenementen/counter-gaze-metroscope-opening",
-   "category": "other",
-   "end": "2026-12-31T23:00:00+01:00",
-   "status": "normal",
-   "price": "gratis",
-   "image": "https://tolhuistuin-assets.ams3.cdn.digitaloceanspaces.com/pageheader/16-by-9.jpg",
-   "kind": "event",
-   "free": true,
-   "subtitle": "Kunstexpositie vanaf oktober: Clubcultuur wordt gereduceerd tot digitale beelden. ‘The Counter Gaze’ vecht dit door met het onfotografeerbare weerstand te bieden aan commercialisering van clubcultuur. · Club",
-   "source": "tolhuistuin",
    "added": "2026-12-02"
   },
   {
@@ -8259,7 +8259,7 @@
    "start": "2027-01-03T11:00:00+01:00",
    "url": "https://www.concertgebouw.nl/concerten/37899489-een-weens-nieuwjaarsconcert",
    "category": "music",
-   "status": "normal",
+   "status": "sold_out",
    "kind": "event",
    "source": "concertgebouw",
    "added": "2026-12-02"
@@ -8822,7 +8822,7 @@
    "status": "normal",
    "image": "https://felixmeritis.nl/wp-content/uploads/2026/12/FM-Korte-film-screening-Website-1080x1080-72ppi3-1024x1024.png",
    "kind": "event",
-   "subtitle": "Maak kennis met een nieuwe generatie documentairemakers. Tijdens Through Our Lens presenteren Bloem Sundi, Iris Laren en Gabriël Stevens hun korte documentaires",
+   "subtitle": "Maak kennis met een nieuwe generatie documentairemakers. Tijdens Through Our Lens presenteren Bloem Olivieira, Iris Lara van Gils en Gabriel Stevens hun korte d",
    "source": "felixmeritis",
    "added": "2026-12-16"
   },
@@ -9136,21 +9136,6 @@
    "added": "2026-12-09"
   },
   {
-   "id": "ita-2101",
-   "title": "Wuthering Heights",
-   "venue": "Stadsschouwburg (ITA)",
-   "start": "2027-01-07T20:00:00+01:00",
-   "url": "https://ita.nl/nl/voorstellingen/wuthering-heights",
-   "category": "theatre",
-   "end": "2027-01-07T22:10:00+01:00",
-   "status": "normal",
-   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
-   "kind": "event",
-   "subtitle": "ITA / Kjersti Horn · Theater",
-   "source": "ita",
-   "added": "2026-12-02"
-  },
-  {
    "id": "westergas-8760abc913f8",
    "title": "Open Podium",
    "venue": "Westergas",
@@ -9397,25 +9382,10 @@
    "url": "https://carre.nl/voorstelling/rufus-wainwright-metropole-orkest",
    "category": "music",
    "end": "2027-01-09T00:00:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "kind": "event",
    "subtitle": "Wainwright Does Weill",
    "source": "carre",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "ita-2102",
-   "title": "Wuthering Heights",
-   "venue": "Stadsschouwburg (ITA)",
-   "start": "2027-01-08T20:00:00+01:00",
-   "url": "https://ita.nl/nl/voorstellingen/wuthering-heights",
-   "category": "theatre",
-   "end": "2027-01-08T22:10:00+01:00",
-   "status": "normal",
-   "image": "https://media.ita.nl/media/wuthering-heights-fabian-calis-1.jpg?guid=b5af1bbc-06df-4f89-8d01-b631f8651d33",
-   "kind": "event",
-   "subtitle": "ITA / Kjersti Horn · Theater",
-   "source": "ita",
    "added": "2026-12-02"
   },
   {
@@ -9844,7 +9814,7 @@
    "url": "https://denieuweanita.nl/agenda/fromas/",
    "category": "other",
    "status": "normal",
-   "image": "https://denieuweanita.nl/wp-content/uploads/2026/12/0-576x1024.png",
+   "image": "https://denieuweanita.nl/wp-content/uploads/2026/12/Froma-7-sq-1024x1024.jpeg",
    "kind": "event",
    "subtitle": "Fromas!",
    "source": "nieuweanita",
@@ -10641,7 +10611,7 @@
    "url": "https://www.dekleinekomedie.nl/agenda/micha-wertheim-f7tn",
    "category": "theatre",
    "end": "2027-01-16T20:15:00+01:00",
-   "status": "sold_out",
+   "status": "normal",
    "image": "https://img.dekleinekomedie.nl/R0p3Cyv0euKXjMQhyasFEno3_gaU2AnmMZfA3zEm7XU/c:2362:1335:nowe:0:1044/s:690:390:1/aHR0cHM6Ly93d3cuZGVrbGVpbmVrb21lZGllLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcxNjk5N19vcmlnLmpwZw",
    "kind": "series",
    "subtitle": "Micha Wertheim voor iedereen - reprise",
@@ -10977,6 +10947,20 @@
    "subtitle": "Psychoanalyse & Film",
    "source": "ketelhuis",
    "added": "2026-12-03"
+  },
+  {
+   "id": "ketelhuis-dfb3fc1a3d0f",
+   "title": "To Hold a Mountain",
+   "venue": "Het Ketelhuis",
+   "start": "2027-01-14T10:45:00+01:00",
+   "url": "https://www.ketelhuis.nl/films/to-hold-a-mountain-film-soep/",
+   "category": "film",
+   "status": "normal",
+   "image": "https://www.ketelhuis.nl/wp-content/uploads/2026/12/To-Hold-A-Mountain_st_5_jpg_sd-high.jpg",
+   "kind": "event",
+   "subtitle": "Film & Soep",
+   "source": "ketelhuis",
+   "added": "2026-12-16"
   },
   {
    "id": "cinetol-111686955",
@@ -12966,6 +12950,20 @@
    "added": "2026-12-09"
   },
   {
+   "id": "zwijger-geld-het-laatste-taboe-onder-jongeren",
+   "title": "Economie van Morgen: Geld: het laatste taboe onder jongeren?",
+   "venue": "Pakhuis de Zwijger",
+   "start": "2027-01-19T20:00:00+01:00",
+   "url": "https://dezwijger.nl/programma/geld-het-laatste-taboe-onder-jongeren",
+   "category": "talk",
+   "status": "normal",
+   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/12/Geld-het-laatste-taboe-onder-jongeren.png",
+   "kind": "event",
+   "subtitle": "Steeds meer jongeren hebben geldproblemen, maar waarom praten ze er niet over? Een avond met en voor jongeren over het taboe op praten over geld. · Studio PDZ",
+   "source": "zwijger",
+   "added": "2026-12-16"
+  },
+  {
    "id": "perdu-2d9a04e529cc",
    "title": "AI-schaamte en het vuur van Prometheus",
    "venue": "Perdu",
@@ -13265,6 +13263,20 @@
    "subtitle": "Techdenkers",
    "source": "debalie",
    "added": "2026-12-10"
+  },
+  {
+   "id": "zwijger-deconstructing-yoga",
+   "title": "Special: Deconstructing Yoga",
+   "venue": "Pakhuis de Zwijger",
+   "start": "2027-01-20T20:00:00+01:00",
+   "url": "https://dezwijger.nl/programma/deconstructing-yoga",
+   "category": "talk",
+   "status": "normal",
+   "image": "https://images.intuitive.nl/unsafe/330x190/smart/https://admin.dezwijger.nl/wp-content/uploads/2026/12/pexels-shootsaga-32661317-scaled-e1797428312401.jpg",
+   "kind": "event",
+   "subtitle": "A conversation on the spiritual origin of Yoga, Ayurveda, heritage and decolonial practices. · Studio PDZ",
+   "source": "zwijger",
+   "added": "2026-12-16"
   },
   {
    "id": "kleinekomedie-3456-202701202015",
@@ -15165,7 +15177,7 @@
   },
   {
    "id": "paradiso-2960983",
-   "title": "Food for Funk . The Reunion",
+   "title": "Food for Funk: The Reunion",
    "venue": "Paradiso",
    "start": "2027-01-26T19:30:00+01:00",
    "url": "https://www.paradiso.nl/programma/food-for-funk-the-reunion/2960983",
