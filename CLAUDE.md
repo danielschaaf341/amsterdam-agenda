@@ -186,7 +186,7 @@ links land here too; internal view id stays "map"). `app.js` lazy-loads Leaflet 
   tiles drawn by MapLibre GL 4.7.1 inside Leaflet (`site/vendor/leaflet-maplibre-gl.js`, vendored) with blue water /
   green parks; fallback OSM raster with a CSS filter. Flat white price tags, price text in the bucket colour, no legend; cafés without a price are quiet grey
   dots again (user wish Dec 2026); search hits get a name tag. Prices older than a year are faded ("laatst gemeld in
-  <maand>"). After a report: a toast + the price tag flashes. Optional ◎ button shows the phone's location as a dot
+  <maand>"). Café sheet (Dec 2026): half height, the café gets a dark tag on the map and is panned above the sheet; big price in the bucket colour + 'vaasje · <brand of the latest report>' (else '25 cl'), no counts/ranking; buttons 'Klopt nog ✓' / 'Andere prijs' in a soft beer yellow (no black); the form (price field, Vaasje/Fluitje switch, Happy hour + '+ Merk' chips, Opslaan disabled until a valid amount) is open at once for cafés without a price; route/share/close icons; share link ?view=pils&cafe=<id>. After a report: a toast + the price tag flashes. Optional ◎ button shows the phone's location as a dot
   (nothing stored). A one-time "Goedkoop bier vind je hier" card (app.js `ANNOUNCE`, remembered in localStorage) and a dot on the
   Pils tab until it has been opened.
   Pils opens on the map (user wish Dec 2026); the second segment "Top" is a plain ranked list "Goedkoop bier vind je

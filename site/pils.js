@@ -13,7 +13,7 @@
   const SIZE_LABEL = { vaasje: tr("Vaasje"), fluitje: tr("Fluitje") };
   const BUCKETS = [12, 14, 16, 18];                         // €/l: vaasje € 3,00 · 3,50 · 4,00 · 4,50
 
-  let map = null, priced = null, dots = null, pickMarker = null, meMarker = null, flashId = null;
+  let map = null, priced = null, dots = null, pickMarker = null, selMarker = null, meMarker = null, flashId = null;
   const OLD_DAYS = 365;                                      // a price older than a year is shown faded (user wish Dec 2026)
   const isOld = (iso) => iso && Date.now() - new Date(iso) > OLD_DAYS * 864e5;
   const fmtMonth = new Intl.DateTimeFormat(LOCALE, { month: "long", year: "numeric" });
@@ -251,10 +251,16 @@
   }
 
   // ------------------------------------------------------------ café sheet
-  function closeSheet() { $("#pils-sheet").hidden = true; if (pickMarker) { pickMarker.remove(); pickMarker = null; } }
+  function closeSheet() {
+    $("#pils-sheet").hidden = true;
+    if (pickMarker) { pickMarker.remove(); pickMarker = null; }
+    if (selMarker) { selMarker.remove(); selMarker = null; }
+  }
   function sheet(...kids) {
     const s = $("#pils-sheet");
-    s.replaceChildren(el("button", { class: "ms-close", type: "button", "aria-label": tr("Sluiten"), text: "×", onclick: closeSheet }), ...kids);
+    kids = kids.filter((k) => k != null && k !== false);
+    const own = kids[0]?.classList?.contains("ps-head");       // the café sheet brings its own close button
+    s.replaceChildren(...(own ? [] : [el("button", { class: "ms-close", type: "button", "aria-label": tr("Sluiten"), text: "×", onclick: closeSheet })]), ...kids);
     s.hidden = false;
     s.scrollTop = 0;
   }
@@ -263,74 +269,133 @@
     return ios ? `https://maps.apple.com/?q=${encodeURIComponent(p.name)}&ll=${p.lat},${p.lng}`
       : `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`;
   }
-  function priceRows(p, id) {
-    const out = [];
-    for (const [hh, set] of [[false, p], [true, p.hh || {}]]) for (const s of Object.keys(SIZES)) {
-      const v = set[s];
-      if (!v) continue;
-      const n = v.n === 1 ? tr("1 melding") : `${v.n} ${tr("meldingen")}`;
-      const old = isOld(v.last);
-      out.push(el("div", { class: "ps-row" + (hh ? " hh" : "") + (old ? " old" : "") },
-        el("span", { class: "ps-size", text: (hh ? tr("Happy hour") + " · " : "") + SIZE_LABEL[s] }),
-        el("b", { class: "ps-price", text: eur(v.price) }),
-        el("small", { text: old ? `${n} · ${tr("laatst gemeld in")} ${fmtMonth.format(new Date(v.last))} · ${tr("misschien verouderd")}`
-          : `${n} · ${tr("laatst")} ${ago(v.last)}` }),
-        ONLINE && !hh ? el("button", { class: "ps-ok", type: "button", text: tr("Klopt nog"),
-          onclick: (e) => submit(id, { size: s, price: v.price, happy_hour: false, confirm: true }, e.currentTarget) }) : null));
-    }
-    return out;
+  const ICON = {
+    route: '<path d="M3 11 21 3l-8 18-2-8z"/>',
+    share: '<path d="M12 3v12"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M8 10.5H6.5A1.5 1.5 0 0 0 5 12v7.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V12a1.5 1.5 0 0 0-1.5-1.5H16"/>',
+    close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  };
+  function iconBtn(kind, label, props = {}) {
+    const b = el(props.href ? "a" : "button", { class: "ps-ib", "aria-label": label, title: label, ...(props.href ? {} : { type: "button" }), ...props });
+    b.innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[kind]}</svg>`;
+    return b;
   }
+  // a café can be shared as ?view=pils&cafe=<id>; the link opens this sheet
+  async function shareCafe(p) {
+    const url = new URL(location.pathname, location.origin);
+    url.searchParams.set("view", "pils"); url.searchParams.set("cafe", p.id);
+    if (navigator.share) { try { await navigator.share({ url: url.href }); } catch { /* cancelled */ } }
+    else window.open("https://wa.me/?text=" + encodeURIComponent(url.href), "_blank", "noopener");
+  }
+  // the selected café stands out on the map: a dark tag with its price (or its name) on top of everything
+  function select(p, s) {
+    if (!map) return;
+    if (selMarker) selMarker.remove();
+    const tag = el("span", { class: "pm pm-sel" + (s ? "" : " none") }, document.createTextNode(s ? s.label : p.name));
+    selMarker = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: "pm-wrap", iconSize: null, iconAnchor: [0, 0], html: tag }),
+      interactive: false, zIndexOffset: 5000, keyboard: false }).addTo(map);
+  }
+  // keep the café in sight above the sheet
+  function focusMap(p) {
+    if (!map || mode !== "map") return;
+    const box = $("#pils-map").getBoundingClientRect(), sh = $("#pils-sheet").getBoundingClientRect();
+    const covered = Math.max(0, box.bottom - Math.max(box.top, sh.top));
+    const target = L.point(box.width / 2, Math.max(60, (box.height - covered) / 2));
+    const now = map.latLngToContainerPoint([p.lat, p.lng]);
+    map.panBy(now.subtract(target), { animate: true });
+  }
+  // the main price of a café: the normal (not happy-hour) vaasje, else the fluitje
+  function mainPrice(pr) {
+    for (const s of Object.keys(SIZES)) if (pr[s]) return { size: s, ...pr[s] };
+    return null;
+  }
+
   async function openPlace(id, focusPrice = false) {
     const p = places.get(id);
     if (!p) return;
-    if (map) map.panTo([p.lat, p.lng], { animate: true });
-    const pr = prices.get(id) || {};
-    const rowsEl = priceRows(pr, id);
-    const recent = el("div", { class: "ps-recent" });
-    sheet(
-      el("h2", { class: "ps-title", text: p.name }),
-      el("p", { class: "ps-sub" },
-        el("span", { text: p.addr || (p.user ? tr("Toegevoegd door een bezoeker") : "OpenStreetMap") }),
-        document.createTextNode(" · "),
-        el("a", { href: mapsLink(p), target: "_blank", rel: "noopener", text: tr("Route") })),
-      rowsEl.length ? el("div", { class: "ps-prices" }, ...rowsEl)
-        : el("p", { class: "ps-none", text: tr("Nog geen prijs. Weet jij wat een vaasje hier kost?") }),
-      ONLINE ? form(id) : el("p", { class: "ps-none", text: tr("Prijzen toevoegen kan binnenkort.") }),
-      recent);
-    if (focusPrice) setTimeout(() => $("#pils-sheet .pf-price")?.focus(), 50);
+    const pr = prices.get(id) || { hh: {} };
+    const main = mainPrice(pr);
+    select(p, score(id));
+    const sub = el("p", { class: "ps-sub", text: p.addr || (p.user ? tr("Toegevoegd door een bezoeker") : "") });
+    const head = el("div", { class: "ps-head" },
+      el("div", { class: "ps-name" }, el("h2", { class: "ps-title", text: p.name }), sub),
+      el("div", { class: "ps-icons" },
+        iconBtn("route", tr("Route"), { href: mapsLink(p), target: "_blank", rel: "noopener" }),
+        iconBtn("share", tr("Delen"), { onclick: () => shareCafe(p) }),
+        iconBtn("close", tr("Sluiten"), { onclick: closeSheet })));
+    const recent = el("details", { class: "ps-recent", hidden: true });
+    let hero = null, acts = null, extra = null, sizeLine = null;
+    if (main) {
+      const old = isOld(main.last);
+      sizeLine = el("span", { class: "ps-size", text: `${SIZE_LABEL[main.size].toLowerCase()} · ${SIZES[main.size] / 10} cl` });
+      hero = el("div", { class: "ps-hero" + (old ? " old" : "") },
+        el("b", { class: `ps-big b${bucket(perL(main.price, main.size))}`, text: eur(main.price) }), sizeLine);
+      const more = [];
+      for (const s of Object.keys(SIZES)) if (s !== main.size && pr[s]) more.push(`${SIZE_LABEL[s].toLowerCase()} ${eur(pr[s].price)}`);
+      for (const s of Object.keys(SIZES)) if (pr.hh?.[s]) more.push(`${tr("happy hour")} ${SIZE_LABEL[s].toLowerCase()} ${eur(pr.hh[s].price)}`);
+      if (old) more.unshift(`${tr("laatst gemeld in")} ${fmtMonth.format(new Date(main.last))}`);
+      if (more.length) extra = el("p", { class: "ps-extra", text: more.join(" · ") });
+    }
+    const f = ONLINE ? form(id, main) : null;
+    if (main && ONLINE) {
+      acts = el("div", { class: "ps-acts" },
+        el("button", { class: "ps-go", type: "button", text: tr("Klopt nog") + " ✓",
+          onclick: (e) => submit(id, { size: main.size, price: main.price, happy_hour: false, confirm: true }, e.currentTarget) }),
+        el("button", { class: "ps-alt", type: "button", text: tr("Andere prijs"), onclick: () => {
+          hero.hidden = true; acts.hidden = true; if (extra) extra.hidden = true;
+          sub.textContent = `${tr("Nu")} ${eur(main.price)} ${tr("voor een")} ${SIZE_LABEL[main.size].toLowerCase()}`;
+          f.hidden = false; f.querySelector(".pf-price").focus();
+          requestAnimationFrame(() => focusMap(p));
+        } }));
+      f.hidden = true;
+    }
+    sheet(head, hero, extra, acts,
+      ONLINE ? f : el("p", { class: "ps-none", text: tr("Prijzen toevoegen kan binnenkort.") }), recent);
+    requestAnimationFrame(() => focusMap(p));
+    setTimeout(() => focusMap(p), 400);                     // again once a map move (shared link, search) has settled
+    if (focusPrice && f) { if (!f.hidden) setTimeout(() => f.querySelector(".pf-price").focus(), 50); else acts.querySelector(".ps-alt").click(); }
     if (ONLINE) {
       try {
-        const list = await api(`/pils_recent?place_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=6`);
-        if (list.length) recent.append(el("h3", { text: tr("Laatste meldingen") }), ...list.map((r) => el("p", {
-          text: [eur(r.price), SIZE_LABEL[r.size] || r.size, r.happy_hour ? tr("happy hour") : null, r.brand,
-            r.confirm ? tr("bevestigd") : null, ago(r.created_at)].filter(Boolean).join(" · ") })));
+        const list = await api(`/pils_recent?place_id=eq.${encodeURIComponent(id)}&order=created_at.desc&limit=8`);
+        if (main && sizeLine) {             // brand of the latest report that names one, instead of "25 cl" (user wish Dec 2026)
+          const b = list.find((r) => r.brand && r.size === main.size && !r.happy_hour)?.brand;
+          if (b) sizeLine.textContent = `${SIZE_LABEL[main.size].toLowerCase()} · ${b}`;
+        }
+        if (list.length) {
+          recent.append(el("summary", { text: tr("Laatste meldingen") }), ...list.map((r) => el("p", {
+            text: [eur(r.price), (SIZE_LABEL[r.size] || r.size).toLowerCase(), r.happy_hour ? tr("happy hour") : null, r.brand,
+              r.confirm ? tr("bevestigd") : null, ago(r.created_at)].filter(Boolean).join(" · ") })));
+          recent.hidden = false;
+        }
       } catch { /* sheet still works without the history */ }
     }
   }
-  function form(id) {
-    let size = store.get("pilsSize", "vaasje");
-    const chips = el("div", { class: "pf-sizes", role: "radiogroup", "aria-label": tr("Maat") },
+  function form(id, main) {
+    let size = main ? main.size : store.get("pilsSize", "vaasje");
+    let hh = false;
+    const seg = el("div", { class: "pf-seg", role: "radiogroup", "aria-label": tr("Maat") },
       ...Object.keys(SIZES).map((s) => el("button", { type: "button", role: "radio", "data-size": s,
-        "aria-checked": String(s === size), text: `${SIZE_LABEL[s]} ${SIZES[s] / 10} cl`,
-        onclick: (e) => { size = s; store.set("pilsSize", s);
-          chips.querySelectorAll("button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.size === s))); } })));
-    const price = el("input", { class: "pf-price", type: "text", inputmode: "decimal",
-      "aria-label": tr("Prijs in euro"), autocomplete: "off", maxlength: "6" });
-    const hh = el("input", { type: "checkbox" });
-    const brand = el("input", { class: "pf-brand", type: "text", maxlength: "30", placeholder: tr("Merk (optioneel)"), autocomplete: "off" });
+        "aria-checked": String(s === size), text: SIZE_LABEL[s], title: `${SIZES[s] / 10} cl`,
+        onclick: () => { size = s; store.set("pilsSize", s);
+          seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.size === s))); } })));
+    const valid = () => { const v = Number(price.value.replace(/[€\s]/g, "").replace(",", ".")); return v >= 1 && v <= 15 ? v : null; };
+    const price = el("input", { class: "pf-price", type: "text", inputmode: "decimal", "aria-label": tr("Prijs in euro"),
+      autocomplete: "off", maxlength: "6", oninput: () => { btn.disabled = valid() === null; msg.textContent = ""; } });
+    const hhBtn = el("button", { class: "pf-chip", type: "button", "aria-pressed": "false", text: tr("Happy hour"),
+      onclick: () => { hh = !hh; hhBtn.setAttribute("aria-pressed", String(hh)); } });
+    const brand = el("input", { class: "pf-brand", type: "text", maxlength: "30", placeholder: tr("Merk, bijv. Heineken"), autocomplete: "off", hidden: true });
+    const brandBtn = el("button", { class: "pf-chip", type: "button", text: "+ " + tr("Merk"),
+      onclick: () => { brandBtn.hidden = true; brand.hidden = false; brand.focus(); } });
     const msg = el("p", { class: "pf-msg", role: "status" });
-    const btn = el("button", { class: "pf-go", type: "submit", text: tr("Prijs toevoegen") });
-    const f = el("form", { class: "pils-form", onsubmit: (e) => {
+    const btn = el("button", { class: "ps-go pf-save", type: "submit", text: tr("Opslaan"), disabled: true });
+    return el("form", { class: "pils-form", onsubmit: (e) => {
       e.preventDefault();
-      const v = Number(price.value.replace(/[€\s]/g, "").replace(",", "."));
-      if (!(v >= 1 && v <= 15)) { msg.textContent = tr(ERR.check); price.focus(); return; }
-      submit(id, { size, price: Math.round(v * 100) / 100, happy_hour: hh.checked, brand: brand.value.trim() || null }, btn, msg);
+      const v = valid();
+      if (v === null) { msg.textContent = tr(ERR.check); price.focus(); return; }
+      submit(id, { size, price: Math.round(v * 100) / 100, happy_hour: hh, brand: brand.value.trim() || null }, btn, msg);
     } },
-      el("h3", { text: tr("Wat kost het hier?") }), chips,
-      el("div", { class: "pf-line" }, el("span", { class: "pf-euro", text: "€" }), price, btn),
-      el("label", { class: "pf-hh" }, hh, document.createTextNode(" " + tr("Happy hour-prijs"))),
-      brand, msg);
-    return f;
+      el("h3", { text: main ? tr("Wat betaalde je?") : tr("Nog geen prijs. Weet jij wat een vaasje hier kost?") }),
+      el("div", { class: "pf-line" }, el("label", { class: "pf-field" }, el("span", { text: "€" }), price), seg),
+      el("div", { class: "pf-chips" }, hhBtn, brandBtn), brand, btn, msg);
   }
   async function submit(id, body, btn, msg) {
     if (btn.disabled) return;
@@ -470,6 +535,13 @@
     drawMarkers();
     if (mode === "list") drawList();
     requestAnimationFrame(() => map.invalidateSize());
+    const shared = new URLSearchParams(location.search).get("cafe");      // a shared café link (?view=pils&cafe=<id>)
+    if (shared) {
+      const u = new URLSearchParams(location.search); u.delete("cafe");
+      try { history.replaceState(null, "", location.pathname + (u.toString() ? "?" + u : "") + location.hash); } catch { /* file:// */ }
+      const p = places.get(shared);
+      if (p) { if (mode !== "map") setMode("map"); map.setView([p.lat, p.lng], 16); openPlace(shared); }
+    }
   }
 
   window.PilsMap = { render, add: () => { if (!$("#pils-sheet").hidden && addMode) return; setAddMode(false); openAdd(); } };
