@@ -30,6 +30,8 @@
   p { margin: 0 0 28px; }
   a { display: block; background: var(--ink); color: var(--bg); text-align: center; text-decoration: none; font-weight: 600; padding: 15px 16px; border-radius: 12px; }
   a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .again { background: none; color: var(--ink); text-decoration: underline; padding: 14px 0 0; font-weight: 500; }
+  [hidden] { display: none; }
   small { display: block; margin-top: 16px; color: var(--muted); font-size: 15px; text-align: center; }
 </style>
 </head>
@@ -44,13 +46,23 @@
   <h1>We've moved</h1>
   <p>The agenda and the beer map are now at mokumagenda.nl.</p>
   <a id="go" href="https://mokumagenda.nl/?van=oud">Open mokumagenda.nl</a>
+  <a id="again" class="again" href="https://mokumagenda.nl/?van=oud" hidden>Didn't open? Try this link</a>
   <small>You can delete this old app afterwards.</small>
 </main>
 <script>
   // shared links (?view=pils&cafe=…) keep pointing at the same place on the new site
   const q = new URLSearchParams(location.search);
   q.set("van", "oud");
-  document.getElementById("go").href = "https://mokumagenda.nl/?" + q;
+  const go = document.getElementById("go"), again = document.getElementById("again");
+  const url = "mokumagenda.nl/?" + q;
+  go.href = again.href = "https://" + url;
+  // From an iPhone home-screen app a normal link opens in a pop-up window. x-safari-https:// (iOS 17+, not documented by
+  // Apple) hands it to Safari itself; there is no such link for "the default browser". Not switched? Show a normal link.
+  const ios = /(?:iPhone|iPad|iPod).* OS (\d+)_/.exec(navigator.userAgent);
+  if (navigator.standalone && ios && +ios[1] >= 17) {
+    go.href = "x-safari-https://" + url;
+    go.addEventListener("click", () => setTimeout(() => { again.hidden = false; }, 2000));
+  }
   // phones that still have the old offline copy: swap in the sw.js that clears it
   if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.update())).catch(() => {});
 </script>
